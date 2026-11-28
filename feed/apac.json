@@ -1,8 +1,34 @@
 {
-"generated": "2026-11-28T10:29:45Z",
+"generated": "2026-11-28T21:45:17Z",
 "region": "APAC",
-"count": 85,
+"count": 84,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:13b0be7b867a7bf06ce40ba8879b3274",
+"company": "CAREERNEXUS PTE. LTD.",
+"title": "Electrical System Design Engineer (4-5yrs exp/Substation & HT/System Migration/Immediately/Short Notice/Civil Constructions)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-28",
+"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-system-design-engineer-careernexus-13b0be7b867a7bf06ce40ba8879b3274",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-7000 /Monthly",
+"firstSeen": "2026-11-28"
+},
+{
+"id": "mcf:MyCareersFuture:90645bb949ddf555f8af9457842ca239",
+"company": "CAREERNEXUS PTE. LTD.",
+"title": "Electrical Power System Design Engineer (4-5yrs exp/Infrastructure/FC & Generator/Immediately/Short Notice/Civil Constructions)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-28",
+"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-power-system-design-engineer-careernexus-90645bb949ddf555f8af9457842ca239",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-7000 /Monthly",
+"firstSeen": "2026-11-28"
+},
 {
 "id": "mcf:MyCareersFuture:d651e07911b3e9875625975d0c955596",
 "company": "KYNDRYL (SINGAPORE) PTE. LTD.",
@@ -805,45 +831,6 @@
 "region": "APAC",
 "salary": "SGD 9000-12000 /Monthly",
 "firstSeen": "2026-10-30"
-},
-{
-"id": "mcf:MyCareersFuture:7b0ce0e0b344053af448fb61586a9d1d",
-"company": "ACTIVATE INTERACTIVE PTE LTD",
-"title": "Senior UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-10-29",
-"url": "https://www.mycareersfuture.gov.sg/job/design/senior-uiux-designer-activate-interactive-7b0ce0e0b344053af448fb61586a9d1d",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-14000 /Monthly",
-"firstSeen": "2026-10-29"
-},
-{
-"id": "mcf:MyCareersFuture:18303cde91851794851a21e84afe8a86",
-"company": "ACTIVATE INTERACTIVE PTE LTD",
-"title": "UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-10-29",
-"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-designer-activate-interactive-18303cde91851794851a21e84afe8a86",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-10000 /Monthly",
-"firstSeen": "2026-10-29"
-},
-{
-"id": "mcf:MyCareersFuture:a331ef6111cb6fdc1450341cc0e2736e",
-"company": "ACTIVATE INTERACTIVE PTE LTD",
-"title": "Experience & Interface Designer - A26407",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-10-29",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/experience-interface-designer-a26407-activate-interactive-a331ef6111cb6fdc1450341cc0e2736e",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7100-9700 /Monthly",
-"firstSeen": "2026-10-29"
 },
 {
 "id": "mcf:MyCareersFuture:5c2af06ed31242f01685a87c42ba9519",

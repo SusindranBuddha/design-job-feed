@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-28T10:29:45Z",
+"generated": "2026-11-28T21:45:17Z",
 "region": "Europe",
-"count": 76,
+"count": 74,
 "jobs": [
 {
 "id": "arbeitnow:Arbeitnow:vo2-force-senior-ui-designer-design-system-ios-paris-france-199870",
@@ -64,18 +64,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-117449",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-117449",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-27"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-50865",
 "company": "Klim",
 "title": "Senior Product Designer (m/f/d)",
@@ -88,25 +76,13 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "arbeitnow:Arbeitnow:design-engineer-london-295236",
-"company": "Vega",
-"title": "Design Engineer",
+"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-117449",
+"company": "Supercell",
+"title": "Founding UI/UX Artist, Unannounced Game",
 "location": "London",
 "remote": null,
 "posted": "2026-11-27",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/vega/design-engineer-london-295236",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "arbeitnow:Arbeitnow:freelance-lead-service-designer-london-154394",
-"company": "Projectsbyif",
-"title": "Freelance Lead Service Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/projectsbyif/freelance-lead-service-designer-london-154394",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-117449",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-27"
@@ -604,18 +580,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862042",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862038",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -623,6 +587,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862042",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

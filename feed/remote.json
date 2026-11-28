@@ -1,16 +1,28 @@
 {
-"generated": "2026-11-28T10:29:45Z",
+"generated": "2026-11-28T21:45:17Z",
 "region": "Remote",
-"count": 186,
+"count": 184,
 "jobs": [
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer",
-"company": "Paradigm Information Services, Inc.",
-"title": "Senior Product Designer",
-"location": "United States",
+"id": "ashby:clera:6febf09e-4703-487e-b994-477160f30d7d",
+"company": "Clera",
+"title": "Founding Product Designer",
+"location": "San Francisco",
+"remote": "OnSite",
+"posted": "2026-11-28",
+"url": "https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-11-28"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system",
+"company": "Bold +",
+"title": "Product Manager- Design System",
+"location": "Colombia",
 "remote": "remote",
 "posted": "2026-11-28",
-"url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer?utm_source=api",
+"url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-28"
@@ -24,18 +36,6 @@
 "posted": "2026-11-27",
 "url": "https://jobicy.com/jobs/164549-senior-or-staff-product-designer",
 "source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/micro1/jobs/mechanical-design-engineer-semiconductor-vacuum-hardware",
-"company": "micro1",
-"title": "Mechanical Design Engineer — Semiconductor & Vacuum Hardware",
-"location": "Worldwide",
-"remote": "remote",
-"posted": "2026-11-27",
-"url": "https://himalayas.app/companies/micro1/jobs/mechanical-design-engineer-semiconductor-vacuum-hardware?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-27"
 },
@@ -1091,30 +1091,6 @@
 "remote": "remote",
 "posted": "2026-11-25",
 "url": "https://jobicy.com/jobs/156935-staff-product-designer-platform-design",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-10-25"
-},
-{
-"id": "jobicy:Jobicy:156861",
-"company": "Ashby",
-"title": "Design Engineer - Canada",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-11-24",
-"url": "https://jobicy.com/jobs/156861-design-engineer-canada",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-10-25"
-},
-{
-"id": "jobicy:Jobicy:156857",
-"company": "Ashby",
-"title": "Design Engineer - Americas",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-11-24",
-"url": "https://jobicy.com/jobs/156857-design-engineer-americas",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-10-25"

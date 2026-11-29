@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-29T10:27:24Z",
+"generated": "2026-11-29T21:46:50Z",
 "region": "APAC",
-"count": 84,
+"count": 85,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:13b0be7b867a7bf06ce40ba8879b3274",
@@ -897,6 +897,32 @@
 "firstSeen": "2026-10-19"
 },
 {
+"id": "mcf:MyCareersFuture:2d9c4fe659a094f7415c5262592e64f0",
+"company": "HERDHR PRIVATE LIMITED",
+"title": "UX Designer (Experience Team)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-herdhr-2d9c4fe659a094f7415c5262592e64f0",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3000-4200 /Monthly",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "mcf:MyCareersFuture:0a25d6f929c5fb6c3c0b3a784c1081a0",
+"company": "DEX DIGITAL TECHNOLOGIES PTE. LTD.",
+"title": "UX/UI Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.mycareersfuture.gov.sg/job/design/uxui-designer-dex-digital-technologies-0a25d6f929c5fb6c3c0b3a784c1081a0",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6000-7000 /Monthly",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:agoda:8263608",
 "company": "Agoda",
 "title": "Specialist, Animation Designer (Bangkok-based, relocation provided)",
@@ -942,19 +968,6 @@
 "url": "https://jobs.ashbyhq.com/airwallex/ec6557d1-5953-49a9-9855-90dec51002fb",
 "source": "ashby",
 "region": "APAC",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "mcf:MyCareersFuture:b3435ce5839dbee7722d63e52b3dbe93",
-"company": "BOWEN LEARNING INTERNATIONAL PTE. LTD.",
-"title": "Senior UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-10-30",
-"url": "https://www.mycareersfuture.gov.sg/job/design/senior-uiux-designer-bowen-learning-international-b3435ce5839dbee7722d63e52b3dbe93",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4000-6500 /Monthly",
 "firstSeen": "2026-10-17"
 },
 {

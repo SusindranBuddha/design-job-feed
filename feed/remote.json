@@ -1,8 +1,20 @@
 {
-"generated": "2026-11-29T10:27:24Z",
+"generated": "2026-11-29T21:46:50Z",
 "region": "Remote",
-"count": 181,
+"count": 182,
 "jobs": [
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/mercury/jobs/senior-product-designer-cards-credit",
+"company": "Mercury",
+"title": "Senior Product Designer - Cards & Credit",
+"location": "Canada, United States",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/mercury/jobs/senior-product-designer-cards-credit?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-29"
+},
 {
 "id": "ashby:clera:6febf09e-4703-487e-b994-477160f30d7d",
 "company": "Clera",
@@ -23,18 +35,6 @@
 "remote": "remote",
 "posted": "2026-11-28",
 "url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-28"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer",
-"company": "Paradigm Information Services, Inc.",
-"title": "Senior Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-28",
-"url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-28"
@@ -146,6 +146,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-25"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/technical-designer",
+"company": "Pole To Win International",
+"title": "Technical Designer",
+"location": "Brazil",
+"remote": "remote",
+"posted": "2026-11-29",
+"url": "https://himalayas.app/companies/pole-to-win-international/jobs/technical-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-24"
 },
 {
 "id": "ashby:clera:7291fb68-a9a9-46a7-a140-5c0184560494",
@@ -748,6 +760,18 @@
 "firstSeen": "2026-11-04"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
+"company": "SUNOTEC EOOD",
+"title": "Senior Electrical Design Engineer - Renewable Energy Systems (Remote, Hybrid or",
+"location": "Bulgaria",
+"remote": "remote",
+"posted": "2026-11-29",
+"url": "https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-02"
+},
+{
 "id": "ashby:n8n:fe05c209-8069-4a88-aeba-8da23488cd30",
 "company": "n8n",
 "title": "Senior/Staff Product Designer",
@@ -756,18 +780,6 @@
 "posted": "2026-11-19",
 "url": "https://jobs.ashbyhq.com/n8n/fe05c209-8069-4a88-aeba-8da23488cd30",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-11-02"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
-"company": "SUNOTEC EOOD",
-"title": "Senior Electrical Design Engineer - Renewable Energy Systems (Remote, Hybrid or",
-"location": "Bulgaria",
-"remote": "remote",
-"posted": "2026-11-01",
-"url": "https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-02"
 },

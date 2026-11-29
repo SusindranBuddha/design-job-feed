@@ -1,8 +1,80 @@
 {
-"generated": "2026-11-29T10:27:24Z",
+"generated": "2026-11-29T21:46:50Z",
 "region": "Europe",
-"count": 76,
+"count": 78,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-match-3-level-designer-new-game-london-327725",
+"company": "Supercell",
+"title": "Senior Match-3 Level Designer, New Game",
+"location": "London",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-match-3-level-designer-new-game-london-327725",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:uix-product-designer-softwareentwicklung-magdeburg-466943",
+"company": "bridgefield GmbH",
+"title": "UIX Product Designer - Softwareentwicklung (m/w/d)",
+"location": "Magdeburg",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/bridgefield-gmbh/uix-product-designer-softwareentwicklung-magdeburg-466943",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-ui-product-designer-munich-85504",
+"company": "MVST",
+"title": "UX/UI Product Designer (m/f/d)",
+"location": "Munich",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/mvst/ux-ui-product-designer-munich-85504",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-ux-ui-digitale-gesundheitsplattform-munich-172493",
+"company": "Hanako",
+"title": "Product Designer UX/UI (m/w/d) Digitale Gesundheitsplattform",
+"location": "Munich",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/hanako/product-designer-ux-ui-digitale-gesundheitsplattform-munich-172493",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-london-5182",
+"company": "Airspeed",
+"title": "Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/airspeed/product-designer-london-5182",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-munich-349358",
+"company": "Skalar",
+"title": "Senior Product Designer (w/m/d)",
+"location": "München",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-product-designer-munich-349358",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
 {
 "id": "arbeitnow:Arbeitnow:photonic-design-engineer-aachen-478578",
 "company": "Black Semiconductor GmbH",
@@ -88,30 +160,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "arbeitnow:Arbeitnow:staff-principal-product-designer-berlin-222705",
-"company": "intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-principal-product-designer-berlin-222705",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-50865",
-"company": "Klim",
-"title": "Senior Product Designer (m/f/d)",
-"location": "Berlin I DE Remote",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.arbeitnow.com/jobs/companies/klim/senior-product-designer-berlin-50865",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-27"
-},
-{
 "id": "smartrecruiters:Wise:744000163886936",
 "company": "Wise",
 "title": "Senior Product Designer - Scalable Growth",
@@ -132,30 +180,6 @@
 "posted": "2026-11-26",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/6706842",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "arbeitnow:Arbeitnow:staff-product-designer-b2c-zurich-221000",
-"company": "Getyourguide",
-"title": "Staff Product Designer (B2C)",
-"location": "Zurich",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/staff-product-designer-b2c-zurich-221000",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "arbeitnow:Arbeitnow:service-designer-consultant-senior-consultant-deutschlandweit-munich-227914",
-"company": "Infosys Consulting Europe",
-"title": "Service Designer - Consultant / Senior Consultant- Deutschlandweit",
-"location": "Munich, Germany",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://www.arbeitnow.com/jobs/companies/infosys-consulting-europe/service-designer-consultant-senior-consultant-deutschlandweit-munich-227914",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-26"
 },

@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-28T21:45:17Z",
+"generated": "2026-11-29T10:27:24Z",
 "region": "Remote",
-"count": 184,
+"count": 181,
 "jobs": [
 {
 "id": "ashby:clera:6febf09e-4703-487e-b994-477160f30d7d",
@@ -23,6 +23,18 @@
 "remote": "remote",
 "posted": "2026-11-28",
 "url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-28"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer",
+"company": "Paradigm Information Services, Inc.",
+"title": "Senior Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-28",
+"url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/senior-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-28"
@@ -144,42 +156,6 @@
 "posted": "2026-11-24",
 "url": "https://jobs.ashbyhq.com/Clera/7291fb68-a9a9-46a7-a140-5c0184560494",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "jobicy:Jobicy:164147",
-"company": "Binance",
-"title": "Product Designer",
-"location": "Singapore",
-"remote": "remote",
-"posted": "2026-11-24",
-"url": "https://jobicy.com/jobs/164147-product-designer-7",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "jobicy:Jobicy:164056",
-"company": "Bobbie",
-"title": "Digital Product Design Lead",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-11-24",
-"url": "https://jobicy.com/jobs/164056-digital-product-design-lead",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/pole-to-win-international/jobs/technical-designer",
-"company": "Pole To Win International",
-"title": "Technical Designer",
-"location": "Brazil",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/pole-to-win-international/jobs/technical-designer?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-24"
 },
@@ -904,6 +880,18 @@
 "firstSeen": "2026-10-30"
 },
 {
+"id": "jobicy:Jobicy:157854",
+"company": "Ashby",
+"title": "Staff Product Designer",
+"location": "Canada, USA",
+"remote": "remote",
+"posted": "2026-11-29",
+"url": "https://jobicy.com/jobs/157854-staff-product-designer-7",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-10-29"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/fluxcap/jobs/product-designer",
 "company": "Fluxcap",
 "title": "Product Designer",
@@ -950,6 +938,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-29"
+},
+{
+"id": "jobicy:Jobicy:151797",
+"company": "Dispatch",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-11-29",
+"url": "https://jobicy.com/jobs/151797-senior-product-designer-8",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-10-28"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/step/jobs/lead-product-designer-banking",
@@ -1012,18 +1012,6 @@
 "firstSeen": "2026-10-26"
 },
 {
-"id": "jobicy:Jobicy:157027",
-"company": "Wrapbook",
-"title": "Senior Product Designer II",
-"location": "Canada, USA",
-"remote": "remote",
-"posted": "2026-11-25",
-"url": "https://jobicy.com/jobs/157027-senior-product-designer-ii",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-10-26"
-},
-{
 "id": "jobicy:Jobicy:154008",
 "company": "TrustedHousesitters",
 "title": "Senior Product Designer",
@@ -1067,30 +1055,6 @@
 "remote": "remote",
 "posted": "2026-11-26",
 "url": "https://jobicy.com/jobs/154023-design-engineer-uk",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-10-25"
-},
-{
-"id": "jobicy:Jobicy:156914",
-"company": "PadSplit",
-"title": "Senior Product Designer (Fully Remote)",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-11-25",
-"url": "https://jobicy.com/jobs/156914-senior-product-designer-fully-remote",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-10-25"
-},
-{
-"id": "jobicy:Jobicy:156935",
-"company": "Spotify",
-"title": "Staff Product Designer - Platform Design",
-"location": "Sweden, UK",
-"remote": "remote",
-"posted": "2026-11-25",
-"url": "https://jobicy.com/jobs/156935-staff-product-designer-platform-design",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-10-25"

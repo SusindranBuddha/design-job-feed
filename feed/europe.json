@@ -1,8 +1,44 @@
 {
-"generated": "2026-11-28T21:45:17Z",
+"generated": "2026-11-29T10:27:24Z",
 "region": "Europe",
-"count": 74,
+"count": 76,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:photonic-design-engineer-aachen-478578",
+"company": "Black Semiconductor GmbH",
+"title": "Photonic Design Engineer (f/m/d)",
+"location": "Aachen, Germany",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/photonic-design-engineer-aachen-478578",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-186209",
+"company": "Faculty",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-11-28",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-186209",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-168928",
+"company": "Faculty",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-11-28",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-168928",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
 {
 "id": "arbeitnow:Arbeitnow:vo2-force-senior-ui-designer-design-system-ios-paris-france-199870",
 "company": "VO2 Group",
@@ -71,18 +107,6 @@
 "remote": null,
 "posted": "2026-11-27",
 "url": "https://www.arbeitnow.com/jobs/companies/klim/senior-product-designer-berlin-50865",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-117449",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-117449",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-27"

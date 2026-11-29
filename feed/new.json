@@ -1,56 +1,42 @@
 {
-"generated": "2026-11-28T21:45:17Z",
-"count": 4,
+"generated": "2026-11-29T10:27:24Z",
+"count": 3,
 "jobs": [
 {
-"id": "mcf:MyCareersFuture:13b0be7b867a7bf06ce40ba8879b3274",
-"company": "CAREERNEXUS PTE. LTD.",
-"title": "Electrical System Design Engineer (4-5yrs exp/Substation & HT/System Migration/Immediately/Short Notice/Civil Constructions)",
-"location": "Singapore",
+"id": "arbeitnow:Arbeitnow:photonic-design-engineer-aachen-478578",
+"company": "Black Semiconductor GmbH",
+"title": "Photonic Design Engineer (f/m/d)",
+"location": "Aachen, Germany",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/photonic-design-engineer-aachen-478578",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-186209",
+"company": "Faculty",
+"title": "Senior Product Designer",
+"location": "London",
 "remote": null,
 "posted": "2026-11-28",
-"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-system-design-engineer-careernexus-13b0be7b867a7bf06ce40ba8879b3274",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7000 /Monthly",
-"firstSeen": "2026-11-28"
+"url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-186209",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
 },
 {
-"id": "mcf:MyCareersFuture:90645bb949ddf555f8af9457842ca239",
-"company": "CAREERNEXUS PTE. LTD.",
-"title": "Electrical Power System Design Engineer (4-5yrs exp/Infrastructure/FC & Generator/Immediately/Short Notice/Civil Constructions)",
-"location": "Singapore",
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-168928",
+"company": "Faculty",
+"title": "Senior Product Designer",
+"location": "London",
 "remote": null,
 "posted": "2026-11-28",
-"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-power-system-design-engineer-careernexus-90645bb949ddf555f8af9457842ca239",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7000 /Monthly",
-"firstSeen": "2026-11-28"
-},
-{
-"id": "ashby:clera:6febf09e-4703-487e-b994-477160f30d7d",
-"company": "Clera",
-"title": "Founding Product Designer",
-"location": "San Francisco",
-"remote": "OnSite",
-"posted": "2026-11-28",
-"url": "https://jobs.ashbyhq.com/Clera/6febf09e-4703-487e-b994-477160f30d7d",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-11-28"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system",
-"company": "Bold +",
-"title": "Product Manager- Design System",
-"location": "Colombia",
-"remote": "remote",
-"posted": "2026-11-28",
-"url": "https://himalayas.app/companies/bold-plus/jobs/product-manager-design-system?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-28"
+"url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/senior-product-designer-london-168928",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
 }
 ]
 }

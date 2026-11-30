@@ -1,8 +1,60 @@
 {
-"generated": "2026-11-29T21:46:50Z",
+"generated": "2026-11-30T11:39:58Z",
 "region": "APAC",
-"count": 85,
+"count": 83,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:54456ef75ea9a8203657ef420d8ce0ab",
+"company": "TALENTSIS PTE. LTD.",
+"title": "[T04] Electrical System Design Engineer - Permanent Role",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-electrical-system-design-engineer-permanent-role-talentsis-54456ef75ea9a8203657ef420d8ce0ab",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-8000 /Monthly",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "mcf:MyCareersFuture:8079668e478e6ae5671c9d9c6ec11a1d",
+"company": "OFINITI PTE. LTD.",
+"title": "UXUI Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-designer-ofiniti-8079668e478e6ae5671c9d9c6ec11a1d",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3500-4500 /Monthly",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "mcf:MyCareersFuture:9d299f7e2d8fe92f94498a6753502222",
+"company": "INTERNET SHARING PTE. LTD.",
+"title": "UI Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ui-designer-internet-sharing-9d299f7e2d8fe92f94498a6753502222",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-6200 /Monthly",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "mcf:MyCareersFuture:33634aacf6887d95402cd87e54df181d",
+"company": "TALENTSIS PTE. LTD.",
+"title": "UI/UX Engineer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/engineering/uiux-engineer-talentsis-33634aacf6887d95402cd87e54df181d",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4500-6500 /Monthly",
+"firstSeen": "2026-11-30"
+},
 {
 "id": "mcf:MyCareersFuture:13b0be7b867a7bf06ce40ba8879b3274",
 "company": "CAREERNEXUS PTE. LTD.",
@@ -196,32 +248,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 8000-10000 /Monthly",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "mcf:MyCareersFuture:5712ae78bd9a3dff112b17a2862f8fd6",
-"company": "CODEX SOLUTIONS PTE. LTD.",
-"title": "Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-codex-solutions-5712ae78bd9a3dff112b17a2862f8fd6",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-6500 /Monthly",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "mcf:MyCareersFuture:34edeffed8eea40aba8266d14585266c",
-"company": "CODEX SOLUTIONS PTE. LTD.",
-"title": "Senior Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://www.mycareersfuture.gov.sg/job/design/senior-product-designer-codex-solutions-34edeffed8eea40aba8266d14585266c",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6200-8000 /Monthly",
 "firstSeen": "2026-11-24"
 },
 {
@@ -743,58 +769,6 @@
 "firstSeen": "2026-11-05"
 },
 {
-"id": "mcf:MyCareersFuture:1675b182b37cdc3b13e789ca90a595b6",
-"company": "TALENTSIS PTE. LTD.",
-"title": "[T04] Junir/ Senior UI/UX Engineer - Permanent Role",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-04",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-junir-senior-uiux-engineer-permanent-role-talentsis-1675b182b37cdc3b13e789ca90a595b6",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-6800 /Monthly",
-"firstSeen": "2026-11-04"
-},
-{
-"id": "mcf:MyCareersFuture:5d2879faccd207928928621c49b4eccf",
-"company": "ROLLS-ROYCE SOLUTIONS ASIA PTE. LTD.",
-"title": "System Design Engineer, Electrical & Automation (Hybrid/ Shuttle Provided)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-03",
-"url": "https://www.mycareersfuture.gov.sg/job/design/system-design-engineer-electrical-automation-rolls-royce-solutions-asia-5d2879faccd207928928621c49b4eccf",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7500 /Monthly",
-"firstSeen": "2026-11-03"
-},
-{
-"id": "mcf:MyCareersFuture:c038154291e4d4bf24001826bfc57591",
-"company": "RANDSTAD PTE. LIMITED",
-"title": "Opto Electrical Design Engineer (Vision Inspection System)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-03",
-"url": "https://www.mycareersfuture.gov.sg/job/engineering/opto-electrical-design-engineer-randstad-c038154291e4d4bf24001826bfc57591",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4000-6500 /Monthly",
-"firstSeen": "2026-11-03"
-},
-{
-"id": "mcf:MyCareersFuture:1c17e501a9caa47d782fc5d13e8fdf65",
-"company": "AQUILA NOVA PRIVATE LIMITED",
-"title": "Product & Solutions Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-03",
-"url": "https://www.mycareersfuture.gov.sg/job/design/product-solutions-designer-aquila-nova-1c17e501a9caa47d782fc5d13e8fdf65",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5600-8000 /Monthly",
-"firstSeen": "2026-11-03"
-},
-{
 "id": "greenhouse:zipcolimited:4719148006",
 "company": "Zip Co",
 "title": "Senior Product Designer I",
@@ -1088,7 +1062,7 @@
 "url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
 "source": "workday",
 "region": "APAC",
-"postedText": "Posted 9 Days Ago",
+"postedText": "Posted 10 Days Ago",
 "firstSeen": "2026-10-17"
 }
 ]

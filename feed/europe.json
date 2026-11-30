@@ -1,8 +1,32 @@
 {
-"generated": "2026-11-29T21:46:50Z",
+"generated": "2026-11-30T11:39:58Z",
 "region": "Europe",
-"count": 78,
+"count": 77,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:piping-and-layout-design-engineer-berlin-250015",
+"company": "ITM Power",
+"title": "Piping and Layout Design Engineer (m/w/d)",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/itm-power/piping-and-layout-design-engineer-berlin-250015",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-electrical-design-engineer-berlin-122012",
+"company": "ITM Power",
+"title": "Senior Electrical Design Engineer (m/w/d)",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.com/jobs/companies/itm-power/senior-electrical-design-engineer-berlin-122012",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-30"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-match-3-level-designer-new-game-london-327725",
 "company": "Supercell",
@@ -11,6 +35,18 @@
 "remote": null,
 "posted": "2026-11-29",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-match-3-level-designer-new-game-london-327725",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-11-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-london-5182",
+"company": "Airspeed",
+"title": "Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-11-29",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/airspeed/product-designer-london-5182",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-29"
@@ -47,42 +83,6 @@
 "remote": null,
 "posted": "2026-11-29",
 "url": "https://www.arbeitnow.com/jobs/companies/hanako/product-designer-ux-ui-digitale-gesundheitsplattform-munich-172493",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-london-5182",
-"company": "Airspeed",
-"title": "Product Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-11-29",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/airspeed/product-designer-london-5182",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-munich-349358",
-"company": "Skalar",
-"title": "Senior Product Designer (w/m/d)",
-"location": "München",
-"remote": null,
-"posted": "2026-11-29",
-"url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-product-designer-munich-349358",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-11-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:photonic-design-engineer-aachen-478578",
-"company": "Black Semiconductor GmbH",
-"title": "Photonic Design Engineer (f/m/d)",
-"location": "Aachen, Germany",
-"remote": null,
-"posted": "2026-11-29",
-"url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/photonic-design-engineer-aachen-478578",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-29"
@@ -158,18 +158,6 @@
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-11-27"
-},
-{
-"id": "smartrecruiters:Wise:744000163886936",
-"company": "Wise",
-"title": "Senior Product Designer - Scalable Growth",
-"location": "London, gb",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://jobs.smartrecruiters.com/Wise/744000163886936",
-"source": "smartrecruiters",
-"region": "Europe",
-"firstSeen": "2026-11-26"
 },
 {
 "id": "greenhouse:intercom:6706842",
@@ -604,18 +592,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7861866",
-"company": "Intercom",
-"title": "Senior Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862050",
 "company": "Intercom",
 "title": "Senior Product Designer",
@@ -628,13 +604,13 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
+"id": "greenhouse:intercom:7861866",
 "company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
+"title": "Senior Product Designer",
+"location": "London, England",
 "remote": null,
 "posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
@@ -647,6 +623,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

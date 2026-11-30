@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-29T21:46:50Z",
+"generated": "2026-11-30T11:39:58Z",
 "region": "UAE",
-"count": 10,
+"count": 9,
 "jobs": [
 {
 "id": "smartrecruiters:DeliveryHero:744000162547160",
@@ -74,18 +74,6 @@
 "source": "smartrecruiters",
 "region": "UAE",
 "firstSeen": "2026-10-28"
-},
-{
-"id": "pinpoint:Tabby:574593",
-"company": "Tabby",
-"title": "Senior Product Designer, BNPL Merchant Experience",
-"location": "Remote",
-"remote": "remote",
-"posted": null,
-"url": "https://tabby.pinpointhq.com/en/postings/71c10dc9-c190-491a-8079-a23c3478e652",
-"source": "pinpoint",
-"region": "UAE",
-"firstSeen": "2026-10-26"
 },
 {
 "id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8593872-senior-product-designer",

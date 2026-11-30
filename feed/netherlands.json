@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-29T21:46:50Z",
+"generated": "2026-11-30T11:39:58Z",
 "region": "Netherlands",
 "count": 9,
 "jobs": [
@@ -52,6 +52,18 @@
 "firstSeen": "2026-11-12"
 },
 {
+"id": "greenhouse:elastic:8301334",
+"company": "Elastic",
+"title": "Software Engineering Manager - Global UX - Applications - Platform",
+"location": "Spain",
+"remote": null,
+"posted": "2026-10-23",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-10-24"
+},
+{
 "id": "greenhouse:elastic:8319081",
 "company": "Elastic",
 "title": "Software Engineering Manager - Global UX - Applications - Platform",
@@ -71,18 +83,6 @@
 "remote": null,
 "posted": "2026-10-23",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8319082&gh_jid=8319082",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-10-24"
-},
-{
-"id": "greenhouse:elastic:8301334",
-"company": "Elastic",
-"title": "Software Engineering Manager - Global UX - Applications - Platform",
-"location": "Spain",
-"remote": null,
-"posted": "2026-10-23",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334",
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-10-24"

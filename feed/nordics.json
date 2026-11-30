@@ -1,8 +1,44 @@
 {
-"generated": "2026-11-29T21:46:50Z",
+"generated": "2026-11-30T11:39:58Z",
 "region": "Nordics",
 "count": 69,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31792937",
+"company": "Agile Resources AB",
+"title": "Senior UX-designer för webb och mobil",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31792937",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "platsbanken:Platsbanken:31792899",
+"company": "Agile Resources AB",
+"title": "Interaktionsdesigner – fysisk och digital fordons-UX",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31792899",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "platsbanken:Platsbanken:31793229",
+"company": "Etraveli Group AB",
+"title": "Senior Design System Specialist",
+"location": "Uppsala",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31793229",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-11-30"
+},
 {
 "id": "platsbanken:Platsbanken:31788500",
 "company": "Sway Sourcing Sweden Aktiebolag",
@@ -143,18 +179,6 @@
 "remote": null,
 "posted": "2026-11-25",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31776818",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "platsbanken:Platsbanken:31775368",
-"company": "Sway Sourcing Sweden Aktiebolag",
-"title": "UI/UX Designer for Mobile App Development – Lund",
-"location": "Lund",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31775368",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-25"
@@ -508,19 +532,6 @@
 "firstSeen": "2026-11-04"
 },
 {
-"id": "workday:unitytech:/job/Brighton-United-Kingdom/Senior-Product-Designer_JOBREQ-2616581",
-"company": "Unity",
-"title": "Senior Product Designer",
-"location": "5 Locations",
-"remote": null,
-"posted": null,
-"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Brighton-United-Kingdom/Senior-Product-Designer_JOBREQ-2616581",
-"source": "workday",
-"region": "Nordics",
-"postedText": "Posted 25 Days Ago",
-"firstSeen": "2026-11-04"
-},
-{
 "id": "platsbanken:Platsbanken:31679949",
 "company": "SAAB Aktiebolag",
 "title": "UX Designer - Mission Support System",
@@ -542,19 +553,6 @@
 "url": "https://www.relexsolutions.com/careers/jobs/?gh_jid=8105403003",
 "source": "greenhouse",
 "region": "Nordics",
-"firstSeen": "2026-11-02"
-},
-{
-"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"company": "Unity",
-"title": "Product Designer, 2D",
-"location": "Singapore",
-"remote": null,
-"posted": null,
-"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"source": "workday",
-"region": "Nordics",
-"postedText": "Posted 12 Days Ago",
 "firstSeen": "2026-11-02"
 },
 {

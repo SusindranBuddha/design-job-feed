@@ -1,8 +1,128 @@
 {
-"generated": "2026-12-01T04:44:15Z",
+"generated": "2026-12-02T12:29:33Z",
 "region": "Nordics",
 "count": 63,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31804137",
+"company": "Soros Consulting AB",
+"title": "UX/UI Designer",
+"location": "Gävle",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31804137",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31805279",
+"company": "Husqvarna AB",
+"title": "Mechanical Design Engineer - Product Design BEP",
+"location": "Jönköping",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31805279",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31804251",
+"company": "Hitachi Energy Sweden AB",
+"title": "HVDC Control & Protection Senior Electrical Design Engineer",
+"location": "Ludvika",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31804251",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31804125",
+"company": "Husqvarna AB",
+"title": "Mechanical Design Engineer Pro Robotics R&D Husqvarna Group",
+"location": "Jönköping",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31804125",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31802774",
+"company": "Malmö kommun",
+"title": "UX-designer till IT- och digitaliseringsavdelningen",
+"location": "Malmö",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802774",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31802540",
+"company": "Friday Väst AB",
+"title": "UX Designer till högteknologiskt företag",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802540",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31802403",
+"company": "Agile Resources AB",
+"title": "UX/UI-designer med frontendkompetens",
+"location": "Gävle",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802403",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31799977",
+"company": "Sway Sourcing Sweden Aktiebolag",
+"title": "UX/UI-designer med gränssnittsutveckling",
+"location": "Gävle",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31799977",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31802754",
+"company": "Soros Consulting AB",
+"title": "Design Engineer Media Routing",
+"location": "Södertälje",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802754",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "platsbanken:Platsbanken:31799433",
+"company": "Veritaz AB",
+"title": "Design Engineer Media Routing (Cable Harness & Air Pipes) - 21135",
+"location": "Södertälje",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31799433",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-02"
+},
 {
 "id": "platsbanken:Platsbanken:31795666",
 "company": "Agile Resources AB",
@@ -124,18 +244,6 @@
 "firstSeen": "2026-11-26"
 },
 {
-"id": "platsbanken:Platsbanken:31782743",
-"company": "Soros Consulting AB",
-"title": "UI/UX-designer mobilappar Lund",
-"location": "Lund",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31782743",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
 "id": "platsbanken:Platsbanken:31782281",
 "company": "Soros Consulting AB",
 "title": "Lead UX-Designer Stockholm",
@@ -143,30 +251,6 @@
 "remote": null,
 "posted": "2026-11-26",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782281",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "platsbanken:Platsbanken:31780198",
-"company": "Agile Resources AB",
-"title": "Senior Service Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31780198",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "platsbanken:Platsbanken:31780597",
-"company": "Volvo Business Services Aktiebolag",
-"title": "System Design Engineer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31780597",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-26"
@@ -208,30 +292,6 @@
 "firstSeen": "2026-11-25"
 },
 {
-"id": "platsbanken:Platsbanken:31778822",
-"company": "Veritaz AB",
-"title": "Electrical Design engineer - 21040",
-"location": "Mjölby",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31778822",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "platsbanken:Platsbanken:31778709",
-"company": "Veritaz AB",
-"title": "Design Engineer Core Turbine Integration (CTI) - 21035",
-"location": "Finspång",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31778709",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-25"
-},
-{
 "id": "platsbanken:Platsbanken:31770827",
 "company": "Framna Sweden AB",
 "title": "UX Designer",
@@ -239,18 +299,6 @@
 "remote": null,
 "posted": "2026-11-24",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31770827",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "platsbanken:Platsbanken:31773716",
-"company": "Axis Communications Aktiebolag",
-"title": "Mechanical Design Engineer, Production Hardware Development",
-"location": "Lund",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31773716",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-24"
@@ -278,18 +326,6 @@
 "source": "ashby",
 "region": "Nordics",
 "firstSeen": "2026-11-22"
-},
-{
-"id": "platsbanken:Platsbanken:31761156",
-"company": "Selftitled AB",
-"title": "Designer Womenswear",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31761156",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-20"
 },
 {
 "id": "platsbanken:Platsbanken:31754919",
@@ -376,18 +412,6 @@
 "firstSeen": "2026-11-18"
 },
 {
-"id": "platsbanken:Platsbanken:31737204",
-"company": "Knightec Group Hardware and Design AB",
-"title": "UX Designer",
-"location": "Solna",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31737204",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-16"
-},
-{
 "id": "platsbanken:Platsbanken:31733846",
 "company": "Mero Rekrytering AB",
 "title": "UX/UI-designer till internationellt teknikbolag i Lund",
@@ -472,24 +496,12 @@
 "firstSeen": "2026-11-04"
 },
 {
-"id": "platsbanken:Platsbanken:31679949",
-"company": "SAAB Aktiebolag",
-"title": "UX Designer - Mission Support System",
-"location": "Arboga",
-"remote": null,
-"posted": "2026-11-03",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31679949",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-03"
-},
-{
 "id": "greenhouse:relex:8105403003",
 "company": "RELEX",
 "title": "Lead (Senior) Product Designer | Production",
 "location": "Helsinki, Finland; Lisbon, Portugal; Stockholm, Sweden",
 "remote": null,
-"posted": "2026-11-27",
+"posted": "2026-12-01",
 "url": "https://www.relexsolutions.com/careers/jobs/?gh_jid=8105403003",
 "source": "greenhouse",
 "region": "Nordics",
@@ -537,7 +549,7 @@
 "title": "Lead Product Designer | Platform Engineering",
 "location": "Helsinki, Finland",
 "remote": null,
-"posted": "2026-11-27",
+"posted": "2026-12-01",
 "url": "https://www.relexsolutions.com/careers/jobs/?gh_jid=8039875003",
 "source": "greenhouse",
 "region": "Nordics",
@@ -628,18 +640,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8530664002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -647,6 +647,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"
@@ -671,18 +683,6 @@
 "remote": null,
 "posted": "2026-10-12",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31586780",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "platsbanken:Platsbanken:31585369",
-"company": "ANTS Akademiskt Nätverk av Tekniska Studenter AB",
-"title": "Senior Product Designer – AI-First to Objektvision",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31585369",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

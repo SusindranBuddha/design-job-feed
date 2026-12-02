@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-01T04:44:15Z",
+"generated": "2026-12-02T12:29:33Z",
 "region": "India",
-"count": 15,
+"count": 16,
 "jobs": [
+{
+"id": "lever:meesho:7c026d69-35b8-47f9-81c6-0c548cd0c962",
+"company": "Meesho",
+"title": "Senior Visual Designer",
+"location": "Bangalore, Karnataka",
+"remote": "onsite",
+"posted": "2026-12-01",
+"url": "https://jobs.lever.co/meesho/7c026d69-35b8-47f9-81c6-0c548cd0c962",
+"source": "lever",
+"region": "India",
+"firstSeen": "2026-12-02"
+},
 {
 "id": "lever:meesho:15cbdb02-e678-462b-b3ac-d70f48144eb8",
 "company": "Meesho",

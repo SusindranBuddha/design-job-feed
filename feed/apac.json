@@ -1,8 +1,60 @@
 {
-"generated": "2026-12-01T04:44:15Z",
+"generated": "2026-12-02T12:29:33Z",
 "region": "APAC",
-"count": 88,
+"count": 86,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:296194ae694f75b5e78c03a5c23a3b8b",
+"company": "TALENOX PTE. LTD.",
+"title": "Product Designer (UI/UX) - Full Time",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-full-time-talenox-296194ae694f75b5e78c03a5c23a3b8b",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4000-7000 /Monthly",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "mcf:MyCareersFuture:4488f36a962ea8c4594fcb8acd8be590",
+"company": "LOCKTON COMPANIES (SINGAPORE) PRIVATE LIMITED",
+"title": "UI & UX Lead - Asia",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ui-ux-lead-asia-lockton-companies-4488f36a962ea8c4594fcb8acd8be590",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 8000-9000 /Monthly",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "mcf:MyCareersFuture:49459a6e4fabfe79241b7ce4a854956b",
+"company": "TALENTSIS PTE. LTD.",
+"title": "UI/UX Engineer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-02",
+"url": "https://www.mycareersfuture.gov.sg/job/engineering/uiux-engineer-talentsis-49459a6e4fabfe79241b7ce4a854956b",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4500-6500 /Monthly",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "mcf:MyCareersFuture:3a9f46fac902224aad5e2fa56bb8d12e",
+"company": "RENDER PRIVATE LIMITED",
+"title": "Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://www.mycareersfuture.gov.sg/job/others/designer-tk-electricians-3a9f46fac902224aad5e2fa56bb8d12e",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3200-6000 /Monthly",
+"firstSeen": "2026-12-02"
+},
 {
 "id": "ashby:airwallex:9e3fe3e8-0300-4b82-b351-a2620f294b74",
 "company": "Airwallex",
@@ -223,19 +275,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "mcf:MyCareersFuture:1e4ab9cb552db77fb8d02639405dedf1",
-"company": "BGC GROUP PTE. LTD.",
-"title": "UX/ Product Designer (Figma | Public Sector | 12-24 months contact)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ux-product-designer-bgc-group-1e4ab9cb552db77fb8d02639405dedf1",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-11-26"
-},
-{
 "id": "mcf:MyCareersFuture:93c3b28d1a958619e47022ab080f8887",
 "company": "MOLEX SINGAPORE PTE. LTD.",
 "title": "UI/UX Designer",
@@ -246,6 +285,19 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 4000-6000 /Monthly",
+"firstSeen": "2026-11-26"
+},
+{
+"id": "mcf:MyCareersFuture:1e4ab9cb552db77fb8d02639405dedf1",
+"company": "BGC GROUP PTE. LTD.",
+"title": "UX/ Product Designer (Figma | Public Sector | 12-24 months contact)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-26",
+"url": "https://www.mycareersfuture.gov.sg/job/design/ux-product-designer-bgc-group-1e4ab9cb552db77fb8d02639405dedf1",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6000-8000 /Monthly",
 "firstSeen": "2026-11-26"
 },
 {
@@ -495,19 +547,6 @@
 "firstSeen": "2026-11-18"
 },
 {
-"id": "mcf:MyCareersFuture:7390acae56eb9aacf524f1be45c7717f",
-"company": "USER EXPERIENCE RESEARCHERS PTE. LTD.",
-"title": "Senior Interaction/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-interactionux-designer-user-experience-researchers-7390acae56eb9aacf524f1be45c7717f",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-10000 /Monthly",
-"firstSeen": "2026-11-18"
-},
-{
 "id": "mcf:MyCareersFuture:d21df79a818a335d79fd3742b80f94b3",
 "company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
 "title": "Senior Product Designer (UX/UI)",
@@ -597,19 +636,6 @@
 "region": "APAC",
 "salary": "SGD 5000-9000 /Monthly",
 "firstSeen": "2026-11-18"
-},
-{
-"id": "mcf:MyCareersFuture:7477c86f8bdfa0123b4f7f8795dcbba5",
-"company": "NSEARCH GLOBAL PTE. LTD.",
-"title": "UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-17",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-nsearch-global-7477c86f8bdfa0123b4f7f8795dcbba5",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-11000 /Monthly",
-"firstSeen": "2026-11-17"
 },
 {
 "id": "mcf:MyCareersFuture:264ce25cdede428ab18105762c32f9ad",
@@ -767,32 +793,6 @@
 "firstSeen": "2026-11-06"
 },
 {
-"id": "mcf:MyCareersFuture:b5f71ece1049964bb235dca9699254c2",
-"company": "TALENTSIS PTE. LTD.",
-"title": "[T04] Junir/ Senior UI/UX Engineer - Permanent Role",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-06",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-junir-senior-uiux-engineer-permanent-role-talentsis-b5f71ece1049964bb235dca9699254c2",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-6800 /Monthly",
-"firstSeen": "2026-11-06"
-},
-{
-"id": "mcf:MyCareersFuture:59a33eef168847d53e3ff45c951a55f6",
-"company": "RENDER PRIVATE LIMITED",
-"title": "Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-06",
-"url": "https://www.mycareersfuture.gov.sg/job/others/designer-homeworks-consultancy-59a33eef168847d53e3ff45c951a55f6",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3200-5000 /Monthly",
-"firstSeen": "2026-11-06"
-},
-{
 "id": "mcf:MyCareersFuture:5eb6a82ef1ad944bada439f88d0b1499",
 "company": "SCIENTEC CONSULTING PTE. LTD.",
 "title": "UX Designer",
@@ -806,38 +806,12 @@
 "firstSeen": "2026-11-05"
 },
 {
-"id": "mcf:MyCareersFuture:cc3a889b91db06a9b9b94c481d7314fb",
-"company": "CAREERNEXUS PTE. LTD.",
-"title": "Electrical System Design Engineer (4-5yrs exp/Substation & HT/System Migration/Immediately/Short Notice)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-05",
-"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-system-design-engineer-careernexus-cc3a889b91db06a9b9b94c481d7314fb",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7000 /Monthly",
-"firstSeen": "2026-11-05"
-},
-{
-"id": "mcf:MyCareersFuture:04a867988f18cdbe99e3f56f2ec10be8",
-"company": "CAREERNEXUS PTE. LTD.",
-"title": "Electrical Power System Design Engineer (4-5yrs exp/Infrastructure/FC & Generator/Immediately/Short Notice)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-05",
-"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-power-system-design-engineer-careernexus-04a867988f18cdbe99e3f56f2ec10be8",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7000 /Monthly",
-"firstSeen": "2026-11-05"
-},
-{
 "id": "greenhouse:zipcolimited:4719148006",
 "company": "Zip Co",
-"title": "Senior Product Designer I",
+"title": "Senior Product Designer",
 "location": "United States",
 "remote": null,
-"posted": "2026-11-23",
+"posted": "2026-12-01",
 "url": "https://job-boards.greenhouse.io/zipcolimited/jobs/4719148006",
 "source": "greenhouse",
 "region": "APAC",
@@ -1125,7 +1099,7 @@
 "url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
 "source": "workday",
 "region": "APAC",
-"postedText": "Posted 10 Days Ago",
+"postedText": "Posted 12 Days Ago",
 "firstSeen": "2026-10-17"
 }
 ]

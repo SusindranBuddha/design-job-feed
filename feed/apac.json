@@ -1,8 +1,47 @@
 {
-"generated": "2026-12-02T12:29:33Z",
+"generated": "2026-12-03T16:37:25Z",
 "region": "APAC",
-"count": 86,
+"count": 81,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:f9b39785374f8e9fe95f6edb94f70afe",
+"company": "WEBSPARKS PTE. LTD.",
+"title": "UX Designer with 5 years experience (Contract)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-5-years-experience-websparks-f9b39785374f8e9fe95f6edb94f70afe",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4500-6500 /Monthly",
+"firstSeen": "2026-12-03"
+},
+{
+"id": "mcf:MyCareersFuture:e4c68aea28426b5c48ee47fc4124eab1",
+"company": "VINOVA PTE. LTD.",
+"title": "UI/UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-vinova-e4c68aea28426b5c48ee47fc4124eab1",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-7000 /Monthly",
+"firstSeen": "2026-12-03"
+},
+{
+"id": "mcf:MyCareersFuture:995fc3b51514a075601a97c83a9fbc4e",
+"company": "SCIENTEC CONSULTING PTE. LTD.",
+"title": "*GOV* UIUX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/gov-uiux-designer-scientec-consulting-995fc3b51514a075601a97c83a9fbc4e",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6500-9000 /Monthly",
+"firstSeen": "2026-12-03"
+},
 {
 "id": "mcf:MyCareersFuture:296194ae694f75b5e78c03a5c23a3b8b",
 "company": "TALENOX PTE. LTD.",
@@ -223,45 +262,6 @@
 "firstSeen": "2026-11-28"
 },
 {
-"id": "mcf:MyCareersFuture:d651e07911b3e9875625975d0c955596",
-"company": "KYNDRYL (SINGAPORE) PTE. LTD.",
-"title": "Senior Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.mycareersfuture.gov.sg/job/design/senior-product-designer-kyndryl-d651e07911b3e9875625975d0c955596",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-10000 /Monthly",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "mcf:MyCareersFuture:461f876c15f6dc747c4e1fe1a89834f9",
-"company": "KAROOOOO MANAGEMENT COMPANY PTE. LTD.",
-"title": "Product Manager & Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-designer-karooooo-management-company-461f876c15f6dc747c4e1fe1a89834f9",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-14000 /Monthly",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "mcf:MyCareersFuture:392d373aae1db6a78614527a5839266d",
-"company": "WPH DIGITAL PTE. LTD.",
-"title": "H04 - Experience & Interface Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/h04-experience-interface-designer-wph-digital-392d373aae1db6a78614527a5839266d",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5500-9600 /Monthly",
-"firstSeen": "2026-11-27"
-},
-{
 "id": "mcf:MyCareersFuture:20a74200495fb27bae545ad96ffb71aa",
 "company": "RAPSYS TECHNOLOGIES PTE. LTD.",
 "title": "UI/UX Designer",
@@ -416,19 +416,6 @@
 "region": "APAC",
 "salary": "SGD 5000-6800 /Monthly",
 "firstSeen": "2026-11-23"
-},
-{
-"id": "mcf:MyCareersFuture:2bc5e984dfc4a028f30ffaf0cde48e8e",
-"company": "WEBSPARKS PTE. LTD.",
-"title": "UX Designer with 5 years experience (Contract)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-5-years-experience-websparks-2bc5e984dfc4a028f30ffaf0cde48e8e",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4500-6500 /Monthly",
-"firstSeen": "2026-11-22"
 },
 {
 "id": "mcf:MyCareersFuture:d5d5f83ddd84ef76d9eeeb1d17a9bf6b",
@@ -818,45 +805,6 @@
 "firstSeen": "2026-11-02"
 },
 {
-"id": "mcf:MyCareersFuture:0bf06bd76b6637d346306d103cb1279a",
-"company": "HELIUS TECHNOLOGIES PTE. LTD.",
-"title": "UX/UI Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-02",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-product-designer-helius-technologies-0bf06bd76b6637d346306d103cb1279a",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4000-6500 /Monthly",
-"firstSeen": "2026-11-01"
-},
-{
-"id": "mcf:MyCareersFuture:25d5dfd1e41c95059307ec647d75fb9a",
-"company": "ARGYLL SCOTT CONSULTING PTE. LTD.",
-"title": "Product Design Manager",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-design-manager-argyll-scott-consulting-25d5dfd1e41c95059307ec647d75fb9a",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 9000-12000 /Monthly",
-"firstSeen": "2026-10-30"
-},
-{
-"id": "mcf:MyCareersFuture:5c2af06ed31242f01685a87c42ba9519",
-"company": "TALENTSIS PTE. LTD.",
-"title": "Senior Product Designer - Permanent Role",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-product-designer-permanent-role-talentsis-5c2af06ed31242f01685a87c42ba9519",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-7000 /Monthly",
-"firstSeen": "2026-10-27"
-},
-{
 "id": "mcf:MyCareersFuture:30e240fe43348379dcac1fdf6396f183",
 "company": "ISERIOUS PTE. LTD.",
 "title": "UI/UX Designer",
@@ -908,6 +856,42 @@
 "firstSeen": "2026-10-19"
 },
 {
+"id": "greenhouse:agoda:8263608",
+"company": "Agoda",
+"title": "Specialist, Animation Designer (Bangkok-based, relocation provided)",
+"location": "Bangkok",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://job-boards.greenhouse.io/agoda/jobs/8263608",
+"source": "greenhouse",
+"region": "APAC",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:agoda:8263606",
+"company": "Agoda",
+"title": "Specialist, Interactive Designer (Bangkok-based, relocation provided)",
+"location": "Bangkok",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://job-boards.greenhouse.io/agoda/jobs/8263606",
+"source": "greenhouse",
+"region": "APAC",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:agoda:8263604",
+"company": "Agoda",
+"title": "Specialist, Multimedia designer (Bangkok-based, relocation provided)",
+"location": "Bangkok",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://job-boards.greenhouse.io/agoda/jobs/8263604",
+"source": "greenhouse",
+"region": "APAC",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "mcf:MyCareersFuture:2d9c4fe659a094f7415c5262592e64f0",
 "company": "HERDHR PRIVATE LIMITED",
 "title": "UX Designer (Experience Team)",
@@ -931,42 +915,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 6000-7000 /Monthly",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:agoda:8263608",
-"company": "Agoda",
-"title": "Specialist, Animation Designer (Bangkok-based, relocation provided)",
-"location": "Bangkok",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/agoda/jobs/8263608",
-"source": "greenhouse",
-"region": "APAC",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:agoda:8263606",
-"company": "Agoda",
-"title": "Specialist, Interactive Designer (Bangkok-based, relocation provided)",
-"location": "Bangkok",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/agoda/jobs/8263606",
-"source": "greenhouse",
-"region": "APAC",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:agoda:8263604",
-"company": "Agoda",
-"title": "Specialist, Multimedia designer (Bangkok-based, relocation provided)",
-"location": "Bangkok",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/agoda/jobs/8263604",
-"source": "greenhouse",
-"region": "APAC",
 "firstSeen": "2026-10-17"
 },
 {
@@ -1087,19 +1035,6 @@
 "url": "https://jobs.ashbyhq.com/padlet/50cdf712-daba-4925-b344-d0b3530b5c1c",
 "source": "ashby",
 "region": "APAC",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "workday:hcf:/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
-"company": "HCF",
-"title": "Senior Digital Product Designer",
-"location": "Sydney CBD",
-"remote": null,
-"posted": null,
-"url": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Senior-Digital-Product-Designer_JR104415",
-"source": "workday",
-"region": "APAC",
-"postedText": "Posted 12 Days Ago",
 "firstSeen": "2026-10-17"
 }
 ]

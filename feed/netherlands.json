@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-02T12:29:33Z",
+"generated": "2026-12-03T16:37:25Z",
 "region": "Netherlands",
-"count": 9,
+"count": 11,
 "jobs": [
+{
+"id": "greenhouse:housinganywhere:8223141003",
+"company": "HousingAnywhere",
+"title": "Senior Product Designer - Post Booking Experience",
+"location": "Rotterdam, Zuid-Holland, Netherlands",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://job-boards.greenhouse.io/housinganywhere/jobs/8223141003",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-12-03"
+},
+{
+"id": "ashby:tebi:0b9193ad-fd98-43aa-8c40-8d6ca417ca48",
+"company": "Tebi",
+"title": "Senior Product Designer - Guest experience",
+"location": "Amsterdam",
+"remote": "OnSite",
+"posted": "2026-12-03",
+"url": "https://jobs.ashbyhq.com/tebi/0b9193ad-fd98-43aa-8c40-8d6ca417ca48",
+"source": "ashby",
+"region": "Netherlands",
+"firstSeen": "2026-12-03"
+},
+{
+"id": "ashby:tebi:33d1fd3c-d326-4bdc-b600-75809d43f1cd",
+"company": "Tebi",
+"title": "Senior Product Designer - AI Team",
+"location": "Amsterdam",
+"remote": "OnSite",
+"posted": "2026-12-03",
+"url": "https://jobs.ashbyhq.com/tebi/33d1fd3c-d326-4bdc-b600-75809d43f1cd",
+"source": "ashby",
+"region": "Netherlands",
+"firstSeen": "2026-12-03"
+},
 {
 "id": "greenhouse:bolcomen:8965145002",
 "company": "bol.com",
@@ -40,16 +76,16 @@
 "firstSeen": "2026-11-13"
 },
 {
-"id": "greenhouse:housinganywhere:8202587003",
-"company": "HousingAnywhere",
-"title": "Senior Product Designer - Post Booking experience",
-"location": "Rotterdam, Zuid-Holland, Netherlands",
+"id": "greenhouse:elastic:8319082",
+"company": "Elastic",
+"title": "Software Engineering Manager - Global UX - Applications - Platform",
+"location": "Greece",
 "remote": null,
-"posted": "2026-11-12",
-"url": "https://job-boards.greenhouse.io/housinganywhere/jobs/8202587003",
+"posted": "2026-10-23",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8319082&gh_jid=8319082",
 "source": "greenhouse",
 "region": "Netherlands",
-"firstSeen": "2026-11-12"
+"firstSeen": "2026-10-24"
 },
 {
 "id": "greenhouse:elastic:8319081",
@@ -59,18 +95,6 @@
 "remote": null,
 "posted": "2026-10-23",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8319081&gh_jid=8319081",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-10-24"
-},
-{
-"id": "greenhouse:elastic:8319082",
-"company": "Elastic",
-"title": "Software Engineering Manager - Global UX - Applications - Platform",
-"location": "Greece",
-"remote": null,
-"posted": "2026-10-23",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8319082&gh_jid=8319082",
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-10-24"

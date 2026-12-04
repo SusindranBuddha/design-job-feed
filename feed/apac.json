@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-04T13:42:11Z",
+"generated": "2026-12-04T22:01:41Z",
 "region": "APAC",
 "count": 91,
 "jobs": [
@@ -638,19 +638,6 @@
 "firstSeen": "2026-11-20"
 },
 {
-"id": "mcf:MyCareersFuture:2da7381748abc6dcf27b5772e9da3c16",
-"company": "TECH AALTO PTE. LTD.",
-"title": "Experience & Interface Designer (Design Systems & AI Tooling)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/experience-interface-designer-tech-aalto-2da7381748abc6dcf27b5772e9da3c16",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6500-11000 /Monthly",
-"firstSeen": "2026-11-20"
-},
-{
 "id": "mcf:MyCareersFuture:1865ce491f0e8b3a1cdca2c4be60baca",
 "company": "MORGAN MCKINLEY PTE. LTD.",
 "title": "UX Designer (1 Year Contract)",
@@ -867,6 +854,19 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 3000-4500 /Monthly",
+"firstSeen": "2026-11-16"
+},
+{
+"id": "mcf:MyCareersFuture:eba8b2aa673c1655dc1940b1fb2fc547",
+"company": "TALENTSIS PTE. LTD.",
+"title": "[T04] Junir/ Senior UI/UX Engineer - Permanent Role",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-16",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-junir-senior-uiux-engineer-permanent-role-talentsis-eba8b2aa673c1655dc1940b1fb2fc547",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-6800 /Monthly",
 "firstSeen": "2026-11-16"
 },
 {

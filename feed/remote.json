@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-04T13:42:11Z",
+"generated": "2026-12-04T22:01:41Z",
 "region": "Remote",
-"count": 181,
+"count": 180,
 "jobs": [
 {
 "id": "jobicy:Jobicy:166927",
@@ -12,6 +12,18 @@
 "posted": "2026-12-04",
 "url": "https://jobicy.com/jobs/166927-sr-product-designer",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
+"company": "Mercury",
+"title": "Senior Product Designer - Cards & Credit",
+"location": "Anywhere in the World",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
+"source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-04"
 },
@@ -76,18 +88,6 @@
 "firstSeen": "2026-12-04"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/sword-com/jobs/expert-product-designer",
-"company": "Sword Health",
-"title": "Expert Product Designer",
-"location": "Portugal",
-"remote": "remote",
-"posted": "2026-11-21",
-"url": "https://himalayas.app/companies/sword-com/jobs/expert-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "ashby:clera:69eb3154-b437-49a0-b803-63bdbb3e0b35",
 "company": "Clera",
 "title": "Founding Design Engineer",
@@ -96,18 +96,6 @@
 "posted": "2026-12-02",
 "url": "https://jobs.ashbyhq.com/Clera/69eb3154-b437-49a0-b803-63bdbb3e0b35",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "jobicy:Jobicy:165473",
-"company": "Dropbox",
-"title": "Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-02",
-"url": "https://jobicy.com/jobs/165473-product-designer-8",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-03"
 },
@@ -215,6 +203,18 @@
 "remote": "remote",
 "posted": "2026-11-30",
 "url": "https://himalayas.app/companies/reddit/jobs/senior-product-designer-growth?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-02"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/c9-staff/jobs/ui-ux-web-designer",
+"company": "C9 Staff",
+"title": "UI/UX Web Designer",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/c9-staff/jobs/ui-ux-web-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -516,18 +516,6 @@
 "posted": "2026-11-21",
 "url": "https://remoteOK.com/remote-jobs/remote-manager-product-design-carrot-1137927",
 "source": "Remote OK",
-"region": "Remote",
-"firstSeen": "2026-11-22"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/general-dynamics-information-technology/jobs/ui-ux-human-centered-design-specialist",
-"company": "General Dynamics Information Technology",
-"title": "UI/UX Human Centered Design Specialist",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-21",
-"url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/ui-ux-human-centered-design-specialist?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-22"
 },
@@ -1648,6 +1636,18 @@
 "firstSeen": "2026-10-18"
 },
 {
+"id": "greenhouse:proton:4999112101",
+"company": "Proton",
+"title": "Senior Product Designer - (VPN)",
+"location": "Barcelona, Geneva",
+"remote": null,
+"posted": "2026-12-04",
+"url": "https://job-boards.eu.greenhouse.io/proton/jobs/4999112101",
+"source": "greenhouse",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/product-designer-ux-ui-design-systems-7347784044",
 "company": "Pavago",
 "title": "Product Designer - UX/UI & Design Systems",
@@ -1751,18 +1751,6 @@
 "remote": null,
 "posted": "2026-11-24",
 "url": "https://job-boards.eu.greenhouse.io/proton/jobs/4908174101",
-"source": "greenhouse",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:proton:4999112101",
-"company": "Proton",
-"title": "Senior Product Designer - (VPN)",
-"location": "Geneva, Barcelona",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://job-boards.eu.greenhouse.io/proton/jobs/4999112101",
 "source": "greenhouse",
 "region": "Remote",
 "firstSeen": "2026-10-17"

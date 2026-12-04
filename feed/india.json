@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-04T13:42:11Z",
+"generated": "2026-12-04T22:01:41Z",
 "region": "India",
-"count": 15,
+"count": 17,
 "jobs": [
+{
+"id": "lever:gohighlevel:9f9f56ee-247c-44c8-a905-ecc3aa8f94bf",
+"company": "HighLevel",
+"title": "Staff Product Designer, Graphics & Motion",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://jobs.lever.co/gohighlevel/9f9f56ee-247c-44c8-a905-ecc3aa8f94bf",
+"source": "lever",
+"region": "India",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "lever:gohighlevel:c703869c-a5fa-4f6d-9f72-a3c51b68b9fb",
+"company": "HighLevel",
+"title": "Staff Product Designer, Graphics & Motion",
+"location": "United Kingdom",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://jobs.lever.co/gohighlevel/c703869c-a5fa-4f6d-9f72-a3c51b68b9fb",
+"source": "lever",
+"region": "India",
+"firstSeen": "2026-12-04"
+},
 {
 "id": "lever:meesho:7c026d69-35b8-47f9-81c6-0c548cd0c962",
 "company": "Meesho",

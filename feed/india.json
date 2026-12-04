@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-03T16:37:25Z",
+"generated": "2026-12-04T13:42:11Z",
 "region": "India",
-"count": 16,
+"count": 15,
 "jobs": [
 {
 "id": "lever:meesho:7c026d69-35b8-47f9-81c6-0c548cd0c962",
@@ -14,18 +14,6 @@
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-12-02"
-},
-{
-"id": "lever:meesho:15cbdb02-e678-462b-b3ac-d70f48144eb8",
-"company": "Meesho",
-"title": "Product Designer II (Kirana Club)",
-"location": "Bangalore, Karnataka",
-"remote": "onsite",
-"posted": "2026-11-18",
-"url": "https://jobs.lever.co/meesho/15cbdb02-e678-462b-b3ac-d70f48144eb8",
-"source": "lever",
-"region": "India",
-"firstSeen": "2026-11-26"
 },
 {
 "id": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",

@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-03T16:37:25Z",
+"generated": "2026-12-04T13:42:11Z",
 "region": "Nordics",
-"count": 69,
+"count": 63,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31816330",
+"company": "Agile Resources AB",
+"title": "Senior UX Lead – digital produktion",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-04",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31816330",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "platsbanken:Platsbanken:31815296",
+"company": "Skatteverket",
+"title": "UX-designer",
+"location": "Umeå",
+"remote": null,
+"posted": "2026-12-04",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31815296",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "platsbanken:Platsbanken:31812741",
+"company": "Agile Resources AB",
+"title": "Infotainment UX Designer",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31812741",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-04"
+},
 {
 "id": "platsbanken:Platsbanken:31811771",
 "company": "Agile Resources AB",
@@ -59,18 +95,6 @@
 "remote": null,
 "posted": "2026-12-02",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31808037",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "platsbanken:Platsbanken:31806898",
-"company": "Soros Consulting AB",
-"title": "UX-Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31806898",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-03"
@@ -220,30 +244,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "platsbanken:Platsbanken:31795666",
-"company": "Agile Resources AB",
-"title": "Interaktionsdesigner – fysisk och digital fordons-UX",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31795666",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "platsbanken:Platsbanken:31795637",
-"company": "Soros Consulting AB",
-"title": "UX-designer – kundservice – Stockholm",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31795637",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-01"
-},
-{
 "id": "platsbanken:Platsbanken:31795354",
 "company": "Valora bemanning AB",
 "title": "Senior Service Designer",
@@ -266,30 +266,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-30"
-},
-{
-"id": "platsbanken:Platsbanken:31793229",
-"company": "Etraveli Group AB",
-"title": "Senior Design System Specialist",
-"location": "Uppsala",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31793229",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-30"
-},
-{
-"id": "platsbanken:Platsbanken:31788500",
-"company": "Sway Sourcing Sweden Aktiebolag",
-"title": "Senior UX Designer – Digitala självservicetjänster, Göteborg",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31788500",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-27"
 },
 {
 "id": "ashby:legora:74caf8aa-f849-4edf-b5b0-fce1bc82a2ba",
@@ -323,18 +299,6 @@
 "remote": null,
 "posted": "2026-11-26",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783564",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "platsbanken:Platsbanken:31782281",
-"company": "Soros Consulting AB",
-"title": "Lead UX-Designer Stockholm",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31782281",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-26"
@@ -460,42 +424,6 @@
 "firstSeen": "2026-11-19"
 },
 {
-"id": "platsbanken:Platsbanken:31752956",
-"company": "Deploja AB",
-"title": "Lead UX-Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31752956",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-19"
-},
-{
-"id": "platsbanken:Platsbanken:31752908",
-"company": "Quest Consulting Sverige AB",
-"title": "Lead Designer (UX Lead & Designsystem) till Quest Consulting",
-"location": "Sundbyberg",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31752908",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-19"
-},
-{
-"id": "platsbanken:Platsbanken:31745993",
-"company": "JobBusters Aktiebolag",
-"title": "UX Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31745993",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-18"
-},
-{
 "id": "platsbanken:Platsbanken:31733846",
 "company": "Mero Rekrytering AB",
 "title": "UX/UI-designer till internationellt teknikbolag i Lund",
@@ -530,18 +458,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-10"
-},
-{
-"id": "platsbanken:Platsbanken:31703838",
-"company": "ABB AB",
-"title": "Innovative User Experience Designer",
-"location": "Västerås",
-"remote": null,
-"posted": "2026-11-09",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31703838",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-09"
 },
 {
 "id": "platsbanken:Platsbanken:31699733",
@@ -589,6 +505,19 @@
 "url": "https://www.relexsolutions.com/careers/jobs/?gh_jid=8105403003",
 "source": "greenhouse",
 "region": "Nordics",
+"firstSeen": "2026-11-02"
+},
+{
+"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"company": "Unity",
+"title": "Product Designer, 2D",
+"location": "Singapore",
+"remote": null,
+"posted": null,
+"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"source": "workday",
+"region": "Nordics",
+"postedText": "Posted 17 Days Ago",
 "firstSeen": "2026-11-02"
 },
 {
@@ -724,18 +653,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8530664002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "New York, New York, United States; Remote - United States",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8531119002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -743,6 +660,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8530664002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "New York, New York, United States; Remote - United States",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

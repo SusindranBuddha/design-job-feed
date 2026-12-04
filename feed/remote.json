@@ -1,8 +1,92 @@
 {
-"generated": "2026-12-03T16:37:25Z",
+"generated": "2026-12-04T13:42:11Z",
 "region": "Remote",
-"count": 182,
+"count": 181,
 "jobs": [
+{
+"id": "jobicy:Jobicy:166927",
+"company": "hims &#038; hers",
+"title": "Sr. Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://jobicy.com/jobs/166927-sr-product-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "jobicy:Jobicy:166452",
+"company": "Thumbtack",
+"title": "Product Designer, Partnerships",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-03",
+"url": "https://jobicy.com/jobs/166452-product-designer-partnerships",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/heymondo/jobs/product-designer-mobile-web",
+"company": "Heymondo",
+"title": "Product Designer - Mobile & Web",
+"location": "Spain",
+"remote": "remote",
+"posted": "2026-12-03",
+"url": "https://himalayas.app/companies/heymondo/jobs/product-designer-mobile-web?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/4smart-cloud-ltda/jobs/ux-designer-senior",
+"company": "4SMART CLOUD LTDA",
+"title": "UX Designer Sênior",
+"location": "Brazil",
+"remote": "remote",
+"posted": "2026-12-03",
+"url": "https://himalayas.app/companies/4smart-cloud-ltda/jobs/ux-designer-senior?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems",
+"company": "Luxury Presence",
+"title": "Staff Product Designer, Design Systems",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-03",
+"url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/cdw/jobs/sr-product-designer",
+"company": "CDW",
+"title": "Sr. Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-01",
+"url": "https://himalayas.app/companies/cdw/jobs/sr-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/sword-com/jobs/expert-product-designer",
+"company": "Sword Health",
+"title": "Expert Product Designer",
+"location": "Portugal",
+"remote": "remote",
+"posted": "2026-11-21",
+"url": "https://himalayas.app/companies/sword-com/jobs/expert-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-04"
+},
 {
 "id": "ashby:clera:69eb3154-b437-49a0-b803-63bdbb3e0b35",
 "company": "Clera",
@@ -23,18 +107,6 @@
 "remote": "remote",
 "posted": "2026-12-02",
 "url": "https://jobicy.com/jobs/165473-product-designer-8",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "jobicy:Jobicy:165396",
-"company": "Armada",
-"title": "Electrical Design Engineer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-02",
-"url": "https://jobicy.com/jobs/165396-electrical-design-engineer",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-03"
@@ -100,42 +172,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "jobicy:Jobicy:165262",
-"company": "Fresh Prints",
-"title": "Apparel Designer",
-"location": "Philippines",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://jobicy.com/jobs/165262-apparel-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "jobicy:Jobicy:165194",
-"company": "Consensys",
-"title": "Product Designer, Money",
-"location": "EMEA, LATAM, Canada, USA",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://jobicy.com/jobs/165194-product-designer-money",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "jobicy:Jobicy:165107",
-"company": "Truelogic",
-"title": "Senior Production Designer - Advertising",
-"location": "LATAM",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://jobicy.com/jobs/165107-senior-production-designer-advertising",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
 "company": "Dropbox",
 "title": "Product Designer",
@@ -179,18 +215,6 @@
 "remote": "remote",
 "posted": "2026-11-30",
 "url": "https://himalayas.app/companies/reddit/jobs/senior-product-designer-growth?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/c9-staff/jobs/ui-ux-web-designer",
-"company": "C9 Staff",
-"title": "UI/UX Web Designer",
-"location": "Philippines",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/c9-staff/jobs/ui-ux-web-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -242,18 +266,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/episerver/jobs/senior-product-designer",
-"company": "Optimizely",
-"title": "Senior Product Designer",
-"location": "Vietnam",
-"remote": "remote",
-"posted": "2026-11-29",
-"url": "https://himalayas.app/companies/episerver/jobs/senior-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-30"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/udio/jobs/senior-product-designer",
@@ -335,18 +347,6 @@
 "remote": "remote",
 "posted": "2026-11-26",
 "url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/savi-security-inc/jobs/product-designer",
-"company": "Savi Security, Inc.",
-"title": "Product Designer",
-"location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, D",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/savi-security-inc/jobs/product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-27"
@@ -540,18 +540,6 @@
 "posted": "2026-12-01",
 "url": "https://himalayas.app/companies/people-can-fly/jobs/technical-ui-ux-designer?utm_source=api",
 "source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-21"
-},
-{
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets",
-"company": "Gemini",
-"title": "Senior Product Designer (Prediction Markets)",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-11-21",
-"url": "https://weworkremotely.com/remote-jobs/gemini-senior-product-designer-prediction-markets",
-"source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-21"
 },
@@ -952,16 +940,28 @@
 "firstSeen": "2026-11-04"
 },
 {
-"id": "jobicy:Jobicy:158378",
-"company": "Fueled",
-"title": "UX Designer | EMEA | Contract",
-"location": "EMEA",
+"id": "jobicy:Jobicy:158603",
+"company": "Docplanner",
+"title": "Lead Product Designer (100% Remote within Poland)",
+"location": "Poland",
 "remote": "remote",
-"posted": "2026-12-02",
-"url": "https://jobicy.com/jobs/158378-ux-designer-emea-contract",
+"posted": "2026-12-04",
+"url": "https://jobicy.com/jobs/158603-lead-product-designer-100-remote-within-poland",
 "source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-11-02"
+"firstSeen": "2026-11-03"
+},
+{
+"id": "jobicy:Jobicy:154455",
+"company": "Ashby",
+"title": "Staff Design Engineer - Canada",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://jobicy.com/jobs/154455-staff-design-engineer-canada",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-03"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
@@ -1142,18 +1142,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-29"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/step/jobs/lead-product-designer-banking",
-"company": "Step",
-"title": "Lead Product Designer, Banking",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/step/jobs/lead-product-designer-banking?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-28"
 },
 {
 "id": "greenhouse:wikimedia:8319366",
@@ -1480,6 +1468,18 @@
 "firstSeen": "2026-10-18"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager",
+"company": "Modash OÜ",
+"title": "Senior Product Designer/Product Manager",
+"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bo",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/accelint/jobs/senior-product-designer-7795120682",
 "company": "Accelint",
 "title": "Senior Product Designer",
@@ -1499,18 +1499,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/rippling/jobs/product-design-lead-hris?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager",
-"company": "Modash OÜ",
-"title": "Senior Product Designer/Product Manager",
-"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bo",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"

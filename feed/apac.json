@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-05T10:45:53Z",
+"generated": "2026-12-05T21:55:02Z",
 "region": "APAC",
-"count": 91,
+"count": 90,
 "jobs": [
 {
 "id": "smartrecruiters:Grab:744000165160139",
@@ -920,19 +920,6 @@
 "region": "APAC",
 "salary": "SGD 5000-6000 /Monthly",
 "firstSeen": "2026-11-06"
-},
-{
-"id": "mcf:MyCareersFuture:5eb6a82ef1ad944bada439f88d0b1499",
-"company": "SCIENTEC CONSULTING PTE. LTD.",
-"title": "UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-05",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-scientec-consulting-5eb6a82ef1ad944bada439f88d0b1499",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-9000 /Monthly",
-"firstSeen": "2026-11-05"
 },
 {
 "id": "greenhouse:zipcolimited:4719148006",

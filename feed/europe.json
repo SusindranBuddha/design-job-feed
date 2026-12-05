@@ -1,32 +1,8 @@
 {
-"generated": "2026-12-05T10:45:53Z",
+"generated": "2026-12-05T21:55:02Z",
 "region": "Europe",
-"count": 76,
+"count": 74,
 "jobs": [
-{
-"id": "arbeitnow:Arbeitnow:ux-designer-munich-6701",
-"company": "Sanovio",
-"title": "UX Designer",
-"location": "Munich",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-designer-london-293334",
-"company": "Ogilvy",
-"title": "Senior Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/senior-designer-london-293334",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
 {
 "id": "arbeitnow:Arbeitnow:product-designer-confirme-cdi-paris-theodo-experience-490521",
 "company": "Theodo",
@@ -35,18 +11,6 @@
 "remote": null,
 "posted": "2026-12-05",
 "url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-paris-37675",
-"company": "Vestiairecollective",
-"title": "Product Designer",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-05"
@@ -95,6 +59,42 @@
 "remote": null,
 "posted": "2026-12-05",
 "url": "https://www.arbeitnow.nl/jobs/companies/housinganywhere/senior-product-designer-post-booking-experience-rotterdam-324532",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-designer-munich-6701",
+"company": "Sanovio",
+"title": "UX Designer",
+"location": "Munich",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-designer-london-293334",
+"company": "Ogilvy",
+"title": "Senior Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/senior-designer-london-293334",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-paris-37675",
+"company": "Vestiairecollective",
+"title": "Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-05"
@@ -160,6 +160,18 @@
 "firstSeen": "2026-12-04"
 },
 {
+"id": "arbeitnow:Arbeitnow:software-design-engineer-eindhoven-150830",
+"company": "Invisix",
+"title": "Software Design Engineer",
+"location": "Eindhoven, Noord-Brabant, Netherlands",
+"remote": null,
+"posted": "2026-12-04",
+"url": "https://www.arbeitnow.nl/jobs/companies/invisix/software-design-engineer-eindhoven-150830",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-04"
+},
+{
 "id": "arbeitnow:Arbeitnow:senior-grafik-designer-project-coordinator-berlin-39100",
 "company": "fitbox GmbH",
 "title": "Senior Grafik Designer & Project Coordinator (m/w/d)",
@@ -196,30 +208,6 @@
 "firstSeen": "2026-12-04"
 },
 {
-"id": "arbeitnow:Arbeitnow:software-design-engineer-eindhoven-150830",
-"company": "Invisix",
-"title": "Software Design Engineer",
-"location": "Eindhoven, Noord-Brabant, Netherlands",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://www.arbeitnow.nl/jobs/companies/invisix/software-design-engineer-eindhoven-150830",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-04"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-product-experience-478401",
-"company": "capco",
-"title": "Senior Product Designer - Product & Experience",
-"location": "",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-product-designer-product-experience-478401",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-digital-product-designer-in-store-checkout-villeneuve-dascq-nord-296057",
 "company": "Decathlontechnology",
 "title": "Senior Digital Product Designer - In-Store Checkout (f/m/d)",
@@ -239,18 +227,6 @@
 "remote": null,
 "posted": "2026-12-03",
 "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/stagiair-ux-design-en-research-nunl-amsterdam-8936",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-04"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-ux-ui-designer-berlin-246451",
-"company": "All Your BI",
-"title": "Senior UX/UI Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/senior-ux-ui-designer-berlin-246451",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-04"
@@ -856,6 +832,18 @@
 "firstSeen": "2026-10-17"
 },
 {
+"id": "greenhouse:blacklane:8754732002",
+"company": "Blacklane",
+"title": "Senior Product Designer",
+"location": "Berlin, Munich",
+"remote": null,
+"posted": "2026-10-12",
+"url": "https://job-boards.greenhouse.io/blacklane/jobs/8754732002",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:blacklane:8754730002",
 "company": "Blacklane",
 "title": "Senior Product Designer",
@@ -875,18 +863,6 @@
 "remote": null,
 "posted": "2026-10-12",
 "url": "https://job-boards.greenhouse.io/blacklane/jobs/8754731002",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:blacklane:8754732002",
-"company": "Blacklane",
-"title": "Senior Product Designer",
-"location": "Berlin, Munich",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://job-boards.greenhouse.io/blacklane/jobs/8754732002",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

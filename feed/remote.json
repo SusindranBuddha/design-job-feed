@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-04T22:01:41Z",
+"generated": "2026-12-05T10:45:53Z",
 "region": "Remote",
-"count": 180,
+"count": 182,
 "jobs": [
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/armada/jobs/senior-mechanical-design-engineer-liquid-cooling-systems-1407026601",
+"company": "Armada",
+"title": "Senior Mechanical Design Engineer – Liquid Cooling Systems",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://himalayas.app/companies/armada/jobs/senior-mechanical-design-engineer-liquid-cooling-systems-1407026601?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-05"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments",
+"company": "Mercury",
+"title": "Senior Product Design Manager - Business Banking & Investments",
+"location": "Anywhere in the World",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-05"
+},
 {
 "id": "jobicy:Jobicy:166927",
 "company": "hims &#038; hers",
@@ -22,7 +46,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-04",
-"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-04"
@@ -106,7 +130,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-02",
-"url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
+"url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-03"
@@ -154,7 +178,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-02",
-"url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
+"url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -166,7 +190,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-01",
-"url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1",
+"url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -178,7 +202,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-01",
-"url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer",
+"url": "https://weworkremotely.com/remote-jobs/dropbox-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -190,7 +214,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-12-01",
-"url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+"url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-02"
@@ -334,7 +358,7 @@
 "location": "USA Only",
 "remote": "remote",
 "posted": "2026-11-27",
-"url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
+"url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-27"
@@ -400,18 +424,6 @@
 "firstSeen": "2026-11-25"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer",
-"company": "Ehvert Engineering Inc.",
-"title": "Fire Alarm & Fire Protection Design Engineer",
-"location": "Ukraine",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-25"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -442,7 +454,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-11-23",
-"url": "https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer",
+"url": "https://weworkremotely.com/remote-jobs/elation-health-senior-or-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-23"
@@ -490,7 +502,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-11-22",
-"url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
+"url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-22"
@@ -538,7 +550,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-11-21",
-"url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
+"url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-21"
@@ -670,7 +682,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-11-19",
-"url": "https://weworkremotely.com/remote-jobs/tebra-product-designer",
+"url": "https://weworkremotely.com/remote-jobs/tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-19"
@@ -796,6 +808,18 @@
 "firstSeen": "2026-11-11"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games",
+"company": "UserWise Services",
+"title": "Lead UI/UX Designer - Mobile Casual F2P Games",
+"location": "Serbia",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/staff-product-designer-6800743082",
 "company": "HighLevel",
 "title": "Staff Product Designer",
@@ -815,18 +839,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games",
-"company": "UserWise Services",
-"title": "Lead UI/UX Designer - Mobile Casual F2P Games",
-"location": "Serbia",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-07"
@@ -874,7 +886,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-11-05",
-"url": "https://weworkremotely.com/remote-jobs/breakthrough-design-group-senior-creative-web-designer",
+"url": "https://weworkremotely.com/remote-jobs/breakthrough-design-group-senior-creative-web-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-06"
@@ -902,6 +914,30 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-05"
+},
+{
+"id": "jobicy:Jobicy:159016",
+"company": "NetBox Labs",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://jobicy.com/jobs/159016-senior-product-designer-17",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-04"
+},
+{
+"id": "jobicy:Jobicy:158871",
+"company": "Tremendous",
+"title": "Senior Product Designer, Foundations",
+"location": "LATAM, Canada, USA",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://jobicy.com/jobs/158871-senior-product-designer-foundations",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-04"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/elation-health/jobs/staff-product-designer-7554171075",
@@ -1324,6 +1360,18 @@
 "firstSeen": "2026-10-21"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/codepath/jobs/senior-product-designer-1565625775",
+"company": "CodePath",
+"title": "Senior Product Designer",
+"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antarctica, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Bar",
+"remote": "remote",
+"posted": "2026-12-01",
+"url": "https://himalayas.app/companies/codepath/jobs/senior-product-designer-1565625775?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/mercor/jobs/design-systems-specialist-fully-remote-upto-80-hr-5591764381",
 "company": "Mercor",
 "title": "Design Systems Specialist - Fully Remote | Upto $80/hr",
@@ -1432,18 +1480,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/filevine/jobs/senior-product-designer-ai",
-"company": "Filevine",
-"title": "Senior Product Designer - AI",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/filevine/jobs/senior-product-designer-ai?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/zicasso/jobs/product-designer",
 "company": "Zicasso",
 "title": "Product Designer",
@@ -1523,18 +1559,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/questronix-corporation/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/panic-stations/jobs/system-designer-3-month-contract",
-"company": "Panic Stations",
-"title": "System Designer - 3 month contract",
-"location": "United Kingdom",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/panic-stations/jobs/system-designer-3-month-contract?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"
@@ -2014,7 +2038,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-10-07",
-"url": "https://weworkremotely.com/remote-jobs/contra-senior-3d-designer",
+"url": "https://weworkremotely.com/remote-jobs/contra-senior-3d-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-10-17"
@@ -2026,7 +2050,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-10-07",
-"url": "https://weworkremotely.com/remote-jobs/contra-senior-game-designer",
+"url": "https://weworkremotely.com/remote-jobs/contra-senior-game-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-10-17"
@@ -2050,7 +2074,7 @@
 "location": "Anywhere in the World",
 "remote": "remote",
 "posted": "2026-09-30",
-"url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer",
+"url": "https://weworkremotely.com/remote-jobs/seat-geek-senior-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-10-17"

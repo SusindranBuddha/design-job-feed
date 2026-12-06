@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-06T10:25:38Z",
+"generated": "2026-12-06T21:54:12Z",
 "region": "APAC",
 "count": 91,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:722ec8515dbc3316d21e1fb680406f37",
+"company": "WEBSPARKS PTE. LTD.",
+"title": "UX/UI Designer for GDT (Contract)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-designer-gdt-websparks-722ec8515dbc3316d21e1fb680406f37",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4500-6500 /Monthly",
+"firstSeen": "2026-12-06"
+},
 {
 "id": "mcf:MyCareersFuture:231453febae5d42a99dbb48236168fa4",
 "company": "CORNERSTONE GLOBAL PARTNERS PTE. LTD.",
@@ -920,19 +933,6 @@
 "region": "APAC",
 "salary": "SGD 1000-2000 /Monthly",
 "firstSeen": "2026-11-11"
-},
-{
-"id": "mcf:MyCareersFuture:1e00fe765e173140d7692857c9b48ffd",
-"company": "DOCTOR WORLD PTE. LTD.",
-"title": "Product Designer (UI/UX)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-06",
-"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-doctor-world-1e00fe765e173140d7692857c9b48ffd",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-6000 /Monthly",
-"firstSeen": "2026-11-06"
 },
 {
 "id": "greenhouse:zipcolimited:4719148006",

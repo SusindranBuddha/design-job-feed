@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-06T10:25:38Z",
+"generated": "2026-12-06T21:54:12Z",
 "region": "Nordics",
-"count": 60,
+"count": 61,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31819202",
+"company": "Agile Resources AB",
+"title": "Senior UX Lead inom digital produktion",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-06",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31819202",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-06"
+},
 {
 "id": "platsbanken:Platsbanken:31815296",
 "company": "Skatteverket",

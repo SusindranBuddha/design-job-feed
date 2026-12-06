@@ -1,19 +1,55 @@
 {
-"generated": "2026-12-05T21:55:02Z",
+"generated": "2026-12-06T10:25:38Z",
 "region": "Europe",
-"count": 74,
+"count": 77,
 "jobs": [
 {
-"id": "arbeitnow:Arbeitnow:product-designer-confirme-cdi-paris-theodo-experience-490521",
-"company": "Theodo",
-"title": "Product Designer confirmé - CDI Paris - Theodo Experience",
+"id": "arbeitnow:Arbeitnow:senior-design-systems-designer-london-18051",
+"company": "Perk",
+"title": "Senior Design Systems Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-06",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/perk/senior-design-systems-designer-london-18051",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-06"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-l5-manchester-202507",
+"company": "Street Group",
+"title": "Senior Product Designer - L5",
+"location": "Manchester",
+"remote": null,
+"posted": "2026-12-06",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/senior-product-designer-l5-manchester-202507",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-06"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-ai-agents-assistants-paris-485301",
+"company": "Dashlane",
+"title": "Senior Product Designer, AI Agents & Assistants",
 "location": "Paris",
 "remote": null,
 "posted": "2026-12-05",
-"url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
+"url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301",
 "source": "Arbeitnow",
 "region": "Europe",
-"firstSeen": "2026-12-05"
+"firstSeen": "2026-12-06"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-paris-267398",
+"company": "Dashlane",
+"title": "Senior Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-paris-267398",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-06"
 },
 {
 "id": "arbeitnow:Arbeitnow:production-equipment-designer-instruments-part-time-6-months-epalinges-81281",
@@ -64,6 +100,30 @@
 "firstSeen": "2026-12-05"
 },
 {
+"id": "arbeitnow:Arbeitnow:product-designer-confirme-cdi-paris-theodo-experience-490521",
+"company": "Theodo",
+"title": "Product Designer confirmé - CDI Paris - Theodo Experience",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-paris-37675",
+"company": "Vestiairecollective",
+"title": "Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
 "id": "arbeitnow:Arbeitnow:ux-designer-munich-6701",
 "company": "Sanovio",
 "title": "UX Designer",
@@ -88,18 +148,6 @@
 "firstSeen": "2026-12-05"
 },
 {
-"id": "arbeitnow:Arbeitnow:product-designer-paris-37675",
-"company": "Vestiairecollective",
-"title": "Product Designer",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
 "id": "arbeitnow:Arbeitnow:lead-product-designer-london-uk-147251",
 "company": "eucalyptus",
 "title": "Lead Product Designer, London, UK",
@@ -119,18 +167,6 @@
 "remote": "remote",
 "posted": "2026-12-04",
 "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-game-designer-systems-economy-fully-remote-berlin-62579",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-match-3-level-designer-new-game-london-6523",
-"company": "Supercell",
-"title": "Senior Match-3 Level Designer, New Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-match-3-level-designer-new-game-london-6523",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-05"
@@ -640,18 +676,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -659,6 +683,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

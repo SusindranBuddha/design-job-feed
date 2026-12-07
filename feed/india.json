@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "India",
-"count": 17,
+"count": 18,
 "jobs": [
+{
+"id": "smartrecruiters:SWIGGY:6000000001633443",
+"company": "Swiggy",
+"title": "Senior Product Designer",
+"location": "Bengaluru, in",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001633443",
+"source": "smartrecruiters",
+"region": "India",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "lever:gohighlevel:9f9f56ee-247c-44c8-a905-ecc3aa8f94bf",
 "company": "HighLevel",

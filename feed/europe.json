@@ -1,8 +1,80 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "Europe",
-"count": 72,
+"count": 67,
 "jobs": [
+{
+"id": "ashby:lendable:700d7fe4-51b2-4db0-ab38-d442e584e132",
+"company": "Lendable",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": "Hybrid",
+"posted": "2026-12-07",
+"url": "https://jobs.ashbyhq.com/Zable/700d7fe4-51b2-4db0-ab38-d442e584e132",
+"source": "ashby",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-ux-ui-designer-e-commerce-hamburg-175315",
+"company": "Pammys™ (dieseo GmbH)",
+"title": "Senior UX/UI Designer – E-Commerce (m/f/d)",
+"location": "Hamburg",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.arbeitnow.com/jobs/companies/pammys-dieseo-gmbh/senior-ux-ui-designer-e-commerce-hamburg-175315",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-information-design-london-17735",
+"company": "Conveo",
+"title": "Senior Product Designer (Information Design)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/conveo/senior-product-designer-information-design-london-17735",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-designer-rotterdam-184275",
+"company": "Handpicked",
+"title": "UX Designer",
+"location": "Rotterdam, Zuid-Holland, Nederland",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.arbeitnow.nl/jobs/companies/handpicked/ux-designer-rotterdam-184275",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-digital-design-engineer-fpga-munich-392256",
+"company": "Hypersonica",
+"title": "Senior Digital Design Engineer (FPGA)",
+"location": "Munich",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-digital-design-engineer-fpga-munich-392256",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "arbeitnow:Arbeitnow:mechanical-design-engineer-lausanne-407874",
+"company": "Harmattan Ai",
+"title": "Mechanical Design Engineer",
+"location": "Lausanne",
+"remote": null,
+"posted": "2026-12-06",
+"url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-design-engineer-lausanne-407874",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-design-systems-designer-london-18051",
 "company": "Perk",
@@ -88,6 +160,18 @@
 "firstSeen": "2026-12-05"
 },
 {
+"id": "arbeitnow:Arbeitnow:senior-product-designer-post-booking-experience-rotterdam-324532",
+"company": "housinganywhere",
+"title": "Senior Product Designer - Post Booking Experience",
+"location": "Rotterdam",
+"remote": null,
+"posted": "2026-12-05",
+"url": "https://www.arbeitnow.nl/jobs/companies/housinganywhere/senior-product-designer-post-booking-experience-rotterdam-324532",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-05"
+},
+{
 "id": "arbeitnow:Arbeitnow:product-designer-confirme-cdi-paris-theodo-experience-490521",
 "company": "Theodo",
 "title": "Product Designer confirmé - CDI Paris - Theodo Experience",
@@ -107,66 +191,6 @@
 "remote": null,
 "posted": "2026-12-05",
 "url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-post-booking-experience-rotterdam-324532",
-"company": "housinganywhere",
-"title": "Senior Product Designer - Post Booking Experience",
-"location": "Rotterdam",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.nl/jobs/companies/housinganywhere/senior-product-designer-post-booking-experience-rotterdam-324532",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:ux-designer-munich-6701",
-"company": "Sanovio",
-"title": "UX Designer",
-"location": "Munich",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-designer-london-293334",
-"company": "Ogilvy",
-"title": "Senior Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/senior-designer-london-293334",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:lead-product-designer-london-uk-147251",
-"company": "eucalyptus",
-"title": "Lead Product Designer, London, UK",
-"location": "",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/eucalyptus/lead-product-designer-london-uk-147251",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-game-designer-systems-economy-fully-remote-berlin-62579",
-"company": "SOFTGAMES",
-"title": "Senior Game Designer - Systems & Economy - Fully Remote",
-"location": "Remote job",
-"remote": "remote",
-"posted": "2026-12-04",
-"url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-game-designer-systems-economy-fully-remote-berlin-62579",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-05"
@@ -208,18 +232,6 @@
 "firstSeen": "2026-12-04"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-digital-product-designer-in-store-checkout-villeneuve-dascq-nord-296057",
-"company": "Decathlontechnology",
-"title": "Senior Digital Product Designer - In-Store Checkout (f/m/d)",
-"location": "Villeneuve-d'Ascq, Nord",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/senior-digital-product-designer-in-store-checkout-villeneuve-dascq-nord-296057",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "arbeitnow:Arbeitnow:stagiair-ux-design-en-research-nunl-amsterdam-8936",
 "company": "DPG Media",
 "title": "Stagiair UX Design en Research NU.nl",
@@ -244,18 +256,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "greenhouse:n26:8442200",
-"company": "N26",
-"title": "Conversational Banking : Conversation Designer",
-"location": "Barcelona",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "greenhouse:n26:8417496",
 "company": "N26",
 "title": "Conversational Banking : Conversation Designer",
@@ -263,6 +263,18 @@
 "remote": null,
 "posted": "2026-12-03",
 "url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-03"
+},
+{
+"id": "greenhouse:n26:8442200",
+"company": "N26",
+"title": "Conversational Banking : Conversation Designer",
+"location": "Barcelona",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-12-03"
@@ -314,18 +326,6 @@
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-11-26"
-},
-{
-"id": "ashby:lendable:a195d2de-1fc0-4baf-bf60-4c1c9a6683b5",
-"company": "Lendable",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": "Hybrid",
-"posted": "2026-11-25",
-"url": "https://jobs.ashbyhq.com/Zable/a195d2de-1fc0-4baf-bf60-4c1c9a6683b5",
-"source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-11-25"
 },
 {
 "id": "greenhouse:stripe:8397257",
@@ -532,18 +532,6 @@
 "firstSeen": "2026-10-21"
 },
 {
-"id": "ashby:perk:3ec33996-74e4-4466-8b88-d9e9dad6e48f",
-"company": "Perk (TravelPerk)",
-"title": "Senior Design Systems Designer",
-"location": "Barcelona",
-"remote": "Hybrid",
-"posted": "2026-10-21",
-"url": "https://jobs.ashbyhq.com/Perk/3ec33996-74e4-4466-8b88-d9e9dad6e48f",
-"source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-10-21"
-},
-{
 "id": "greenhouse:raisin:5008476101",
 "company": "Raisin",
 "title": "Digital Designer, Growth",
@@ -592,18 +580,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7861866",
-"company": "Intercom",
-"title": "Senior Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862050",
 "company": "Intercom",
 "title": "Senior Product Designer",
@@ -611,6 +587,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862050",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7861866",
+"company": "Intercom",
+"title": "Senior Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
@@ -791,54 +779,6 @@
 "remote": null,
 "posted": "2026-10-26",
 "url": "https://job-boards.greenhouse.io/contentful/jobs/8223747",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "ashby:perk:78dafbf1-0f6d-46b7-b71a-2c59f7af31cf",
-"company": "Perk (TravelPerk)",
-"title": "Senior Design Systems Designer",
-"location": "London",
-"remote": "Hybrid",
-"posted": "2026-10-15",
-"url": "https://jobs.ashbyhq.com/Perk/78dafbf1-0f6d-46b7-b71a-2c59f7af31cf",
-"source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:blacklane:8754732002",
-"company": "Blacklane",
-"title": "Senior Product Designer",
-"location": "Berlin, Munich",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://job-boards.greenhouse.io/blacklane/jobs/8754732002",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:blacklane:8754730002",
-"company": "Blacklane",
-"title": "Senior Product Designer",
-"location": "Barcelona, Madrid",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://job-boards.greenhouse.io/blacklane/jobs/8754730002",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:blacklane:8754731002",
-"company": "Blacklane",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://job-boards.greenhouse.io/blacklane/jobs/8754731002",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

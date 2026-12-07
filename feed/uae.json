@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "UAE",
-"count": 9,
+"count": 10,
 "jobs": [
+{
+"id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8847603-multimedia-designer",
+"company": "Property Finder",
+"title": "Multimedia Designer",
+"location": "",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://propertyfinder.teamtailor.com/jobs/8847603-multimedia-designer",
+"source": "teamtailor",
+"region": "UAE",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "smartrecruiters:DeliveryHero:744000162547160",
 "company": "talabat",

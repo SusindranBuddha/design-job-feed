@@ -1,8 +1,92 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "Remote",
-"count": 190,
+"count": 193,
 "jobs": [
+{
+"id": "jobicy:Jobicy:167826",
+"company": "Proof",
+"title": "Product Design Lead (Canada)",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://jobicy.com/jobs/167826-product-design-lead-canada",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time",
+"company": "Kubegrade",
+"title": "Senior UI/UX Designer (part-time)",
+"location": "Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam",
+"remote": "remote",
+"posted": "2026-11-30",
+"url": "https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/axone-sys/jobs/ux-designer",
+"company": "AXONE SYS",
+"title": "UX Designer",
+"location": "Morocco",
+"remote": "remote",
+"posted": "2026-11-21",
+"url": "https://himalayas.app/companies/axone-sys/jobs/ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/shopmy/jobs/senior-or-lead-product-designer",
+"company": "ShopMy",
+"title": "Senior or Lead Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/shopmy/jobs/senior-or-lead-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/emetlab/jobs/ui-ux-designer",
+"company": "Emetlab",
+"title": "UI/UX Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/emetlab/jobs/ui-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer",
+"company": "ALTEN",
+"title": "2900 UX/UI Designer",
+"location": "Mexico",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer",
+"company": "Cultivar Asia Pte Ltd (EA License 19C9782)",
+"title": "Senior UX/UI Designer",
+"location": "Singapore",
+"remote": "remote",
+"posted": "2026-10-08",
+"url": "https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "ashby:clera:ba583aa3-aad9-4878-b25d-799b673f5b2d",
 "company": "Clera",
@@ -580,6 +664,18 @@
 "firstSeen": "2026-11-25"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada",
+"company": "Ehvert Engineering Inc.",
+"title": "Senior ICT Designer (Canada)",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-11-25",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-25"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/givelify/jobs/lead-product-designer",
 "company": "Givelify",
 "title": "Lead Product Designer",
@@ -1012,6 +1108,30 @@
 "firstSeen": "2026-11-07"
 },
 {
+"id": "jobicy:Jobicy:159175",
+"company": "Envato",
+"title": "Senior Product Designer - Visual Craft & AI",
+"location": "Australia, New Zealand",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://jobicy.com/jobs/159175-senior-product-designer-visual-craft-ai",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-06"
+},
+{
+"id": "jobicy:Jobicy:159345",
+"company": "CodePath",
+"title": "Senior Product Designer",
+"location": "LATAM, Canada, Europe, USA",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://jobicy.com/jobs/159345-senior-product-designer-18",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-06"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ondo-finance/jobs/senior-product-designer-design-systems",
 "company": "Ondo Finance",
 "title": "Senior Product Designer, Design Systems",
@@ -1094,30 +1214,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-04"
-},
-{
-"id": "jobicy:Jobicy:158603",
-"company": "Docplanner",
-"title": "Lead Product Designer (100% Remote within Poland)",
-"location": "Poland",
-"remote": "remote",
-"posted": "2026-12-04",
-"url": "https://jobicy.com/jobs/158603-lead-product-designer-100-remote-within-poland",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-03"
-},
-{
-"id": "jobicy:Jobicy:154455",
-"company": "Ashby",
-"title": "Staff Design Engineer - Canada",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-12-04",
-"url": "https://jobicy.com/jobs/154455-staff-design-engineer-canada",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-03"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
@@ -1780,18 +1876,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/orchata/jobs/ux-ui-designer",
-"company": "Orchata",
-"title": "UX/UI Designer",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-10-08",
-"url": "https://himalayas.app/companies/orchata/jobs/ux-ui-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/staff-product-designer",
 "company": "HighLevel",
 "title": "Staff Product Designer",
@@ -1996,30 +2080,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/healthcare-to-ux-design-career-changer-apprenticeship",
-"company": "UX Woman",
-"title": "Healthcare to UX Design Career Changer Apprenticeship",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ux-woman/jobs/healthcare-to-ux-design-career-changer-apprenticeship?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/entry-level-ux-design-apprenticeship-8120143837",
-"company": "UX Woman",
-"title": "Entry Level UX Design Apprenticeship",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ux-woman/jobs/entry-level-ux-design-apprenticeship-8120143837?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/education-to-ux-design-career-changer-apprenticeship",
 "company": "UX Woman",
 "title": "Education to UX Design Career Changer Apprenticeship",
@@ -2027,30 +2087,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/ux-woman/jobs/education-to-ux-design-career-changer-apprenticeship?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/sales-to-ux-design-career-changer-apprenticeship",
-"company": "UX Woman",
-"title": "Sales to UX Design Career Changer Apprenticeship",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ux-woman/jobs/sales-to-ux-design-career-changer-apprenticeship?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/marketing-to-ux-design-career-changer-apprenticeship",
-"company": "UX Woman",
-"title": "Marketing to UX Design Career Changer Apprenticeship",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ux-woman/jobs/marketing-to-ux-design-career-changer-apprenticeship?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

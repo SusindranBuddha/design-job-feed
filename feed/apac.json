@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "APAC",
-"count": 91,
+"count": 89,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:af358a4018fd5140b975ad1b8775fc48",
+"company": "AMBITION GROUP SINGAPORE PTE. LTD.",
+"title": "Senior Product designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-product-designer-ambition-group-singapore-af358a4018fd5140b975ad1b8775fc48",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6000-7500 /Monthly",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "mcf:MyCareersFuture:722ec8515dbc3316d21e1fb680406f37",
 "company": "WEBSPARKS PTE. LTD.",
@@ -339,32 +352,6 @@
 "firstSeen": "2026-12-01"
 },
 {
-"id": "mcf:MyCareersFuture:012745043edde5a3e4df8a19edc94ada",
-"company": "TALENTSIS PTE. LTD.",
-"title": "Electrical System Design Engineer – Data Centre",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/engineering/electrical-system-design-engineer-%E2%80%93-data-centre-talentsis-012745043edde5a3e4df8a19edc94ada",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:637af31c18a07738c5cb900525312bc2",
-"company": "TALENTSIS PTE. LTD.",
-"title": "Electrical System Design Engineer – Data Centre",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/engineering/electrical-system-design-engineer-%E2%80%93-data-centre-talentsis-637af31c18a07738c5cb900525312bc2",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-12-01"
-},
-{
 "id": "mcf:MyCareersFuture:a12df39390822fe09a87a61516e1d091",
 "company": "THE GREAT EASTERN LIFE ASSURANCE COMPANY LIMITED",
 "title": "AVP, User Experience Design",
@@ -688,18 +675,6 @@
 "region": "APAC",
 "salary": "SGD 6500-7100 /Monthly",
 "firstSeen": "2026-11-19"
-},
-{
-"id": "smartrecruiters:Grab:744000162222689",
-"company": "Grab",
-"title": "Senior Product Designer, Online Deliveries",
-"location": "Petaling Jaya, my",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://jobs.smartrecruiters.com/Grab/744000162222689",
-"source": "smartrecruiters",
-"region": "APAC",
-"firstSeen": "2026-11-18"
 },
 {
 "id": "mcf:MyCareersFuture:d21df79a818a335d79fd3742b80f94b3",

@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-06T21:54:12Z",
+"generated": "2026-12-07T11:36:56Z",
 "region": "Nordics",
-"count": 61,
+"count": 57,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31820491",
+"company": "SAAB Aktiebolag",
+"title": "Submarine Designer",
+"location": "Lund",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31820491",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "platsbanken:Platsbanken:31819967",
+"company": "Agile Resources AB",
+"title": "Senior UX Lead – digital produktion",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31819967",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-07"
+},
 {
 "id": "platsbanken:Platsbanken:31819202",
 "company": "Agile Resources AB",
@@ -208,18 +232,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "platsbanken:Platsbanken:31799977",
-"company": "Sway Sourcing Sweden Aktiebolag",
-"title": "UX/UI-designer med gränssnittsutveckling",
-"location": "Gävle",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31799977",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "platsbanken:Platsbanken:31802754",
 "company": "Soros Consulting AB",
 "title": "Design Engineer Media Routing",
@@ -227,18 +239,6 @@
 "remote": null,
 "posted": "2026-12-01",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31802754",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "platsbanken:Platsbanken:31799433",
-"company": "Veritaz AB",
-"title": "Design Engineer Media Routing (Cable Harness & Air Pipes) - 21135",
-"location": "Södertälje",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31799433",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-02"
@@ -287,18 +287,6 @@
 "remote": null,
 "posted": "2026-11-26",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782800",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "platsbanken:Platsbanken:31783564",
-"company": "Sway Sourcing Sweden Aktiebolag",
-"title": "UX-designer inom användarundersökningar – Stockholm",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31783564",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-26"
@@ -448,30 +436,6 @@
 "firstSeen": "2026-11-10"
 },
 {
-"id": "platsbanken:Platsbanken:31699733",
-"company": "Vibrant World AB",
-"title": "UX/UI-Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-06",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31699733",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-07"
-},
-{
-"id": "platsbanken:Platsbanken:31696431",
-"company": "Tata Technologies Nordics AB",
-"title": "System Designer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-11-06",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31696431",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-06"
-},
-{
 "id": "greenhouse:oura:4476343009",
 "company": "Oura",
 "title": "Staff Antenna Design Engineer",
@@ -518,18 +482,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-29"
-},
-{
-"id": "platsbanken:Platsbanken:31636620",
-"company": "Embark Studios AB",
-"title": "UX Artist - ARC Raiders",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-10-23",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31636620",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-10-23"
 },
 {
 "id": "greenhouse:relex:8039875003",
@@ -628,18 +580,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8530664002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "New York, New York, United States; Remote - United States",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8531119002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -647,6 +587,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8530664002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "New York, New York, United States; Remote - United States",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-07T11:36:56Z",
+"generated": "2026-12-08T03:33:40Z",
 "region": "Remote",
-"count": 193,
+"count": 195,
 "jobs": [
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us",
+"company": "AECOM",
+"title": "ICT Designer, Remote (US)",
+"location": "USA Only",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-08"
+},
+{
+"id": "remoteok:Remote OK:1138678",
+"company": "Tithely",
+"title": "Sr. Product Designer",
+"location": "US Only",
+"remote": "remote",
+"posted": "2026-12-06",
+"url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
+"source": "Remote OK",
+"region": "Remote",
+"firstSeen": "2026-12-08"
+},
 {
 "id": "jobicy:Jobicy:167826",
 "company": "Proof",
@@ -16,30 +40,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time",
-"company": "Kubegrade",
-"title": "Senior UI/UX Designer (part-time)",
-"location": "Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam",
-"remote": "remote",
-"posted": "2026-11-30",
-"url": "https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/axone-sys/jobs/ux-designer",
-"company": "AXONE SYS",
-"title": "UX Designer",
-"location": "Morocco",
-"remote": "remote",
-"posted": "2026-11-21",
-"url": "https://himalayas.app/companies/axone-sys/jobs/ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/shopmy/jobs/senior-or-lead-product-designer",
 "company": "ShopMy",
 "title": "Senior or Lead Product Designer",
@@ -47,42 +47,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/shopmy/jobs/senior-or-lead-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/emetlab/jobs/ui-ux-designer",
-"company": "Emetlab",
-"title": "UI/UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/emetlab/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer",
-"company": "ALTEN",
-"title": "2900 UX/UI Designer",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer",
-"company": "Cultivar Asia Pte Ltd (EA License 19C9782)",
-"title": "Senior UX/UI Designer",
-"location": "Singapore",
-"remote": "remote",
-"posted": "2026-10-08",
-"url": "https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-07"
@@ -395,18 +359,6 @@
 "remote": "remote",
 "posted": "2026-12-03",
 "url": "https://himalayas.app/companies/luxury-presence/jobs/staff-product-designer-design-systems?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-04"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/cdw/jobs/sr-product-designer",
-"company": "CDW",
-"title": "Sr. Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://himalayas.app/companies/cdw/jobs/sr-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-04"
@@ -784,6 +736,18 @@
 "firstSeen": "2026-11-22"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
+"company": "Reflex Media, Inc.",
+"title": "UI/UX Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-21"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/people-can-fly/jobs/technical-ui-ux-designer",
 "company": "People Can Fly",
 "title": "Technical UI/UX Designer",
@@ -839,18 +803,6 @@
 "remote": "remote",
 "posted": "2026-11-01",
 "url": "https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-21"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
-"company": "Reflex Media, Inc.",
-"title": "UI/UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-08",
-"url": "https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-21"
@@ -1507,7 +1459,7 @@
 "id": "lever:contentsquare:af15ce6a-4685-47b8-9143-9b0d829bc053",
 "company": "Contentsquare (incl. Hotjar)",
 "title": "Staff Product Designer, AI (East Coast)",
-"location": "New York, New York",
+"location": "Philadelphia, Pennsylvania",
 "remote": "remote",
 "posted": "2026-10-22",
 "url": "https://jobs.lever.co/contentsquare/af15ce6a-4685-47b8-9143-9b0d829bc053",
@@ -1586,6 +1538,42 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-21"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/zicasso/jobs/product-designer",
+"company": "Zicasso",
+"title": "Product Designer",
+"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/zicasso/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/david-kennedy-recruitment/jobs/product-designer",
+"company": "David Kennedy Recruitment",
+"title": "Product Designer",
+"location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germa",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/orchata/jobs/ux-ui-designer",
+"company": "Orchata",
+"title": "UX/UI Designer",
+"location": "Mexico",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/orchata/jobs/ux-ui-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/codepath/jobs/senior-product-designer-1565625775",
@@ -1708,18 +1696,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/zicasso/jobs/product-designer",
-"company": "Zicasso",
-"title": "Product Designer",
-"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/zicasso/jobs/product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager",
 "company": "Modash OÜ",
 "title": "Senior Product Designer/Product Manager",
@@ -1739,18 +1715,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/accelint/jobs/senior-product-designer-7795120682?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/rippling/jobs/product-design-lead-hris",
-"company": "Rippling",
-"title": "Product Design Lead, HRIS",
-"location": "India",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/rippling/jobs/product-design-lead-hris?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"
@@ -1876,6 +1840,78 @@
 "firstSeen": "2026-10-18"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/huzzle/jobs/senior-product-designer-ui-ux-product-design",
+"company": "Huzzle",
+"title": "Senior Product Designer (UI/UX & Product Design)",
+"location": "South Africa",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/huzzle/jobs/senior-product-designer-ui-ux-product-design?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/healthcare-to-ux-design-career-changer-apprenticeship",
+"company": "UX Woman",
+"title": "Healthcare to UX Design Career Changer Apprenticeship",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/ux-woman/jobs/healthcare-to-ux-design-career-changer-apprenticeship?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/entry-level-ux-design-apprenticeship-8120143837",
+"company": "UX Woman",
+"title": "Entry Level UX Design Apprenticeship",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/ux-woman/jobs/entry-level-ux-design-apprenticeship-8120143837?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/sales-to-ux-design-career-changer-apprenticeship",
+"company": "UX Woman",
+"title": "Sales to UX Design Career Changer Apprenticeship",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/ux-woman/jobs/sales-to-ux-design-career-changer-apprenticeship?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ux-woman/jobs/marketing-to-ux-design-career-changer-apprenticeship",
+"company": "UX Woman",
+"title": "Marketing to UX Design Career Changer Apprenticeship",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/ux-woman/jobs/marketing-to-ux-design-career-changer-apprenticeship?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/tahche-outsourcing-services-inc/jobs/senior-ux-designer",
+"company": "Tahche Outsourcing Services Inc",
+"title": "Senior UX Designer",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/tahche-outsourcing-services-inc/jobs/senior-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/staff-product-designer",
 "company": "HighLevel",
 "title": "Staff Product Designer",
@@ -1884,6 +1920,18 @@
 "posted": "2026-12-06",
 "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer?utm_source=api",
 "source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "ashby:linear:ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+"company": "Linear",
+"title": "Senior / Staff Product Designer",
+"location": "Europe",
+"remote": "Remote",
+"posted": "2026-12-05",
+"url": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+"source": "ashby",
 "region": "Remote",
 "firstSeen": "2026-10-17"
 },
@@ -2032,18 +2080,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/huzzle/jobs/senior-product-designer-ui-ux-product-design",
-"company": "Huzzle",
-"title": "Senior Product Designer (UI/UX & Product Design)",
-"location": "South Africa",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/huzzle/jobs/senior-product-designer-ui-ux-product-design?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ethos/jobs/principal-product-designer-7539151913",
 "company": "Ethos",
 "title": "Principal Product Designer",
@@ -2171,18 +2207,6 @@
 "remote": "remote",
 "posted": "2026-10-11",
 "url": "https://himalayas.app/companies/xad-technologies/jobs/ui-ux-designer-remote-1150977632?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/tahche-outsourcing-services-inc/jobs/senior-ux-designer",
-"company": "Tahche Outsourcing Services Inc",
-"title": "Senior UX Designer",
-"location": "Philippines",
-"remote": "remote",
-"posted": "2026-10-08",
-"url": "https://himalayas.app/companies/tahche-outsourcing-services-inc/jobs/senior-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

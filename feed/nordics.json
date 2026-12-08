@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-07T11:36:56Z",
+"generated": "2026-12-08T03:33:40Z",
 "region": "Nordics",
-"count": 57,
+"count": 55,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31823481",
+"company": "markley Konsult AB",
+"title": "Senior Mechanical Design Engineer",
+"location": "Jönköping",
+"remote": null,
+"posted": "2026-12-07",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31823481",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-08"
+},
 {
 "id": "platsbanken:Platsbanken:31820491",
 "company": "SAAB Aktiebolag",
@@ -232,30 +244,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "platsbanken:Platsbanken:31802754",
-"company": "Soros Consulting AB",
-"title": "Design Engineer Media Routing",
-"location": "Södertälje",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802754",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "platsbanken:Platsbanken:31795354",
-"company": "Valora bemanning AB",
-"title": "Senior Service Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31795354",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-01"
-},
-{
 "id": "platsbanken:Platsbanken:31792937",
 "company": "Agile Resources AB",
 "title": "Senior UX-designer för webb och mobil",
@@ -300,18 +288,6 @@
 "posted": "2026-11-25",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4519420009",
 "source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "platsbanken:Platsbanken:31776818",
-"company": "H & M Hennes & Mauritz GBC AB",
-"title": "Technical Fit Designer H&M Womenswear",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31776818",
-"source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-25"
 },
@@ -580,18 +556,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8530664002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -599,6 +563,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

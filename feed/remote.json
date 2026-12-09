@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-08T03:33:40Z",
+"generated": "2026-12-09T00:44:27Z",
 "region": "Remote",
-"count": 195,
+"count": 200,
 "jobs": [
+{
+"id": "ashby:clera:1c452170-7c3e-444d-9497-8de08d2f7546",
+"company": "Clera",
+"title": "Member of Technical Staff, Design Engineer",
+"location": "New York",
+"remote": "Remote",
+"posted": "2026-12-08",
+"url": "https://jobs.ashbyhq.com/Clera/1c452170-7c3e-444d-9497-8de08d2f7546",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "jobicy:Jobicy:168065",
+"company": "Foundry for Good",
+"title": "Product Designer",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/168065-product-designer-9",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer",
+"company": "Thrivent Financial for Lutherans",
+"title": "Staff Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-10-18",
+"url": "https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us",
 "company": "AECOM",
@@ -36,6 +72,18 @@
 "posted": "2026-12-07",
 "url": "https://jobicy.com/jobs/167826-product-design-lead-canada",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer",
+"company": "Cultivar Asia Pte Ltd (EA License 19C9782)",
+"title": "Senior UX/UI Designer",
+"location": "Singapore",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-07"
 },
@@ -304,18 +352,6 @@
 "firstSeen": "2026-12-05"
 },
 {
-"id": "jobicy:Jobicy:166927",
-"company": "hims &#038; hers",
-"title": "Sr. Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-04",
-"url": "https://jobicy.com/jobs/166927-sr-product-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-cards-credit",
 "company": "Mercury",
 "title": "Senior Product Designer - Cards & Credit",
@@ -508,6 +544,18 @@
 "firstSeen": "2026-12-02"
 },
 {
+"id": "greenhouse:consensys:8397772",
+"company": "Consensys",
+"title": "Product Designer, Money",
+"location": "UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote",
+"remote": null,
+"posted": "2026-12-08",
+"url": "https://job-boards.greenhouse.io/consensys/jobs/8397772",
+"source": "greenhouse",
+"region": "Remote",
+"firstSeen": "2026-12-01"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/everon/jobs/system-designer-iii",
 "company": "Everon",
 "title": "System Designer III",
@@ -516,18 +564,6 @@
 "posted": "2026-12-01",
 "url": "https://himalayas.app/companies/everon/jobs/system-designer-iii?utm_source=api",
 "source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "greenhouse:consensys:8397772",
-"company": "Consensys",
-"title": "Product Designer, Money",
-"location": "UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://job-boards.greenhouse.io/consensys/jobs/8397772",
-"source": "greenhouse",
 "region": "Remote",
 "firstSeen": "2026-12-01"
 },
@@ -600,6 +636,18 @@
 "posted": "2026-11-27",
 "url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-11-27"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine",
+"company": "Ehvert Engineering Inc.",
+"title": "ICT Designer (Ukraine)",
+"location": "Ukraine",
+"remote": "remote",
+"posted": "2026-11-26",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-27"
 },
@@ -748,18 +796,6 @@
 "firstSeen": "2026-11-21"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/people-can-fly/jobs/technical-ui-ux-designer",
-"company": "People Can Fly",
-"title": "Technical UI/UX Designer",
-"location": "Poland",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://himalayas.app/companies/people-can-fly/jobs/technical-ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-21"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
 "company": "Gusto, Inc.",
 "title": "Staff Product Designer",
@@ -791,6 +827,18 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-21"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149",
+"company": "Ehvert Engineering Inc.",
+"title": "ICT Design Engineer (Information and Communications Technology)",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-21"
@@ -1000,6 +1048,66 @@
 "firstSeen": "2026-11-11"
 },
 {
+"id": "jobicy:Jobicy:159605",
+"company": "Canonical",
+"title": "Visual Designer",
+"location": "EMEA",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/159605-visual-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
+"id": "jobicy:Jobicy:159604",
+"company": "Canonical",
+"title": "UX Designer - Infrastructure",
+"location": "EMEA",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
+"id": "jobicy:Jobicy:159592",
+"company": "Canonical",
+"title": "Staff Design Engineer - Cloud Networking UX",
+"location": "EMEA",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/159592-staff-design-engineer-cloud-networking-ux",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
+"id": "jobicy:Jobicy:159602",
+"company": "Canonical",
+"title": "UX Designer - Design systems",
+"location": "EMEA",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/159602-ux-designer-design-systems",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
+"id": "jobicy:Jobicy:154773",
+"company": "DuckDuckGo",
+"title": "Senior Product Designer, Design Systems",
+"location": "Anywhere",
+"remote": "remote",
+"posted": "2026-12-08",
+"url": "https://jobicy.com/jobs/154773-senior-product-designer-design-systems",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-07"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games",
 "company": "UserWise Services",
 "title": "Lead UI/UX Designer - Mobile Casual F2P Games",
@@ -1127,18 +1235,6 @@
 "remote": "remote",
 "posted": "2026-12-05",
 "url": "https://jobicy.com/jobs/159016-senior-product-designer-17",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-04"
-},
-{
-"id": "jobicy:Jobicy:158871",
-"company": "Tremendous",
-"title": "Senior Product Designer, Foundations",
-"location": "LATAM, Canada, USA",
-"remote": "remote",
-"posted": "2026-12-05",
-"url": "https://jobicy.com/jobs/158871-senior-product-designer-foundations",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-11-04"
@@ -1540,13 +1636,13 @@
 "firstSeen": "2026-10-21"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/zicasso/jobs/product-designer",
-"company": "Zicasso",
-"title": "Product Designer",
-"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/premier-global-links/jobs/product-design-lead",
+"company": "Premier Global Links",
+"title": "Product Design Lead",
+"location": "United States",
 "remote": "remote",
-"posted": "2026-12-07",
-"url": "https://himalayas.app/companies/zicasso/jobs/product-designer?utm_source=api",
+"posted": "2026-12-08",
+"url": "https://himalayas.app/companies/premier-global-links/jobs/product-design-lead?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"
@@ -1583,18 +1679,6 @@
 "remote": "remote",
 "posted": "2026-12-01",
 "url": "https://himalayas.app/companies/codepath/jobs/senior-product-designer-1565625775?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/mercor/jobs/design-systems-specialist-fully-remote-upto-80-hr-5591764381",
-"company": "Mercor",
-"title": "Design Systems Specialist - Fully Remote | Upto $80/hr",
-"location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Br",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://himalayas.app/companies/mercor/jobs/design-systems-specialist-fully-remote-upto-80-hr-5591764381?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"
@@ -1828,18 +1912,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/premier-global-links/jobs/product-design-lead",
-"company": "Premier Global Links",
-"title": "Product Design Lead",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-09",
-"url": "https://himalayas.app/companies/premier-global-links/jobs/product-design-lead?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/huzzle/jobs/senior-product-designer-ui-ux-product-design",
 "company": "Huzzle",
 "title": "Senior Product Designer (UI/UX & Product Design)",
@@ -1955,18 +2027,6 @@
 "remote": null,
 "posted": "2026-12-01",
 "url": "https://job-boards.greenhouse.io/clearstreet/jobs/8241344",
-"source": "greenhouse",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:vercel:6128387004",
-"company": "Vercel",
-"title": "Presentation Designer",
-"location": "Hybrid - San Francisco, New York City",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://job-boards.greenhouse.io/vercel/jobs/6128387004",
 "source": "greenhouse",
 "region": "Remote",
 "firstSeen": "2026-10-17"

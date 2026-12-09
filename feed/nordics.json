@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-09T00:44:27Z",
+"generated": "2026-12-09T14:55:39Z",
 "region": "Nordics",
-"count": 52,
+"count": 53,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31833479",
+"company": "Framna Sweden AB",
+"title": "Product Designer",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31833479",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "platsbanken:Platsbanken:31832978",
+"company": "Soros Consulting AB",
+"title": "UX/UI Designer (Gävle)",
+"location": "Gävle",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31832978",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "platsbanken:Platsbanken:31830894",
+"company": "Soros Consulting AB",
+"title": "Infotainment UX Designer (Göteborg)",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31830894",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "platsbanken:Platsbanken:31830961",
+"company": "AVL MTC Motortestcenter AB",
+"title": "Lead Design Engineer/Technical Lead Engineer - Fordonsindustrin",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31830961",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-09"
+},
 {
 "id": "platsbanken:Platsbanken:31829524",
 "company": "Soros Consulting AB",
@@ -160,18 +208,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "platsbanken:Platsbanken:31807193",
-"company": "Beyond Gravity Sweden AB",
-"title": "Electrical Harness Design Engineer to Beyond Gravity Linköping",
-"location": "Linköping",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31807193",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "platsbanken:Platsbanken:31804137",
 "company": "Soros Consulting AB",
 "title": "UX/UI Designer",
@@ -275,18 +311,6 @@
 "remote": null,
 "posted": "2026-11-24",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31770827",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "platsbanken:Platsbanken:31768247",
-"company": "Sway Sourcing Sweden Aktiebolag",
-"title": "Senior Product Designer – Cross-Platform UX/UI, Stockholm",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31768247",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-24"
@@ -422,18 +446,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-22"
-},
-{
-"id": "lever:spotify:f02fb195-ba10-40bd-a926-0318a34a7fae",
-"company": "Spotify",
-"title": "Staff Product Designer - Platform Design",
-"location": "London",
-"remote": "hybrid",
-"posted": "2026-10-21",
-"url": "https://jobs.lever.co/spotify/f02fb195-ba10-40bd-a926-0318a34a7fae",
-"source": "lever",
-"region": "Nordics",
-"firstSeen": "2026-10-21"
 },
 {
 "id": "greenhouse:oura:4207833009",

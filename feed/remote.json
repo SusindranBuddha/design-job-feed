@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-09T00:44:27Z",
+"generated": "2026-12-09T14:55:39Z",
 "region": "Remote",
-"count": 200,
+"count": 199,
 "jobs": [
+{
+"id": "jobicy:Jobicy:168159",
+"company": "Teleport",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://jobicy.com/jobs/168159-senior-product-designer-23",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/unify-america/jobs/sr-product-designer",
+"company": "Unify America",
+"title": "Sr. Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://himalayas.app/companies/unify-america/jobs/sr-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
+"company": "NECSWS",
+"title": "Senior Service Designer - 12 week contract",
+"location": "UK Only",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing",
+"company": "Mercury",
+"title": "Senior Product Designer - Invoicing",
+"location": "Anywhere in the World",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-09"
+},
 {
 "id": "ashby:clera:1c452170-7c3e-444d-9497-8de08d2f7546",
 "company": "Clera",
@@ -28,13 +76,13 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer",
-"company": "Thrivent Financial for Lutherans",
-"title": "Staff Product Designer",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/momentum-io/jobs/principal-product-designer-contract-or-fte",
+"company": "Momentum IO",
+"title": "Principal Product Designer (contract or FTE)",
 "location": "United States",
 "remote": "remote",
-"posted": "2026-10-18",
-"url": "https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer?utm_source=api",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/momentum-io/jobs/principal-product-designer-contract-or-fte?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-09"
@@ -108,42 +156,6 @@
 "posted": "2026-12-06",
 "url": "https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
-"id": "jobicy:Jobicy:167707",
-"company": "Truelogic",
-"title": "Senior Production/Studio Designer (Part-Time) - Advertising",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-12-06",
-"url": "https://jobicy.com/jobs/167707-senior-production-studio-designer-part-time-advertising",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
-"id": "jobicy:Jobicy:167631",
-"company": "Beyond Sports",
-"title": "Senior Freelance Product Designer",
-"location": "UK",
-"remote": "remote",
-"posted": "2026-12-06",
-"url": "https://jobicy.com/jobs/167631-senior-freelance-product-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
-"id": "jobicy:Jobicy:167605",
-"company": "Fluxon",
-"title": "Senior Product Designer",
-"location": "Lithuania",
-"remote": "remote",
-"posted": "2026-12-06",
-"url": "https://jobicy.com/jobs/167605-senior-product-designer-22",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-06"
 },
@@ -264,18 +276,6 @@
 "posted": "2026-12-05",
 "url": "https://jobs.ashbyhq.com/Clera/1f147f32-506a-4344-af89-c405ab77afee",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "jobicy:Jobicy:167511",
-"company": "Luxury Presence",
-"title": "Staff Product Designer, Design Systems",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-05",
-"url": "https://jobicy.com/jobs/167511-staff-product-designer-design-systems",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-05"
 },
@@ -528,18 +528,6 @@
 "posted": "2026-12-01",
 "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/reddit/jobs/senior-product-designer-growth",
-"company": "Reddit",
-"title": "Senior Product Designer, Growth",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-30",
-"url": "https://himalayas.app/companies/reddit/jobs/senior-product-designer-growth?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-02"
 },
@@ -1048,6 +1036,18 @@
 "firstSeen": "2026-11-11"
 },
 {
+"id": "jobicy:Jobicy:159806",
+"company": "Reddit",
+"title": "Principal UX Engineer, Ads",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://jobicy.com/jobs/159806-principal-ux-engineer-ads",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-08"
+},
+{
 "id": "jobicy:Jobicy:159605",
 "company": "Canonical",
 "title": "Visual Designer",
@@ -1226,18 +1226,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-05"
-},
-{
-"id": "jobicy:Jobicy:159016",
-"company": "NetBox Labs",
-"title": "Senior Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-05",
-"url": "https://jobicy.com/jobs/159016-senior-product-designer-17",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-04"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/elation-health/jobs/staff-product-designer-7554171075",
@@ -1612,18 +1600,6 @@
 "firstSeen": "2026-10-21"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/bungie/jobs/senior-investment-designer-rewards-and-commerce",
-"company": "Bungie",
-"title": "Senior Investment Designer (Rewards and Commerce)",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/bungie/jobs/senior-investment-designer-rewards-and-commerce?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-21"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/workiva/jobs/principal-experience-designer-visual-design-design-systems",
 "company": "Workiva",
 "title": "Principal Experience Designer - Visual Design & Design Systems",
@@ -1634,6 +1610,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-21"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/rippling/jobs/product-design-lead-hris",
+"company": "Rippling",
+"title": "Product Design Lead, HRIS",
+"location": "India",
+"remote": "remote",
+"posted": "2026-12-09",
+"url": "https://himalayas.app/companies/rippling/jobs/product-design-lead-hris?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-18"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/premier-global-links/jobs/product-design-lead",

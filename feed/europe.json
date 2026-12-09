@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-09T00:44:27Z",
+"generated": "2026-12-09T14:55:39Z",
 "region": "Europe",
-"count": 76,
+"count": 73,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:creative-designer-web-digital-experiences-dusseldorf-345160",
+"company": "Blue World Studio",
+"title": "Creative Designer – Web & Digital Experiences (m/w/d)",
+"location": "Düsseldorf",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://www.arbeitnow.com/jobs/companies/blue-world-studio/creative-designer-web-digital-experiences-dusseldorf-345160",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-479341",
+"company": "Peec AI",
+"title": "Senior Product Designer",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://www.arbeitnow.com/jobs/companies/peec-ai/senior-product-designer-berlin-479341",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-42235",
+"company": "Zenjob",
+"title": "Senior Product Designer (f/m/d)",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://www.arbeitnow.com/jobs/companies/zenjob/senior-product-designer-berlin-42235",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-09"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-design-engineer-united-kingdom-380304",
+"company": "Attio",
+"title": "Senior Design Engineer",
+"location": "United Kingdom",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/attio/senior-design-engineer-united-kingdom-380304",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-09"
+},
 {
 "id": "greenhouse:stripe:8464634",
 "company": "Stripe",
@@ -36,18 +84,6 @@
 "posted": "2026-12-08",
 "url": "https://stripe.com/jobs/search?gh_jid=8448104",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-09"
-},
-{
-"id": "arbeitnow:Arbeitnow:ux-designer-london-492624",
-"company": "Zeal Network",
-"title": "UX Designer (f/m/d)",
-"location": "London",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-london-492624",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-09"
 },
@@ -112,28 +148,16 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-340209",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
+"id": "arbeitnow:Arbeitnow:ux-designer-london-492624",
+"company": "Zeal Network",
+"title": "UX Designer (f/m/d)",
 "location": "London",
 "remote": null,
 "posted": "2026-12-08",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-340209",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-london-492624",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-09"
-},
-{
-"id": "ashby:lendable:8363d371-b914-405b-b6dc-0e209f0ca12c",
-"company": "Lendable",
-"title": "Product Designer",
-"location": "London",
-"remote": "Hybrid",
-"posted": "2026-12-07",
-"url": "https://jobs.ashbyhq.com/Zable/8363d371-b914-405b-b6dc-0e209f0ca12c",
-"source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-12-08"
 },
 {
 "id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-387309",
@@ -170,18 +194,6 @@
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-08"
-},
-{
-"id": "ashby:lendable:700d7fe4-51b2-4db0-ab38-d442e584e132",
-"company": "Lendable",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": "Hybrid",
-"posted": "2026-12-07",
-"url": "https://jobs.ashbyhq.com/Zable/700d7fe4-51b2-4db0-ab38-d442e584e132",
-"source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-12-07"
 },
 {
 "id": "arbeitnow:Arbeitnow:ux-designer-rotterdam-184275",
@@ -280,30 +292,6 @@
 "firstSeen": "2026-12-05"
 },
 {
-"id": "arbeitnow:Arbeitnow:product-designer-confirme-cdi-paris-theodo-experience-490521",
-"company": "Theodo",
-"title": "Product Designer confirmé - CDI Paris - Theodo Experience",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.fr/jobs/companies/theodo/product-designer-confirme-cdi-paris-theodo-experience-490521",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-paris-37675",
-"company": "Vestiairecollective",
-"title": "Product Designer",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-05",
-"url": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/product-designer-paris-37675",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-05"
-},
-{
 "id": "arbeitnow:Arbeitnow:ai-native-senior-product-designer-amsterdam-385702",
 "company": "Simvia",
 "title": "AI native | Senior Product Designer",
@@ -340,30 +328,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "greenhouse:n26:8442200",
-"company": "N26",
-"title": "Conversational Banking : Conversation Designer",
-"location": "Barcelona",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "greenhouse:n26:8417496",
-"company": "N26",
-"title": "Conversational Banking : Conversation Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "arbeitnow:Arbeitnow:product-designer-zurich-70746",
 "company": "Grape Health",
 "title": "Product Designer",
@@ -384,18 +348,6 @@
 "posted": "2026-12-02",
 "url": "https://jobs.smartrecruiters.com/Wise/744000164846010",
 "source": "smartrecruiters",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "arbeitnow:Arbeitnow:technical-support-mit-ux-design-background-zurich-386236",
-"company": "PrivaSphere AG",
-"title": "Technical support mit UX Design Background",
-"location": "Zürich",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://www.arbeitnow.ch/jobs/companies/privasphere-ag/technical-support-mit-ux-design-background-zurich-386236",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-03"
 },
@@ -626,6 +578,18 @@
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-20"
+},
+{
+"id": "workable:allwynuk:CFD7DF1C50",
+"company": "Allwyn",
+"title": "Senior Product Designer - Design System",
+"location": "Watford, United Kingdom",
+"remote": null,
+"posted": "2026-12-09",
+"url": "https://apply.workable.com/j/CFD7DF1C50",
+"source": "workable",
+"region": "Europe",
+"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:blacklane:8754732002",

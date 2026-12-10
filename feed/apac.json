@@ -1,8 +1,34 @@
 {
-"generated": "2026-12-09T14:55:39Z",
+"generated": "2026-12-10T16:54:16Z",
 "region": "APAC",
-"count": 90,
+"count": 88,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:a62643be56f9daa39d70875765880f1b",
+"company": "SCIENTEC CONSULTING PTE. LTD.",
+"title": "*GOV* UIUX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-10",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/gov-uiux-designer-scientec-consulting-a62643be56f9daa39d70875765880f1b",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6500-9000 /Monthly",
+"firstSeen": "2026-12-10"
+},
+{
+"id": "mcf:MyCareersFuture:0a92378f8e73c2b44e1a932becaf1058",
+"company": "INTELLIVISION TECHNOLOGY PTE. LTD.",
+"title": "Multimedia & Web Designer (UK/EU Markets)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-10",
+"url": "https://www.mycareersfuture.gov.sg/job/advertising/multimedia-web-designer-intellivision-technology-0a92378f8e73c2b44e1a932becaf1058",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4000-7000 /Monthly",
+"firstSeen": "2026-12-10"
+},
 {
 "id": "mcf:MyCareersFuture:b0f0d5c7206c78a5ecf8dc4373d2900d",
 "company": "GECO ASIA PTE. LTD.",
@@ -108,18 +134,6 @@
 "firstSeen": "2026-12-06"
 },
 {
-"id": "smartrecruiters:Grab:744000165160139",
-"company": "Grab",
-"title": "Senior Product Designer, Business & Transcation Platform",
-"location": "Singapore, sg",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://jobs.smartrecruiters.com/Grab/744000165160139",
-"source": "smartrecruiters",
-"region": "APAC",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "mcf:MyCareersFuture:c0bf98c49610abad5c4e151bb188bced",
 "company": "ASCENDION ENGINEERING SOLUTIONS SINGAPORE PTE. LTD.",
 "title": "UI/UX Designer",
@@ -182,19 +196,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 4000-6000 /Monthly",
-"firstSeen": "2026-12-04"
-},
-{
-"id": "mcf:MyCareersFuture:cba707625a70f8ffe5ca7d56ca487d6b",
-"company": "ZENITH INFOTECH (S) PTE LTD.",
-"title": "UX Designer - 6 months contract",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-6-months-contract-zenith-infotech-cba707625a70f8ffe5ca7d56ca487d6b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7500 /Monthly",
 "firstSeen": "2026-12-04"
 },
 {
@@ -833,19 +834,6 @@
 "firstSeen": "2026-11-17"
 },
 {
-"id": "mcf:MyCareersFuture:d8964c0b59a78c76f6eedbc534690d6b",
-"company": "BOM BOM PTE. LTD.",
-"title": "Product Lead (UI/UX Design)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-17",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-lead-bom-bom-d8964c0b59a78c76f6eedbc534690d6b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 9000-11000 /Monthly",
-"firstSeen": "2026-11-17"
-},
-{
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",
 "company": "Airwallex",
 "title": "Product Design Lead, Payments",
@@ -948,19 +936,6 @@
 "firstSeen": "2026-11-02"
 },
 {
-"id": "mcf:MyCareersFuture:30e240fe43348379dcac1fdf6396f183",
-"company": "ISERIOUS PTE. LTD.",
-"title": "UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-09",
-"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-designer-iserious-30e240fe43348379dcac1fdf6396f183",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3000-4800 /Monthly",
-"firstSeen": "2026-10-24"
-},
-{
 "id": "mcf:MyCareersFuture:612aed06159204ac846034c42fc0b3b7",
 "company": "TAIDII PTE. LTD.",
 "title": "UI/ UX Designer [EdTech Products]",
@@ -1004,7 +979,7 @@
 "title": "Specialist, Animation Designer (Bangkok-based, relocation provided)",
 "location": "Bangkok",
 "remote": null,
-"posted": "2026-12-03",
+"posted": "2026-12-10",
 "url": "https://job-boards.greenhouse.io/agoda/jobs/8263608",
 "source": "greenhouse",
 "region": "APAC",
@@ -1016,7 +991,7 @@
 "title": "Specialist, Interactive Designer (Bangkok-based, relocation provided)",
 "location": "Bangkok",
 "remote": null,
-"posted": "2026-12-03",
+"posted": "2026-12-10",
 "url": "https://job-boards.greenhouse.io/agoda/jobs/8263606",
 "source": "greenhouse",
 "region": "APAC",
@@ -1028,7 +1003,7 @@
 "title": "Specialist, Multimedia designer (Bangkok-based, relocation provided)",
 "location": "Bangkok",
 "remote": null,
-"posted": "2026-12-03",
+"posted": "2026-12-10",
 "url": "https://job-boards.greenhouse.io/agoda/jobs/8263604",
 "source": "greenhouse",
 "region": "APAC",

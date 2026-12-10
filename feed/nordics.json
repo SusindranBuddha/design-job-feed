@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-09T14:55:39Z",
+"generated": "2026-12-10T16:54:16Z",
 "region": "Nordics",
-"count": 53,
+"count": 48,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31837302",
+"company": "Mentimeter AB (publ)",
+"title": "Product Designer, Growth Acquisition",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-10",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31837302",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-10"
+},
+{
+"id": "platsbanken:Platsbanken:31838581",
+"company": "Soros Consulting AB",
+"title": "UX-designer designsystem (Stockholm)",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-10",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31838581",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-10"
+},
+{
+"id": "teamtailor:Lunar:https://jobs.lunar.app/jobs/8838405-senior-product-designer",
+"company": "Lunar",
+"title": "Senior Product Designer",
+"location": "",
+"remote": null,
+"posted": "2026-12-03",
+"url": "https://jobs.lunar.app/jobs/8838405-senior-product-designer",
+"source": "teamtailor",
+"region": "Nordics",
+"firstSeen": "2026-12-10"
+},
 {
 "id": "platsbanken:Platsbanken:31833479",
 "company": "Framna Sweden AB",
@@ -52,18 +88,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "platsbanken:Platsbanken:31829524",
-"company": "Soros Consulting AB",
-"title": "UX/UI-designer (Gävle)",
-"location": "Gävle",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31829524",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-09"
-},
-{
 "id": "platsbanken:Platsbanken:31823481",
 "company": "markley Konsult AB",
 "title": "Senior Mechanical Design Engineer",
@@ -83,18 +107,6 @@
 "remote": null,
 "posted": "2026-12-07",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31820491",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "platsbanken:Platsbanken:31819967",
-"company": "Agile Resources AB",
-"title": "Senior UX Lead – digital produktion",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-07",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31819967",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-07"
@@ -124,18 +136,6 @@
 "firstSeen": "2026-12-04"
 },
 {
-"id": "platsbanken:Platsbanken:31812741",
-"company": "Agile Resources AB",
-"title": "Infotainment UX Designer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31812741",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "platsbanken:Platsbanken:31811771",
 "company": "Agile Resources AB",
 "title": "UX-designer – infotainment och fordonsinteraktion",
@@ -143,30 +143,6 @@
 "remote": null,
 "posted": "2026-12-03",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31811771",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "platsbanken:Platsbanken:31811607",
-"company": "Incluso AB",
-"title": "Infotainment UX Designer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31811607",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "platsbanken:Platsbanken:31810205",
-"company": "Veritaz AB",
-"title": "Mechanical Design Engineer Media Routing (Automotive) - 21192",
-"location": "Södertälje",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31810205",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-03"
@@ -227,18 +203,6 @@
 "remote": null,
 "posted": "2026-12-01",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31802774",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "platsbanken:Platsbanken:31802403",
-"company": "Agile Resources AB",
-"title": "UX/UI-designer med frontendkompetens",
-"location": "Gävle",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802403",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-02"
@@ -314,30 +278,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-24"
-},
-{
-"id": "ashby:legora:bb0aaeaa-d380-4e88-be7a-12f738af574d",
-"company": "Legora",
-"title": "Staff Design Engineer",
-"location": "Stockholm HQ",
-"remote": "OnSite",
-"posted": "2026-11-22",
-"url": "https://jobs.ashbyhq.com/legora/bb0aaeaa-d380-4e88-be7a-12f738af574d",
-"source": "ashby",
-"region": "Nordics",
-"firstSeen": "2026-11-22"
-},
-{
-"id": "platsbanken:Platsbanken:31754919",
-"company": "Framtiden i Sverige AB",
-"title": "Senior UX-designer till spännande digitaliseringsresa",
-"location": "Kiruna",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31754919",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-19"
 },
 {
 "id": "platsbanken:Platsbanken:31754299",
@@ -556,18 +496,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8530664002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -575,6 +503,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

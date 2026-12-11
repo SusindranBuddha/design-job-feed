@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-10T16:54:16Z",
+"generated": "2026-12-11T18:14:25Z",
 "region": "UAE",
-"count": 10,
+"count": 7,
 "jobs": [
 {
 "id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8847603-multimedia-designer",
@@ -14,30 +14,6 @@
 "source": "teamtailor",
 "region": "UAE",
 "firstSeen": "2026-12-07"
-},
-{
-"id": "smartrecruiters:DeliveryHero:744000162547160",
-"company": "talabat",
-"title": "UX Designer",
-"location": "Montevideo, uy",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162547160",
-"source": "smartrecruiters",
-"region": "UAE",
-"firstSeen": "2026-11-19"
-},
-{
-"id": "smartrecruiters:DeliveryHero:744000162547380",
-"company": "talabat",
-"title": "UX Designer",
-"location": "Buenos Aires, ar",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://jobs.smartrecruiters.com/DeliveryHero/744000162547380",
-"source": "smartrecruiters",
-"region": "UAE",
-"firstSeen": "2026-11-19"
 },
 {
 "id": "smartrecruiters:DeliveryHero:744000161755797",
@@ -86,18 +62,6 @@
 "source": "smartrecruiters",
 "region": "UAE",
 "firstSeen": "2026-10-28"
-},
-{
-"id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8593872-senior-product-designer",
-"company": "Property Finder",
-"title": "Senior Product Designer",
-"location": "",
-"remote": null,
-"posted": "2026-10-23",
-"url": "https://propertyfinder.teamtailor.com/jobs/8593872-senior-product-designer",
-"source": "teamtailor",
-"region": "UAE",
-"firstSeen": "2026-10-23"
 },
 {
 "id": "smartrecruiters:DeliveryHero:744000151369084",

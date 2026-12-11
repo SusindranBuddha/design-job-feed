@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-10T16:54:16Z",
+"generated": "2026-12-11T18:14:25Z",
 "region": "Netherlands",
-"count": 9,
+"count": 10,
 "jobs": [
 {
 "id": "greenhouse:housinganywhere:8223141003",
@@ -86,6 +86,18 @@
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-10-24"
+},
+{
+"id": "greenhouse:adyen:8045285",
+"company": "Adyen",
+"title": "Senior Product Designer - Checkout",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://job-boards.greenhouse.io/adyen/jobs/8045285",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:adyen:8242349",

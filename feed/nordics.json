@@ -1,8 +1,104 @@
 {
-"generated": "2026-12-10T16:54:16Z",
+"generated": "2026-12-11T18:14:25Z",
 "region": "Nordics",
-"count": 48,
+"count": 53,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31843694",
+"company": "Nordic Investin Group Aktiebolag",
+"title": "Accessibility Designer Inclusive Commerce",
+"location": "Borås",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843694",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31843635",
+"company": "Nordic Investin Group Aktiebolag",
+"title": "Interaction Designer Automotive HMI",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843635",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31843588",
+"company": "Nordic Investin Group Aktiebolag",
+"title": "Product Designer AI Assisted Workflows",
+"location": "Jönköping",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843588",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31840011",
+"company": "H & M Hennes & Mauritz GBC AB",
+"title": "Designer, Creative Technologist",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31840011",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31843576",
+"company": "Nordic Investin Group Aktiebolag",
+"title": "Service Designer Public Digital Access",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843576",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31843523",
+"company": "Soros Consulting AB",
+"title": "UX-designer komplexa B2B-produkter (Lund)",
+"location": "Lund",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843523",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31843678",
+"company": "Nordic Investin Group Aktiebolag",
+"title": "Design System Product Owner",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843678",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "platsbanken:Platsbanken:31841286",
+"company": "Ericsson AB",
+"title": "Senior UX Research Analyst",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31841286",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-11"
+},
 {
 "id": "platsbanken:Platsbanken:31837302",
 "company": "Mentimeter AB (publ)",
@@ -64,18 +160,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "platsbanken:Platsbanken:31830894",
-"company": "Soros Consulting AB",
-"title": "Infotainment UX Designer (Göteborg)",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-09",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31830894",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-09"
-},
-{
 "id": "platsbanken:Platsbanken:31830961",
 "company": "AVL MTC Motortestcenter AB",
 "title": "Lead Design Engineer/Technical Lead Engineer - Fordonsindustrin",
@@ -112,18 +196,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "platsbanken:Platsbanken:31819202",
-"company": "Agile Resources AB",
-"title": "Senior UX Lead inom digital produktion",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-06",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31819202",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-06"
-},
-{
 "id": "platsbanken:Platsbanken:31815296",
 "company": "Skatteverket",
 "title": "UX-designer",
@@ -134,18 +206,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-04"
-},
-{
-"id": "platsbanken:Platsbanken:31811771",
-"company": "Agile Resources AB",
-"title": "UX-designer – infotainment och fordonsinteraktion",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31811771",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
 },
 {
 "id": "platsbanken:Platsbanken:31808037",
@@ -496,18 +556,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8530664002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "New York, New York, United States; Remote - United States",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8531119002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -515,6 +563,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8530664002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "New York, New York, United States; Remote - United States",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

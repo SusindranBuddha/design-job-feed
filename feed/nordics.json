@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-11T18:14:25Z",
+"generated": "2026-12-12T16:56:18Z",
 "region": "Nordics",
-"count": 53,
+"count": 50,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31843694",
@@ -148,18 +148,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "platsbanken:Platsbanken:31832978",
-"company": "Soros Consulting AB",
-"title": "UX/UI Designer (Gävle)",
-"location": "Gävle",
-"remote": null,
-"posted": "2026-12-09",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31832978",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-09"
-},
-{
 "id": "platsbanken:Platsbanken:31830961",
 "company": "AVL MTC Motortestcenter AB",
 "title": "Lead Design Engineer/Technical Lead Engineer - Fordonsindustrin",
@@ -242,18 +230,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-03"
-},
-{
-"id": "platsbanken:Platsbanken:31804137",
-"company": "Soros Consulting AB",
-"title": "UX/UI Designer",
-"location": "Gävle",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31804137",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
 },
 {
 "id": "platsbanken:Platsbanken:31802774",
@@ -362,18 +338,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-19"
-},
-{
-"id": "platsbanken:Platsbanken:31733846",
-"company": "Mero Rekrytering AB",
-"title": "UX/UI-designer till internationellt teknikbolag i Lund",
-"location": "Lund",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31733846",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-16"
 },
 {
 "id": "platsbanken:Platsbanken:31720359",

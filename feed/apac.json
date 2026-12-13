@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-12T16:56:18Z",
+"generated": "2026-12-13T16:01:58Z",
 "region": "APAC",
 "count": 87,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:1cbc5613b7b207b5c6ce5694af6dbdd0",
+"company": "CAREERNEXUS PTE. LTD.",
+"title": "Electrical Power System Design Engineer (4-5yrs exp/Infrastructure/FC & Generator/Immediately/Short Notice/Civil Constructions)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-13",
+"url": "https://www.mycareersfuture.gov.sg/job/architecture/electrical-power-system-design-engineer-careernexus-1cbc5613b7b207b5c6ce5694af6dbdd0",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-7000 /Monthly",
+"firstSeen": "2026-12-13"
+},
 {
 "id": "mcf:MyCareersFuture:adad221dfefa786e5ec385d0cf441944",
 "company": "FACEBOOK SINGAPORE PTE. LTD.",
@@ -883,19 +896,6 @@
 "region": "APAC",
 "salary": "SGD 3500-5800 /Monthly",
 "firstSeen": "2026-11-13"
-},
-{
-"id": "mcf:MyCareersFuture:159460d1c9f106249bb789fba0419b87",
-"company": "JOBSTER PRIVATE LTD.",
-"title": "Senior Interaction/UX Designer - #1784",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-12",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-interactionux-designer-1784-jobster-159460d1c9f106249bb789fba0419b87",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 8000-9000 /Monthly",
-"firstSeen": "2026-11-12"
 },
 {
 "id": "mcf:MyCareersFuture:79d6b1e1c307bd234f6bc9233a7f6951",

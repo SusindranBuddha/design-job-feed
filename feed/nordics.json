@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-12T16:56:18Z",
+"generated": "2026-12-13T16:01:58Z",
 "region": "Nordics",
-"count": 50,
+"count": 49,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31843694",
@@ -338,18 +338,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-19"
-},
-{
-"id": "platsbanken:Platsbanken:31720359",
-"company": "H & M Hennes & Mauritz GBC AB",
-"title": "Digital Product Designer - Retail Tech",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-12",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31720359",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-12"
 },
 {
 "id": "platsbanken:Platsbanken:31709189",

@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-12T16:56:18Z",
+"generated": "2026-12-13T16:01:58Z",
 "region": "Remote",
-"count": 190,
+"count": 191,
 "jobs": [
+{
+"id": "jobicy:Jobicy:168801",
+"company": "EnCharge AI",
+"title": "Staff Physical Design Engineer",
+"location": "Canada, USA",
+"remote": "remote",
+"posted": "2026-12-13",
+"url": "https://jobicy.com/jobs/168801-staff-physical-design-engineer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-13"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
+"company": "Anthropic",
+"title": "Product Designer, Growth",
+"location": "Anywhere in the World",
+"remote": "remote",
+"posted": "2026-12-12",
+"url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-13"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
+"company": "Mercury",
+"title": "Senior Product Designer - Personal Banking",
+"location": "Anywhere in the World",
+"remote": "remote",
+"posted": "2026-12-12",
+"url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-13"
+},
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/cortex-senior-product-designer",
 "company": "Cortex",
@@ -242,18 +278,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-07"
-},
-{
-"id": "ashby:clera:ba583aa3-aad9-4878-b25d-799b673f5b2d",
-"company": "Clera",
-"title": "Founding Product Designer",
-"location": "San Francisco",
-"remote": "OnSite",
-"posted": "2026-12-06",
-"url": "https://jobs.ashbyhq.com/Clera/ba583aa3-aad9-4878-b25d-799b673f5b2d",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-06"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/zbeta-consulting/jobs/lead-system-design-engineer",
@@ -712,6 +736,18 @@
 "firstSeen": "2026-11-27"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
+"company": "TechOpX",
+"title": "Product Designer, Mobile Commerce",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-12",
+"url": "https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-25"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences",
 "company": "Instacart",
 "title": "Product Designer II (L4) - Ads Experiences",
@@ -1024,6 +1060,18 @@
 "firstSeen": "2026-11-13"
 },
 {
+"id": "jobicy:Jobicy:161508",
+"company": "dscout",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-13",
+"url": "https://jobicy.com/jobs/161508-senior-product-designer-20",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-12"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/360-privacy/jobs/senior-product-designer-design-systems",
 "company": "360 Privacy",
 "title": "Senior Product Designer, Design Systems",
@@ -1070,18 +1118,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-11"
-},
-{
-"id": "jobicy:Jobicy:160790",
-"company": "CRAFTSMAN+",
-"title": "Rich Media Designer",
-"location": "Argentina",
-"remote": "remote",
-"posted": "2026-12-11",
-"url": "https://jobicy.com/jobs/160790-rich-media-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-10"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/userwise-services/jobs/lead-ui-ux-designer-mobile-casual-f2p-games",
@@ -1804,18 +1840,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/imprint/jobs/staff-product-designer",
-"company": "Imprint",
-"title": "Staff Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-14",
-"url": "https://himalayas.app/companies/imprint/jobs/staff-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/xad-technologies/jobs/ui-ux-designer-remote-1150977632",
 "company": "XAD Technologies",
 "title": "UI/UX Designer - Remote",
@@ -2039,18 +2063,6 @@
 "remote": "remote",
 "posted": "2026-11-21",
 "url": "https://himalayas.app/companies/pavago/jobs/product-designer-ux-ui-design-systems-4068753111?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ethos/jobs/principal-product-designer-7539151913",
-"company": "Ethos",
-"title": "Principal Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ethos/jobs/principal-product-designer-7539151913?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

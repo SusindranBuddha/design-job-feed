@@ -1,8 +1,68 @@
 {
-"generated": "2026-12-13T16:01:58Z",
+"generated": "2026-12-14T17:29:18Z",
 "region": "Nordics",
-"count": 49,
+"count": 52,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31850575",
+"company": "H & M Hennes & Mauritz GBC AB",
+"title": "Assortment Designer - WW Light Woven",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31850575",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "platsbanken:Platsbanken:31849586",
+"company": "Quest Consulting Sverige AB",
+"title": "UX-designer",
+"location": "Sundbyberg",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31849586",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "platsbanken:Platsbanken:31848310",
+"company": "Senna AB",
+"title": "UX Designer",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31848310",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "platsbanken:Platsbanken:31847288",
+"company": "Syntronic Aktiebolag",
+"title": "Digital Design Engineer - Göteborg",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31847288",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "platsbanken:Platsbanken:31845807",
+"company": "Hykmann Global Business Solutions AB",
+"title": "Senior UX/UI Designer Web & Digital Experience",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-13",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31845807",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-14"
+},
 {
 "id": "platsbanken:Platsbanken:31843694",
 "company": "Nordic Investin Group Aktiebolag",
@@ -158,18 +218,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-09"
-},
-{
-"id": "platsbanken:Platsbanken:31823481",
-"company": "markley Konsult AB",
-"title": "Senior Mechanical Design Engineer",
-"location": "Jönköping",
-"remote": null,
-"posted": "2026-12-07",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31823481",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-08"
 },
 {
 "id": "platsbanken:Platsbanken:31820491",
@@ -508,18 +556,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8530664002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -527,6 +563,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"
@@ -551,18 +599,6 @@
 "remote": "OnSite",
 "posted": "2026-10-07",
 "url": "https://jobs.ashbyhq.com/legora/8b00a66a-c06b-44b9-a374-7c3b733fce20",
-"source": "ashby",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "ashby:legora:acce1179-88d3-4f1f-bcce-597ed3a37d47",
-"company": "Legora",
-"title": "Senior Visual Designer",
-"location": "Stockholm HQ; London",
-"remote": "OnSite",
-"posted": "2026-09-21",
-"url": "https://jobs.ashbyhq.com/legora/acce1179-88d3-4f1f-bcce-597ed3a37d47",
 "source": "ashby",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

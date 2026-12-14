@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-13T16:01:58Z",
+"generated": "2026-12-14T17:29:18Z",
 "region": "Netherlands",
-"count": 10,
+"count": 11,
 "jobs": [
+{
+"id": "ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956",
+"company": "Lightspeed",
+"title": "Senior Manager, Product Design",
+"location": "Melbourne; Sydney",
+"remote": "Hybrid",
+"posted": "2026-12-14",
+"url": "https://jobs.ashbyhq.com/lightspeedhq/878dbbdc-8977-4f8a-8040-431da25eb956",
+"source": "ashby",
+"region": "Netherlands",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "ashby:lightspeedhq:9cb1cda5-1b21-4d77-a71d-c7cae4216c10",
+"company": "Lightspeed",
+"title": "Senior Manager, Product Design",
+"location": "Auckland",
+"remote": "Hybrid",
+"posted": "2026-12-13",
+"url": "https://jobs.ashbyhq.com/lightspeedhq/9cb1cda5-1b21-4d77-a71d-c7cae4216c10",
+"source": "ashby",
+"region": "Netherlands",
+"firstSeen": "2026-12-14"
+},
 {
 "id": "greenhouse:housinganywhere:8223141003",
 "company": "HousingAnywhere",
@@ -86,18 +110,6 @@
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-10-24"
-},
-{
-"id": "greenhouse:adyen:8045285",
-"company": "Adyen",
-"title": "Senior Product Designer - Checkout",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://job-boards.greenhouse.io/adyen/jobs/8045285",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:adyen:8242349",

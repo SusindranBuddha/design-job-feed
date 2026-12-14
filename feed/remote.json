@@ -1,31 +1,55 @@
 {
-"generated": "2026-12-13T16:01:58Z",
+"generated": "2026-12-14T17:29:18Z",
 "region": "Remote",
 "count": 191,
 "jobs": [
 {
-"id": "jobicy:Jobicy:168801",
-"company": "EnCharge AI",
-"title": "Staff Physical Design Engineer",
-"location": "Canada, USA",
+"id": "jobicy:Jobicy:169049",
+"company": "Newsweek",
+"title": "Magazine Designer",
+"location": "Argentina",
 "remote": "remote",
-"posted": "2026-12-13",
-"url": "https://jobicy.com/jobs/168801-staff-physical-design-engineer",
+"posted": "2026-12-14",
+"url": "https://jobicy.com/jobs/169049-magazine-designer",
 "source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-12-13"
+"firstSeen": "2026-12-14"
 },
 {
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
-"company": "Anthropic",
-"title": "Product Designer, Growth",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648",
+"company": "Imprint",
+"title": "Staff Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-14",
+"url": "https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "ashby:clera:a0889d9c-79da-4ac1-b8bd-28c93d6284e3",
+"company": "Clera",
+"title": "Founding Product Designer",
+"location": "San Francisco",
+"remote": "OnSite",
+"posted": "2026-12-13",
+"url": "https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
+"company": "Stripe",
+"title": "Product Designer, Terminal",
 "location": "Anywhere in the World",
 "remote": "remote",
-"posted": "2026-12-12",
-"url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"posted": "2026-12-13",
+"url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
 "region": "Remote",
-"firstSeen": "2026-12-13"
+"firstSeen": "2026-12-14"
 },
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking",
@@ -84,18 +108,6 @@
 "posted": "2026-12-11",
 "url": "https://jobs.ashbyhq.com/Clera/7cc68d85-81cc-4366-9437-d6deccc963f4",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "jobicy:Jobicy:168443",
-"company": "Branch",
-"title": "Senior Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-11",
-"url": "https://jobicy.com/jobs/168443-senior-product-designer-24",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-11"
 },
@@ -1048,6 +1060,18 @@
 "firstSeen": "2026-11-14"
 },
 {
+"id": "jobicy:Jobicy:162056",
+"company": "Gather AI",
+"title": "Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-14",
+"url": "https://jobicy.com/jobs/162056-product-designer-3",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-13"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/tivity-health/jobs/staff-product-designer-remote-opportunity",
 "company": "Tivity Health",
 "title": "Staff Product Designer - remote opportunity",
@@ -1092,30 +1116,6 @@
 "posted": "2026-12-12",
 "url": "https://jobicy.com/jobs/161363-live-ops-game-designer",
 "source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-11"
-},
-{
-"id": "jobicy:Jobicy:152864",
-"company": "Tremendous",
-"title": "Senior Product Designer",
-"location": "Canada, Mexico, USA",
-"remote": "remote",
-"posted": "2026-12-12",
-"url": "https://jobicy.com/jobs/152864-senior-product-designer-9",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-11"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/global-channel-management-inc/jobs/remote-senior-product-designer",
-"company": "Global Channel Management, Inc.",
-"title": "Remote Senior Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-15",
-"url": "https://himalayas.app/companies/global-channel-management-inc/jobs/remote-senior-product-designer?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-11"
 },
@@ -1228,6 +1228,18 @@
 "firstSeen": "2026-11-02"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/genz-talent/jobs/ui-ux-designer",
+"company": "GenZ Talent",
+"title": "UI/UX Designer",
+"location": "Pakistan",
+"remote": "remote",
+"posted": "2026-12-13",
+"url": "https://himalayas.app/companies/genz-talent/jobs/ui-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-01"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/venduetech/jobs/senior-product-designer",
 "company": "VendueTech",
 "title": "Senior Product Designer",
@@ -1283,18 +1295,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/selection-book/jobs/ux-ui-designer-semi-senior?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/genz-talent/jobs/ui-ux-designer",
-"company": "GenZ Talent",
-"title": "UI/UX Designer",
-"location": "Pakistan",
-"remote": "remote",
-"posted": "2026-11-01",
-"url": "https://himalayas.app/companies/genz-talent/jobs/ui-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-01"
@@ -1564,18 +1564,6 @@
 "firstSeen": "2026-10-21"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager",
-"company": "Modash OÜ",
-"title": "Senior Product Designer/Product Manager",
-"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bo",
-"remote": "remote",
-"posted": "2026-12-11",
-"url": "https://himalayas.app/companies/modash-ou/jobs/senior-product-designer-product-manager?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/rippling/jobs/product-design-lead-hris",
 "company": "Rippling",
 "title": "Product Design Lead, HRIS",
@@ -1840,6 +1828,30 @@
 "firstSeen": "2026-10-18"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026",
+"company": "Koru UX Design LLP",
+"title": "Sr. UI/UX Designer (DES-2-082026)",
+"location": "India",
+"remote": "remote",
+"posted": "2026-12-14",
+"url": "https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ethos/jobs/principal-product-designer-7539151913",
+"company": "Ethos",
+"title": "Principal Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-13",
+"url": "https://himalayas.app/companies/ethos/jobs/principal-product-designer-7539151913?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/xad-technologies/jobs/ui-ux-designer-remote-1150977632",
 "company": "XAD Technologies",
 "title": "UI/UX Designer - Remote",
@@ -2075,18 +2087,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/stripe/jobs/senior-staff-product-designer-risk?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026",
-"company": "Koru UX Design LLP",
-"title": "Sr. UI/UX Designer (DES-2-082026)",
-"location": "India",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

@@ -1,19 +1,67 @@
 {
-"generated": "2026-12-13T16:01:58Z",
+"generated": "2026-12-14T17:29:18Z",
 "region": "Europe",
-"count": 58,
+"count": 56,
 "jobs": [
 {
-"id": "arbeitnow:Arbeitnow:ux-ui-designer-e-commerce-cro-berlin-348584",
-"company": "Sectionheroes",
-"title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-56633",
+"company": "Almedia",
+"title": "Senior Product Designer",
 "location": "Berlin",
-"remote": "remote",
-"posted": "2026-12-13",
-"url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-product-designer-berlin-56633",
 "source": "Arbeitnow",
 "region": "Europe",
-"firstSeen": "2026-12-13"
+"firstSeen": "2026-12-14"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-design-engineer-united-kingdom-438227",
+"company": "Attio",
+"title": "Senior Design Engineer",
+"location": "United Kingdom",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/attio/senior-design-engineer-united-kingdom-438227",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "arbeitnow:Arbeitnow:graphiste-creative-designer-h-f-paris-329693",
+"company": "Lederer SAS",
+"title": "GRAPHISTE & CREATIVE DESIGNER H/F",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.arbeitnow.fr/jobs/companies/lederer-sas/graphiste-creative-designer-h-f-paris-329693",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-241529",
+"company": "Supercell",
+"title": "Founding UI/UX Artist, Unannounced Game",
+"location": "London",
+"remote": null,
+"posted": "2026-12-13",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-241529",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-design-lead-44-featherstone-st-4th-floor-467736",
+"company": "Signal Ai",
+"title": "Product Design, Lead",
+"location": "London Office",
+"remote": null,
+"posted": "2026-12-13",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/signal-ai/product-design-lead-44-featherstone-st-4th-floor-467736",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-14"
 },
 {
 "id": "arbeitnow:Arbeitnow:senior-manager-product-design-security-paris-435638",
@@ -28,18 +76,6 @@
 "firstSeen": "2026-12-13"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-optical-design-engineer-munich-106074",
-"company": "Quantumdiamonds",
-"title": "Senior Optical Design Engineer (f/m/d)",
-"location": "Munich HQ",
-"remote": null,
-"posted": "2026-12-12",
-"url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-optical-design-engineer-munich-106074",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-12"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-15206",
 "company": "Finom",
 "title": "Senior Product Designer (Remote in Europe)",
@@ -47,6 +83,18 @@
 "remote": null,
 "posted": "2026-12-12",
 "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-15206",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-12"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-optical-design-engineer-munich-106074",
+"company": "Quantumdiamonds",
+"title": "Senior Optical Design Engineer (f/m/d)",
+"location": "Munich HQ",
+"remote": null,
+"posted": "2026-12-12",
+"url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-optical-design-engineer-munich-106074",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-12"
@@ -64,18 +112,6 @@
 "firstSeen": "2026-12-12"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
-"company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-"title": "Senior Product Designer - Store layout (f/m/d)",
-"location": "Villeneuve-d'Ascq, Nord",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-12"
-},
-{
 "id": "arbeitnow:Arbeitnow:embedded-software-designer-eindhoven-348082",
 "company": "GradeMatch",
 "title": "Embedded Software Designer",
@@ -83,6 +119,18 @@
 "remote": null,
 "posted": "2026-12-11",
 "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-designer-eindhoven-348082",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-12"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
+"company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
+"title": "Senior Product Designer - Store layout (f/m/d)",
+"location": "Villeneuve-d'Ascq, Nord",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-12"
@@ -119,30 +167,6 @@
 "remote": null,
 "posted": "2026-12-11",
 "url": "https://www.arbeitnow.nl/jobs/companies/12build/med-sr-product-designer-b2b-saas-nijverdal-81292",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-berlin-168287",
-"company": "Glimmer",
-"title": "Product Designer (m/w/f)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.arbeitnow.com/jobs/companies/glimmer/product-designer-berlin-168287",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "arbeitnow:Arbeitnow:design-engineer-zusmarshausen-290521",
-"company": "BS Systems GmbH & Co. KG",
-"title": "Design Engineer (m/w/d)",
-"location": "Zusmarshausen",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.arbeitnow.com/jobs/companies/bs-systems-gmbh-co-kg/design-engineer-zusmarshausen-290521",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-11"
@@ -208,18 +232,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "arbeitnow:Arbeitnow:mechanical-design-engineer-lausanne-407874",
-"company": "Harmattan Ai",
-"title": "Mechanical Design Engineer",
-"location": "Lausanne",
-"remote": null,
-"posted": "2026-12-06",
-"url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/mechanical-design-engineer-lausanne-407874",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-07"
-},
-{
 "id": "smartrecruiters:Wise:744000165005539",
 "company": "Wise",
 "title": "Senior Product Designer - Verification",
@@ -227,18 +239,6 @@
 "remote": null,
 "posted": "2026-12-03",
 "url": "https://jobs.smartrecruiters.com/Wise/744000165005539",
-"source": "smartrecruiters",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "smartrecruiters:Wise:744000164846010",
-"company": "Wise",
-"title": "Senior Product Designer (Discovery)",
-"location": "London, gb",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://jobs.smartrecruiters.com/Wise/744000164846010",
 "source": "smartrecruiters",
 "region": "Europe",
 "firstSeen": "2026-12-03"
@@ -364,6 +364,18 @@
 "firstSeen": "2026-11-11"
 },
 {
+"id": "greenhouse:okta:8232605",
+"company": "Okta (Spain)",
+"title": "Staff UX Designer",
+"location": "Bengaluru",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-11-04"
+},
+{
 "id": "greenhouse:okta:8351641",
 "company": "Okta (Spain)",
 "title": "Staff Product Designer",
@@ -376,18 +388,6 @@
 "firstSeen": "2026-11-04"
 },
 {
-"id": "greenhouse:okta:8232605",
-"company": "Okta (Spain)",
-"title": "Staff UX Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-04"
-},
-{
 "id": "greenhouse:tide:8178946003",
 "company": "Tide",
 "title": "Product Design Manager",
@@ -395,18 +395,6 @@
 "remote": null,
 "posted": "2026-11-23",
 "url": "https://job-boards.greenhouse.io/tide/jobs/8178946003",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-03"
-},
-{
-"id": "greenhouse:stripe:8155002",
-"company": "Stripe",
-"title": "Product Designer, Link",
-"location": "US / Canada",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://stripe.com/jobs/search?gh_jid=8155002",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-11-03"
@@ -472,6 +460,30 @@
 "firstSeen": "2026-10-20"
 },
 {
+"id": "greenhouse:monzo:8185694",
+"company": "Monzo",
+"title": "Lead Product Designer, Growth",
+"location": "Cardiff, London or Remote (UK)",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://job-boards.greenhouse.io/monzo/jobs/8185694",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7861866",
+"company": "Intercom",
+"title": "Staff Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:okta:8247059",
 "company": "Okta (Spain)",
 "title": "Staff Product Designer - Okta Identity Governance",
@@ -492,30 +504,6 @@
 "posted": "2026-12-09",
 "url": "https://apply.workable.com/j/CFD7DF1C50",
 "source": "workable",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:intercom:7861866",
-"company": "Intercom",
-"title": "Senior Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:intercom:7862050",
-"company": "Intercom",
-"title": "Senior Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862050",
-"source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
 },
@@ -635,18 +623,6 @@
 "remote": null,
 "posted": "2026-11-19",
 "url": "https://stripe.com/jobs/search?gh_jid=8031782",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:monzo:8185694",
-"company": "Monzo",
-"title": "Lead Product Designer, Growth",
-"location": "Cardiff, London or Remote (UK)",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://job-boards.greenhouse.io/monzo/jobs/8185694",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

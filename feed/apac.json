@@ -1,8 +1,60 @@
 {
-"generated": "2026-12-13T16:01:58Z",
+"generated": "2026-12-14T17:29:18Z",
 "region": "APAC",
-"count": 87,
+"count": 90,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:e209e965c947e4bc68ea8db3c2e7d643",
+"company": "COMBUILDER PTE LTD",
+"title": "UI/UX Designer — AMK",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-%E2%80%94-amk-combuilder-e209e965c947e4bc68ea8db3c2e7d643",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 4200-5000 /Monthly",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "mcf:MyCareersFuture:4e09d44f388f5f61bb4c3ce792a7d7d5",
+"company": "ELLIOTT MOSS CONSULTING PTE. LTD.",
+"title": "UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-elliott-moss-consulting-4e09d44f388f5f61bb4c3ce792a7d7d5",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-8200 /Monthly",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "mcf:MyCareersFuture:c9e027804834fbeaa7cf120b9029de4f",
+"company": "RANDSTAD PTE. LIMITED",
+"title": "UI/UX designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-randstad-c9e027804834fbeaa7cf120b9029de4f",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-8000 /Monthly",
+"firstSeen": "2026-12-14"
+},
+{
+"id": "mcf:MyCareersFuture:16d90fadf35e2bc17ca5a577d712a500",
+"company": "OLIVERS & PARTNERS PTE. LTD.",
+"title": "Design Engineer/ Aircon system",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.mycareersfuture.gov.sg/job/building-construction/design-engineer-aircon-system-olivers-partners-16d90fadf35e2bc17ca5a577d712a500",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3500-5500 /Monthly",
+"firstSeen": "2026-12-14"
+},
 {
 "id": "mcf:MyCareersFuture:1cbc5613b7b207b5c6ce5694af6dbdd0",
 "company": "CAREERNEXUS PTE. LTD.",
@@ -69,19 +121,6 @@
 "firstSeen": "2026-12-11"
 },
 {
-"id": "mcf:MyCareersFuture:b116b110673dd68c034f82e92e34e4fb",
-"company": "ACTIVATE INTERACTIVE PTE LTD",
-"title": "Experience & Interface Designer - A26491",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/experience-interface-designer-a26491-activate-interactive-b116b110673dd68c034f82e92e34e4fb",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-9000 /Monthly",
-"firstSeen": "2026-12-11"
-},
-{
 "id": "mcf:MyCareersFuture:ab937412031358ad33a873709bbe2735",
 "company": "PERSOL SINGAPORE PTE. LTD.",
 "title": "AVP - Digital Experience Studio (UX Design, Insurance, up to $11k) (ID: 718466)",
@@ -105,6 +144,19 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 10000-11000 /Monthly",
+"firstSeen": "2026-12-11"
+},
+{
+"id": "mcf:MyCareersFuture:b116b110673dd68c034f82e92e34e4fb",
+"company": "ACTIVATE INTERACTIVE PTE LTD",
+"title": "Experience & Interface Designer - A26491",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-11",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/experience-interface-designer-a26491-activate-interactive-b116b110673dd68c034f82e92e34e4fb",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6000-9000 /Monthly",
 "firstSeen": "2026-12-11"
 },
 {
@@ -535,19 +587,6 @@
 "firstSeen": "2026-11-30"
 },
 {
-"id": "mcf:MyCareersFuture:8079668e478e6ae5671c9d9c6ec11a1d",
-"company": "OFINITI PTE. LTD.",
-"title": "UXUI Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-designer-ofiniti-8079668e478e6ae5671c9d9c6ec11a1d",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3500-4500 /Monthly",
-"firstSeen": "2026-11-30"
-},
-{
 "id": "mcf:MyCareersFuture:9d299f7e2d8fe92f94498a6753502222",
 "company": "INTERNET SHARING PTE. LTD.",
 "title": "UI Designer",
@@ -885,19 +924,6 @@
 "firstSeen": "2026-11-16"
 },
 {
-"id": "mcf:MyCareersFuture:11b540a3b42585dec326d44a4e329bb4",
-"company": "OANGLE PTE. LTD.",
-"title": "UI/UX & Digital Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-13",
-"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-digital-designer-oangle-11b540a3b42585dec326d44a4e329bb4",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3500-5800 /Monthly",
-"firstSeen": "2026-11-13"
-},
-{
 "id": "mcf:MyCareersFuture:79d6b1e1c307bd234f6bc9233a7f6951",
 "company": "SEMEC ENTERPRISE PTE LTD",
 "title": "Product Designer",
@@ -959,6 +985,19 @@
 "source": "ashby",
 "region": "APAC",
 "firstSeen": "2026-10-19"
+},
+{
+"id": "mcf:MyCareersFuture:9be76f3f3cb8458813a80390f8a1eddd",
+"company": "PADLET PTE. LTD.",
+"title": "Product Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-padlet-9be76f3f3cb8458813a80390f8a1eddd",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-13000 /Monthly",
+"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:agoda:8263608",

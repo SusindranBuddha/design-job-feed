@@ -1,8 +1,46 @@
 {
-"generated": "2026-12-14T17:29:18Z",
+"generated": "2026-12-15T21:44:21Z",
 "region": "APAC",
-"count": 90,
+"count": 93,
 "jobs": [
+{
+"id": "smartrecruiters:Grab:744000167081369",
+"company": "Grab",
+"title": "Senior Product Designer, Business & Transaction Platform",
+"location": "Singapore, sg",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://jobs.smartrecruiters.com/Grab/744000167081369",
+"source": "smartrecruiters",
+"region": "APAC",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "mcf:MyCareersFuture:e369f1156b7b652d00fd81cd4696ae56",
+"company": "BGC GROUP PTE. LTD.",
+"title": "UX Designer / Senior UX Designer — AI Product (14 months contract | Public Sector | up to 8000)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-senior-ux-designer-%E2%80%94-ai-product-bgc-group-e369f1156b7b652d00fd81cd4696ae56",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6500-8000 /Monthly",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "mcf:MyCareersFuture:22dc02b0441ade8f08048f6ff63a53f4",
+"company": "SEDHA CONSULTING PTE. LTD.",
+"title": "UI/UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-sedha-consulting-22dc02b0441ade8f08048f6ff63a53f4",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 8000-11500 /Monthly",
+"firstSeen": "2026-12-15"
+},
 {
 "id": "mcf:MyCareersFuture:e209e965c947e4bc68ea8db3c2e7d643",
 "company": "COMBUILDER PTE LTD",

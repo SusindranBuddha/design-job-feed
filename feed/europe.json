@@ -1,8 +1,236 @@
 {
-"generated": "2026-12-14T17:29:18Z",
+"generated": "2026-12-15T21:44:21Z",
 "region": "Europe",
-"count": 56,
+"count": 62,
 "jobs": [
+{
+"id": "greenhouse:stripe:8432336",
+"company": "Stripe",
+"title": "Staff Product Designer",
+"location": "Canada",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://stripe.com/jobs/search?gh_jid=8432336",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "greenhouse:deliveroo:8206037",
+"company": "Deliveroo",
+"title": "Mid-Weight Designer - Kuwaiti National Only",
+"location": "Kuwait, Kuwait",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206037",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "greenhouse:okta:8468181",
+"company": "Okta (Spain)",
+"title": "Senior Product Designer, AI",
+"location": "Bengaluru",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:lead-product-designer-ai-london-426899",
+"company": "Zopa",
+"title": "Lead Product Designer - AI",
+"location": "London",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/lead-product-designer-ai-london-426899",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-cloud-rotterdam-140000",
+"company": "Mendix",
+"title": "Product Designer- Cloud",
+"location": "Rotterdam",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.nl/jobs/companies/mendix/product-designer-cloud-rotterdam-140000",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-amsterdam-97159",
+"company": "Kyp",
+"title": "Product Designer",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.nl/jobs/companies/kyp/product-designer-amsterdam-97159",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-pic-design-engineer-architecture-fiber-coupling-stuttgart-459636",
+"company": "Qant",
+"title": "(Senior) PIC Design Engineer - Architecture & Fiber Coupling (m/f/d)",
+"location": "Stuttgart",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.com/jobs/companies/qant/senior-pic-design-engineer-architecture-fiber-coupling-stuttgart-459636",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-paris-40190",
+"company": "Jitter Video",
+"title": "Senior Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.fr/jobs/companies/jitter-video/senior-product-designer-paris-40190",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-amsterdam-hybrid-461503",
+"company": "Twelve",
+"title": "Product Designer",
+"location": "Amsterdam (hybrid)",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.nl/jobs/companies/twelve/product-designer-amsterdam-hybrid-461503",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-berlin-440314",
+"company": "PowerUs Talent Team",
+"title": "Product Designer",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.com/jobs/companies/powerus-talent-team/product-designer-berlin-440314",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:staff-product-designer-berlin-251395",
+"company": "Reimagine",
+"title": "Staff Product Designer",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.com/jobs/companies/reimagine/staff-product-designer-berlin-251395",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-london-17976",
+"company": "Cube",
+"title": "Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cube/product-designer-london-17976",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:lead-product-designer-ai-experience-london-230931",
+"company": "Multiverse",
+"title": "Lead Product Designer (AI Experience)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/lead-product-designer-ai-experience-london-230931",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-ui-designer-h-f-paris-77910",
+"company": "WINAMAX",
+"title": "UX/UI Designer (H/F)",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.fr/jobs/companies/winamax/ux-ui-designer-h-f-paris-77910",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:stage-ux-ui-designer-h-f-paris-216548",
+"company": "WINAMAX",
+"title": "STAGE - UX/UI Designer (H/F)",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.fr/jobs/companies/winamax/stage-ux-ui-designer-h-f-paris-216548",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-senior-staff-london-308350",
+"company": "Personio",
+"title": "Product Designer (Senior/Staff) (d/f/m)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/personio/product-designer-senior-staff-london-308350",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:design-engineer-product-senior-staff-london-457266",
+"company": "Personio",
+"title": "Design Engineer, Product (Senior/Staff) (d/f/m)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/personio/design-engineer-product-senior-staff-london-457266",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-london-431689",
+"company": "Allica Bank",
+"title": "Product Designer",
+"location": "London Office",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/product-designer-london-431689",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
+"id": "arbeitnow:Arbeitnow:stage-designer-dexperience-en-open-innovation-f-h-9th-arrondissement-of-paris-75009-paris-203999",
+"company": "Artefactlinkedin",
+"title": "(Stage) Designer d’Expérience en Open Innovation - F/H",
+"location": "9th arrondissement of Paris, 75009, Paris",
+"remote": null,
+"posted": "2026-12-14",
+"url": "https://www.arbeitnow.fr/jobs/companies/artefactlinkedin/stage-designer-dexperience-en-open-innovation-f-h-9th-arrondissement-of-paris-75009-paris-203999",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-56633",
 "company": "Almedia",
@@ -11,18 +239,6 @@
 "remote": null,
 "posted": "2026-12-14",
 "url": "https://www.arbeitnow.com/jobs/companies/almedia/senior-product-designer-berlin-56633",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-14"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-design-engineer-united-kingdom-438227",
-"company": "Attio",
-"title": "Senior Design Engineer",
-"location": "United Kingdom",
-"remote": null,
-"posted": "2026-12-14",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/attio/senior-design-engineer-united-kingdom-438227",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-14"
@@ -40,42 +256,6 @@
 "firstSeen": "2026-12-14"
 },
 {
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-241529",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-13",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-241529",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-14"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-design-lead-44-featherstone-st-4th-floor-467736",
-"company": "Signal Ai",
-"title": "Product Design, Lead",
-"location": "London Office",
-"remote": null,
-"posted": "2026-12-13",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/signal-ai/product-design-lead-44-featherstone-st-4th-floor-467736",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-14"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-manager-product-design-security-paris-435638",
-"company": "Datadog",
-"title": "Senior Manager, Product Design - Security",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-13",
-"url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-manager-product-design-security-paris-435638",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-13"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-15206",
 "company": "Finom",
 "title": "Senior Product Designer (Remote in Europe)",
@@ -88,30 +268,6 @@
 "firstSeen": "2026-12-12"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-optical-design-engineer-munich-106074",
-"company": "Quantumdiamonds",
-"title": "Senior Optical Design Engineer (f/m/d)",
-"location": "Munich HQ",
-"remote": null,
-"posted": "2026-12-12",
-"url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/senior-optical-design-engineer-munich-106074",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-12"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-london-54816",
-"company": "hyperexponential",
-"title": "Product Designer",
-"location": "London (hybrid)",
-"remote": null,
-"posted": "2026-12-12",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-designer-london-54816",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-12"
-},
-{
 "id": "arbeitnow:Arbeitnow:embedded-software-designer-eindhoven-348082",
 "company": "GradeMatch",
 "title": "Embedded Software Designer",
@@ -119,18 +275,6 @@
 "remote": null,
 "posted": "2026-12-11",
 "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-designer-eindhoven-348082",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-12"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
-"company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-"title": "Senior Product Designer - Store layout (f/m/d)",
-"location": "Villeneuve-d'Ascq, Nord",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/senior-product-designer-store-layout-villeneuve-dascq-nord-259277",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-12"
@@ -156,18 +300,6 @@
 "posted": "2026-12-11",
 "url": "https://jobs.ashbyhq.com/Perk/8e71c56f-6886-4f0a-94f1-ccb44d0b0fd8",
 "source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "arbeitnow:Arbeitnow:med-sr-product-designer-b2b-saas-nijverdal-81292",
-"company": "12Build",
-"title": "Med. / Sr. Product Designer - B2B SaaS",
-"location": "Nijverdal, Overijssel, Nederland",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.arbeitnow.nl/jobs/companies/12build/med-sr-product-designer-b2b-saas-nijverdal-81292",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-11"
 },
@@ -220,18 +352,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "arbeitnow:Arbeitnow:electronics-rf-design-engineer-founding-engineering-team-lausanne-188314",
-"company": "Founderful",
-"title": "Electronics & RF Design Engineer, founding engineering team",
-"location": "Electronics & RF Design Engineer, founding engineering team",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://www.arbeitnow.ch/jobs/companies/founderful/electronics-rf-design-engineer-founding-engineering-team-lausanne-188314",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-09"
-},
-{
 "id": "smartrecruiters:Wise:744000165005539",
 "company": "Wise",
 "title": "Senior Product Designer - Verification",
@@ -280,18 +400,6 @@
 "firstSeen": "2026-11-24"
 },
 {
-"id": "greenhouse:hellofresh:8259030",
-"company": "HelloFresh",
-"title": "Senior Product Designer, Growth & Consumer UX (f/m/x)",
-"location": "Toronto, Ontario, Canada",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://careers.hellofresh.com/global/en/job/8259030?gh_jid=8259030",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-20"
-},
-{
 "id": "greenhouse:okta:8022979",
 "company": "Okta (Spain)",
 "title": "Senior Product Designer",
@@ -321,7 +429,7 @@
 "title": "Lead Product Designer",
 "location": "India, Bengaluru; India, Delhi NCR; India, Hyderabad",
 "remote": null,
-"posted": "2026-11-23",
+"posted": "2026-12-15",
 "url": "https://job-boards.greenhouse.io/tide/jobs/8203048003",
 "source": "greenhouse",
 "region": "Europe",
@@ -333,7 +441,7 @@
 "title": "Senior Staff Product Designer",
 "location": "United Kingdom",
 "remote": null,
-"posted": "2026-11-23",
+"posted": "2026-12-15",
 "url": "https://job-boards.greenhouse.io/tide/jobs/8201236003",
 "source": "greenhouse",
 "region": "Europe",
@@ -369,7 +477,7 @@
 "title": "Staff UX Designer",
 "location": "Bengaluru",
 "remote": null,
-"posted": "2026-12-14",
+"posted": "2026-12-15",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
 "source": "greenhouse",
 "region": "Europe",
@@ -393,7 +501,7 @@
 "title": "Product Design Manager",
 "location": "United Kingdom",
 "remote": null,
-"posted": "2026-11-23",
+"posted": "2026-12-15",
 "url": "https://job-boards.greenhouse.io/tide/jobs/8178946003",
 "source": "greenhouse",
 "region": "Europe",
@@ -484,18 +592,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:okta:8247059",
-"company": "Okta (Spain)",
-"title": "Staff Product Designer - Okta Identity Governance",
-"location": "Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8247059",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "workable:allwynuk:CFD7DF1C50",
 "company": "Allwyn",
 "title": "Senior Product Designer - Design System",
@@ -508,18 +604,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -527,6 +611,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
@@ -551,18 +647,6 @@
 "remote": null,
 "posted": "2026-11-19",
 "url": "https://stripe.com/jobs/search?gh_jid=7983076",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:stripe:7861422",
-"company": "Stripe",
-"title": "Product Designer, Global",
-"location": "Ireland",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://stripe.com/jobs/search?gh_jid=7861422",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
@@ -660,18 +744,6 @@
 "posted": "2026-10-26",
 "url": "https://job-boards.greenhouse.io/contentful/jobs/8223747",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "smartrecruiters:Wise:744000129717894",
-"company": "Wise",
-"title": "Staff Product Designer",
-"location": "London, gb",
-"remote": null,
-"posted": "2026-06-02",
-"url": "https://jobs.smartrecruiters.com/Wise/744000129717894",
-"source": "smartrecruiters",
 "region": "Europe",
 "firstSeen": "2026-10-17"
 }

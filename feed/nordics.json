@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-14T17:29:18Z",
+"generated": "2026-12-15T21:44:21Z",
 "region": "Nordics",
-"count": 52,
+"count": 50,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31854543",
+"company": "Soros Consulting AB",
+"title": "UX-designer med UI-kompetens nya externa webbplatser (Arlanda)",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-15",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31854543",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-15"
+},
 {
 "id": "platsbanken:Platsbanken:31850575",
 "company": "H & M Hennes & Mauritz GBC AB",
@@ -124,18 +136,6 @@
 "firstSeen": "2026-12-11"
 },
 {
-"id": "platsbanken:Platsbanken:31843523",
-"company": "Soros Consulting AB",
-"title": "UX-designer komplexa B2B-produkter (Lund)",
-"location": "Lund",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843523",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
 "id": "platsbanken:Platsbanken:31843678",
 "company": "Nordic Investin Group Aktiebolag",
 "title": "Design System Product Owner",
@@ -172,18 +172,6 @@
 "firstSeen": "2026-12-10"
 },
 {
-"id": "platsbanken:Platsbanken:31838581",
-"company": "Soros Consulting AB",
-"title": "UX-designer designsystem (Stockholm)",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-12-10",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31838581",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-10"
-},
-{
 "id": "teamtailor:Lunar:https://jobs.lunar.app/jobs/8838405-senior-product-designer",
 "company": "Lunar",
 "title": "Senior Product Designer",
@@ -203,18 +191,6 @@
 "remote": null,
 "posted": "2026-12-09",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31833479",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-09"
-},
-{
-"id": "platsbanken:Platsbanken:31830961",
-"company": "AVL MTC Motortestcenter AB",
-"title": "Lead Design Engineer/Technical Lead Engineer - Fordonsindustrin",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-09",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31830961",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-09"
@@ -556,18 +532,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8530664002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "New York, New York, United States; Remote - United States",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8531119002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -575,6 +539,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8530664002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "New York, New York, United States; Remote - United States",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

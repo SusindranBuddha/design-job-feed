@@ -1,13 +1,85 @@
 {
-"generated": "2026-12-15T21:44:21Z",
+"generated": "2026-12-16T13:30:13Z",
 "region": "Nordics",
-"count": 50,
+"count": 55,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31859570",
+"company": "Infinity IT Consulting AB",
+"title": "UX Designer till globalt företag",
+"location": "Örebro",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859570",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "platsbanken:Platsbanken:31859374",
+"company": "Agile Resources AB",
+"title": "Principal UX Designer",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859374",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "platsbanken:Platsbanken:31858372",
+"company": "Jobnet AB",
+"title": "UX-designer för industriell mjukvara",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31858372",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "platsbanken:Platsbanken:31859378",
+"company": "Agile Resources AB",
+"title": "Senior System Design Engineer",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859378",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "platsbanken:Platsbanken:31859281",
+"company": "Agile Resources AB",
+"title": "Senior System Design Engineer – Fordons-EE",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859281",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "platsbanken:Platsbanken:31857930",
+"company": "markley Konsult AB",
+"title": "System Design Engineer",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31857930",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-16"
+},
 {
 "id": "platsbanken:Platsbanken:31854543",
 "company": "Soros Consulting AB",
 "title": "UX-designer med UI-kompetens nya externa webbplatser (Arlanda)",
-"location": "Stockholm",
+"location": "Sigtuna",
 "remote": null,
 "posted": "2026-12-15",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31854543",
@@ -256,18 +328,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "platsbanken:Platsbanken:31802774",
-"company": "Malmö kommun",
-"title": "UX-designer till IT- och digitaliseringsavdelningen",
-"location": "Malmö",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31802774",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "platsbanken:Platsbanken:31792937",
 "company": "Agile Resources AB",
 "title": "Senior UX-designer för webb och mobil",
@@ -424,6 +484,18 @@
 "firstSeen": "2026-10-22"
 },
 {
+"id": "greenhouse:oura:4452942009",
+"company": "Oura",
+"title": "Staff Antenna Design Engineer",
+"location": "On-site - Oulu, North Ostrobothnia",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://job-boards.greenhouse.io/oura/jobs/4452942009",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:oura:4207833009",
 "company": "Oura",
 "title": "Senior AI-Native Product Designer",
@@ -467,18 +539,6 @@
 "remote": null,
 "posted": "2026-12-08",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4421754009",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:oura:4452942009",
-"company": "Oura",
-"title": "Staff Antenna Design Engineer",
-"location": "On-site - Oulu, North Ostrobothnia",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://job-boards.greenhouse.io/oura/jobs/4452942009",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-16T13:30:13Z",
+"generated": "2026-12-16T22:13:30Z",
 "region": "Netherlands",
-"count": 10,
+"count": 11,
 "jobs": [
+{
+"id": "greenhouse:elastic:8488753",
+"company": "Elastic",
+"title": "Senior Product Design Manager",
+"location": "United States",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "greenhouse:elastic:8494540",
+"company": "Elastic",
+"title": "Senior Product Design Manager",
+"location": "Canada",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8494540&gh_jid=8494540",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-12-16"
+},
 {
 "id": "ashby:lightspeedhq:878dbbdc-8977-4f8a-8040-431da25eb956",
 "company": "Lightspeed",
@@ -98,18 +122,6 @@
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-10-24"
-},
-{
-"id": "greenhouse:adyen:8242349",
-"company": "Adyen",
-"title": "Senior Digital Designer",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://job-boards.greenhouse.io/adyen/jobs/8242349",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "ashby:lightspeedhq:5b8ef427-872c-4012-a68f-7eb8a7907c43",

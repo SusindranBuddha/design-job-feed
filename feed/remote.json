@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-16T13:30:13Z",
+"generated": "2026-12-16T22:13:30Z",
 "region": "Remote",
-"count": 192,
+"count": 193,
 "jobs": [
+{
+"id": "greenhouse:gitlab:8987667002",
+"company": "GitLab",
+"title": "Senior UX Designer, Marketing",
+"location": "Remote, Canada; Remote, United States",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
+"source": "greenhouse",
+"region": "Remote",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "ashby:clera:c11ed7d2-c8bf-4fd3-b729-db7ed8a7dd4f",
+"company": "Clera",
+"title": "Member of Technical Staff, Design Engineer",
+"location": "New York",
+"remote": "Remote",
+"posted": "2026-12-16",
+"url": "https://jobs.ashbyhq.com/Clera/c11ed7d2-c8bf-4fd3-b729-db7ed8a7dd4f",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-16"
+},
 {
 "id": "jobicy:Jobicy:169356",
 "company": "Reliable Robotics Corporation",
@@ -12,6 +36,18 @@
 "posted": "2026-12-16",
 "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote",
+"company": "Powerprozesse",
+"title": "Software-Architect / System-Designer (100% Remote)",
+"location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Egypt, Estonia, Hungary, Latvia, Lithuania, Morocco, North Macedonia, Romania, Serbia, Slovakia, Sl",
+"remote": "remote",
+"posted": "2026-12-16",
+"url": "https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-16"
 },
@@ -179,18 +215,6 @@
 "remote": "Remote",
 "posted": "2026-12-11",
 "url": "https://jobs.ashbyhq.com/Clera/7cc68d85-81cc-4366-9437-d6deccc963f4",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "ashby:clera:d39e78e1-6aed-40b8-8777-46cb231f3139",
-"company": "Clera",
-"title": "Technical Designer, Children's Sportswear",
-"location": "New York",
-"remote": "Remote",
-"posted": "2026-12-10",
-"url": "https://jobs.ashbyhq.com/Clera/d39e78e1-6aed-40b8-8777-46cb231f3139",
 "source": "ashby",
 "region": "Remote",
 "firstSeen": "2026-12-11"
@@ -755,18 +779,6 @@
 "remote": "remote",
 "posted": "2026-11-25",
 "url": "https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada",
-"company": "Ehvert Engineering Inc.",
-"title": "Senior ICT Designer (Canada)",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-11-25",
-"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-25"

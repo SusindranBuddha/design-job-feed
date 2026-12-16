@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-16T13:30:13Z",
+"generated": "2026-12-16T22:13:30Z",
 "region": "APAC",
-"count": 95,
+"count": 91,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:061858e06de5e0216c3ca98ed761342d",
@@ -549,19 +549,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "mcf:MyCareersFuture:4488f36a962ea8c4594fcb8acd8be590",
-"company": "LOCKTON COMPANIES (SINGAPORE) PRIVATE LIMITED",
-"title": "UI & UX Lead - Asia",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ui-ux-lead-asia-lockton-companies-4488f36a962ea8c4594fcb8acd8be590",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 8000-9000 /Monthly",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "mcf:MyCareersFuture:49459a6e4fabfe79241b7ce4a854956b",
 "company": "TALENTSIS PTE. LTD.",
 "title": "UI/UX Engineer",
@@ -947,45 +934,6 @@
 "source": "ashby",
 "region": "APAC",
 "firstSeen": "2026-11-17"
-},
-{
-"id": "mcf:MyCareersFuture:b0219ffa76efd5bfc2583abd04493eae",
-"company": "MICHAEL PAGE INTERNATIONAL PTE LTD",
-"title": "UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-michael-page-international-b0219ffa76efd5bfc2583abd04493eae",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 8333-10000 /Monthly",
-"firstSeen": "2026-11-16"
-},
-{
-"id": "mcf:MyCareersFuture:e2e7dde14225d26df47a5d6927a927cb",
-"company": "SCIENTEC CONSULTING PTE. LTD.",
-"title": "Senior UX Designer (Government Projects)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ux-designer-scientec-consulting-e2e7dde14225d26df47a5d6927a927cb",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-10000 /Monthly",
-"firstSeen": "2026-11-16"
-},
-{
-"id": "mcf:MyCareersFuture:eeb08744426e79bdc4d92a10cc68dfae",
-"company": "KR+D PTE. LTD.",
-"title": "Digital Experience Designer (UX/UI)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://www.mycareersfuture.gov.sg/job/architecture/digital-experience-designer-krd-eeb08744426e79bdc4d92a10cc68dfae",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3000-4500 /Monthly",
-"firstSeen": "2026-11-16"
 },
 {
 "id": "mcf:MyCareersFuture:79d6b1e1c307bd234f6bc9233a7f6951",

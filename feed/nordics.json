@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-16T13:30:13Z",
+"generated": "2026-12-16T22:13:30Z",
 "region": "Nordics",
-"count": 55,
+"count": 52,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31859570",
@@ -203,30 +203,6 @@
 "remote": null,
 "posted": "2026-12-11",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31843576",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "platsbanken:Platsbanken:31843678",
-"company": "Nordic Investin Group Aktiebolag",
-"title": "Design System Product Owner",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843678",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "platsbanken:Platsbanken:31841286",
-"company": "Ericsson AB",
-"title": "Senior UX Research Analyst",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31841286",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-11"
@@ -441,7 +417,7 @@
 "title": "Staff Antenna Design Engineer",
 "location": "Hybrid - San Francisco, California",
 "remote": null,
-"posted": "2026-12-08",
+"posted": "2026-12-16",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4476343009",
 "source": "greenhouse",
 "region": "Nordics",
@@ -515,18 +491,6 @@
 "remote": null,
 "posted": "2026-12-08",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4434504009",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:oura:4203623009",
-"company": "Oura",
-"title": "Senior Product Design Engineer",
-"location": "Hybrid - San Francisco, California",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://job-boards.greenhouse.io/oura/jobs/4203623009",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

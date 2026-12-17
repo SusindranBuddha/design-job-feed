@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-17T08:29:25Z",
+"generated": "2026-12-17T19:02:17Z",
 "region": "Remote",
-"count": 193,
+"count": 192,
 "jobs": [
+{
+"id": "ashby:clera:7b30fe02-8e33-4e62-a081-ef9af8b1706a",
+"company": "Clera",
+"title": "Technical Designer, Children's Sportswear",
+"location": "New York",
+"remote": "Remote",
+"posted": "2026-12-17",
+"url": "https://jobs.ashbyhq.com/Clera/7b30fe02-8e33-4e62-a081-ef9af8b1706a",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/engine/jobs/staff-product-designer-growth-activation",
+"company": "Engine",
+"title": "Staff Product Designer, Growth & Activation",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-07",
+"url": "https://himalayas.app/companies/engine/jobs/staff-product-designer-growth-activation?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-17"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/token2049/jobs/product-designer",
+"company": "TOKEN2049",
+"title": "Product Designer",
+"location": "Hong Kong, Singapore",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/token2049/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-17"
+},
 {
 "id": "greenhouse:gitlab:8987667002",
 "company": "GitLab",
@@ -112,18 +148,6 @@
 "firstSeen": "2026-12-15"
 },
 {
-"id": "jobicy:Jobicy:169049",
-"company": "Newsweek",
-"title": "Magazine Designer",
-"location": "Argentina",
-"remote": "remote",
-"posted": "2026-12-14",
-"url": "https://jobicy.com/jobs/169049-magazine-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-14"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648",
 "company": "Imprint",
 "title": "Staff Product Designer",
@@ -208,18 +232,6 @@
 "firstSeen": "2026-12-12"
 },
 {
-"id": "ashby:clera:7cc68d85-81cc-4366-9437-d6deccc963f4",
-"company": "Clera",
-"title": "Founding Design Engineer",
-"location": "Palo Alto",
-"remote": "Remote",
-"posted": "2026-12-11",
-"url": "https://jobs.ashbyhq.com/Clera/7cc68d85-81cc-4366-9437-d6deccc963f4",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-11"
-},
-{
 "id": "remoteok:Remote OK:1138851",
 "company": "Coder Technologies Inc.",
 "title": "Senior Design Engineer",
@@ -280,18 +292,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer",
-"company": "Thrivent Financial for Lutherans",
-"title": "Staff Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-18",
-"url": "https://himalayas.app/companies/thrivent-financial-for-lutherans/jobs/staff-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-09"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us",
 "company": "AECOM",
 "title": "ICT Designer, Remote (US)",
@@ -323,6 +323,18 @@
 "remote": "remote",
 "posted": "2026-12-07",
 "url": "https://himalayas.app/companies/cultivar-asia-pte-ltd-ea-license-19c9782/jobs/senior-ux-ui-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-07"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time",
+"company": "Kubegrade",
+"title": "Senior UI/UX Designer (part-time)",
+"location": "Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam",
+"remote": "remote",
+"posted": "2026-11-30",
+"url": "https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-07"
@@ -1823,30 +1835,6 @@
 "remote": "remote",
 "posted": "2026-11-04",
 "url": "https://himalayas.app/companies/nearsource-technologies/jobs/ux-designer-retail-operational-systems?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/alkami-technology-inc/jobs/sr-product-designer-mantl",
-"company": "Alkami Technology, Inc.",
-"title": "Sr Product Designer (MANTL)",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-18",
-"url": "https://himalayas.app/companies/alkami-technology-inc/jobs/sr-product-designer-mantl?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/brandcoven/jobs/ui-ux-designer",
-"company": "Brandcoven",
-"title": "UI/UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-18",
-"url": "https://himalayas.app/companies/brandcoven/jobs/ui-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"

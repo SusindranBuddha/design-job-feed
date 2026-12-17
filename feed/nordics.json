@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-17T08:29:25Z",
+"generated": "2026-12-17T19:02:17Z",
 "region": "Nordics",
 "count": 52,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31866588",
+"company": "H & M Hennes & Mauritz GBC AB",
+"title": "H&M - Product Designer - Adorables (Temp assignment)",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31866588",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-17"
+},
 {
 "id": "platsbanken:Platsbanken:31859570",
 "company": "Infinity IT Consulting AB",
@@ -119,18 +131,6 @@
 "remote": null,
 "posted": "2026-12-14",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31848310",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-14"
-},
-{
-"id": "platsbanken:Platsbanken:31847288",
-"company": "Syntronic Aktiebolag",
-"title": "Digital Design Engineer - Göteborg",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-14",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31847288",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-14"
@@ -460,6 +460,30 @@
 "firstSeen": "2026-10-22"
 },
 {
+"id": "greenhouse:smartlyio:6208020004",
+"company": "Smartly",
+"title": "Lead Product Designer",
+"location": "Mexico City",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://job-boards.greenhouse.io/smartlyio/jobs/6208020004",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:smartlyio:6126661004",
+"company": "Smartly",
+"title": "Production Designer",
+"location": "Philippines",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126661004",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:oura:4452942009",
 "company": "Oura",
 "title": "Staff Antenna Design Engineer",
@@ -508,30 +532,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:smartlyio:6126661004",
-"company": "Smartly",
-"title": "Production Designer",
-"location": "Philippines",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126661004",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:smartlyio:6208020004",
-"company": "Smartly",
-"title": "Lead Product Designer",
-"location": "Mexico City",
-"remote": null,
-"posted": "2026-10-30",
-"url": "https://job-boards.greenhouse.io/smartlyio/jobs/6208020004",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8511573002",
 "company": "AlphaSense",
 "title": "Principal Design Engineer",
@@ -556,18 +556,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8530664002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -575,6 +563,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

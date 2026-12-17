@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-17T08:29:25Z",
+"generated": "2026-12-17T19:02:17Z",
 "region": "UAE",
-"count": 6,
+"count": 7,
 "jobs": [
+{
+"id": "smartrecruiters:DeliveryHero:744000167667069",
+"company": "talabat",
+"title": "Staff Product Designer",
+"location": "Dubai, ae",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167667069",
+"source": "smartrecruiters",
+"region": "UAE",
+"firstSeen": "2026-12-17"
+},
 {
 "id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8847603-multimedia-designer",
 "company": "Property Finder",

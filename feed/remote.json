@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T22:13:30Z",
+"generated": "2026-12-17T08:29:25Z",
 "region": "Remote",
 "count": 193,
 "jobs": [
@@ -300,18 +300,6 @@
 "posted": "2026-12-07",
 "url": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
 "source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-12-08"
-},
-{
-"id": "remoteok:Remote OK:1138678",
-"company": "Tithely",
-"title": "Sr. Product Designer",
-"location": "US Only",
-"remote": "remote",
-"posted": "2026-12-06",
-"url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
-"source": "Remote OK",
 "region": "Remote",
 "firstSeen": "2026-12-08"
 },
@@ -784,6 +772,18 @@
 "firstSeen": "2026-11-25"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada",
+"company": "Ehvert Engineering Inc.",
+"title": "Senior ICT Designer (Canada)",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-11-25",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-25"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/givelify/jobs/lead-product-designer",
 "company": "Givelify",
 "title": "Lead Product Designer",
@@ -1060,6 +1060,18 @@
 "firstSeen": "2026-11-17"
 },
 {
+"id": "jobicy:Jobicy:162577",
+"company": "Fever",
+"title": "Staff Product Design Engineer — Data",
+"location": "Spain",
+"remote": "remote",
+"posted": "2026-12-17",
+"url": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-16"
+},
+{
 "id": "jobicy:Jobicy:162305",
 "company": "Reedsy",
 "title": "Senior Product Designer - Remote Europe",
@@ -1106,18 +1118,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-14"
-},
-{
-"id": "jobicy:Jobicy:162056",
-"company": "Gather AI",
-"title": "Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-14",
-"url": "https://jobicy.com/jobs/162056-product-designer-3",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-13"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/tivity-health/jobs/staff-product-designer-remote-opportunity",

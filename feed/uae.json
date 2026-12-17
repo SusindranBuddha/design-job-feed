@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-16T22:13:30Z",
+"generated": "2026-12-17T08:29:25Z",
 "region": "UAE",
-"count": 7,
+"count": 6,
 "jobs": [
 {
 "id": "teamtailor:Property Finder:https://propertyfinder.teamtailor.com/jobs/8847603-multimedia-designer",
@@ -62,18 +62,6 @@
 "source": "teamtailor",
 "region": "UAE",
 "firstSeen": "2026-10-23"
-},
-{
-"id": "smartrecruiters:DeliveryHero:744000151369084",
-"company": "talabat",
-"title": "Product Designer",
-"location": "Dubai, ae",
-"remote": null,
-"posted": "2026-09-23",
-"url": "https://jobs.smartrecruiters.com/DeliveryHero/744000151369084",
-"source": "smartrecruiters",
-"region": "UAE",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "ashby:ziina:9ba9497d-988b-4190-81ac-678de89f1c3b",

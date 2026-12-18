@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-17T19:02:17Z",
+"generated": "2026-12-18T08:20:11Z",
 "region": "Nordics",
-"count": 52,
+"count": 47,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31866588",
@@ -28,18 +28,6 @@
 "firstSeen": "2026-12-16"
 },
 {
-"id": "platsbanken:Platsbanken:31859374",
-"company": "Agile Resources AB",
-"title": "Principal UX Designer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859374",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "platsbanken:Platsbanken:31858372",
 "company": "Jobnet AB",
 "title": "UX-designer för industriell mjukvara",
@@ -47,18 +35,6 @@
 "remote": null,
 "posted": "2026-12-16",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858372",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "platsbanken:Platsbanken:31859378",
-"company": "Agile Resources AB",
-"title": "Senior System Design Engineer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859378",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-16"
@@ -86,18 +62,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-16"
-},
-{
-"id": "platsbanken:Platsbanken:31854543",
-"company": "Soros Consulting AB",
-"title": "UX-designer med UI-kompetens nya externa webbplatser (Arlanda)",
-"location": "Sigtuna",
-"remote": null,
-"posted": "2026-12-15",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31854543",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-15"
 },
 {
 "id": "platsbanken:Platsbanken:31850575",
@@ -520,18 +484,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:oura:4421754009",
-"company": "Oura",
-"title": "Senior Product Designer, Movement",
-"location": "Hybrid - San Francisco, California",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://job-boards.greenhouse.io/oura/jobs/4421754009",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8511573002",
 "company": "AlphaSense",
 "title": "Principal Design Engineer",
@@ -588,18 +540,6 @@
 "posted": "2026-10-12",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31586855",
 "source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "ashby:legora:8b00a66a-c06b-44b9-a374-7c3b733fce20",
-"company": "Legora",
-"title": "Staff Product Designer",
-"location": "New York City",
-"remote": "OnSite",
-"posted": "2026-10-07",
-"url": "https://jobs.ashbyhq.com/legora/8b00a66a-c06b-44b9-a374-7c3b733fce20",
-"source": "ashby",
 "region": "Nordics",
 "firstSeen": "2026-10-17"
 },

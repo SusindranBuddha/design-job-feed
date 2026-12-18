@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-18T08:20:11Z",
+"generated": "2026-12-18T18:57:39Z",
 "region": "Nordics",
-"count": 47,
+"count": 51,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31872469",
+"company": "Klaravik AB",
+"title": "Product Designer",
+"location": "Lund",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31872469",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "platsbanken:Platsbanken:31871433",
+"company": "H & M Hennes & Mauritz GBC AB",
+"title": "Technical Fit Designer (Pattern Maker) - Regional Relevance WW",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31871433",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "platsbanken:Platsbanken:31873165",
+"company": "Alten Sverige Aktiebolag",
+"title": "Mechanical design engineer",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31873165",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "platsbanken:Platsbanken:31872708",
+"company": "Agile Resources AB",
+"title": "System Design Engineer – Vehicle Motion Management",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31872708",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-18"
+},
 {
 "id": "platsbanken:Platsbanken:31866588",
 "company": "H & M Hennes & Mauritz GBC AB",
@@ -508,18 +556,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:alphasense:8530664002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "New York, New York, United States; Remote - United States",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:alphasense:8531119002",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -527,6 +563,18 @@
 "remote": null,
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8530664002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "New York, New York, United States; Remote - United States",
+"remote": null,
+"posted": "2026-10-16",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

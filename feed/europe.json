@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-18T08:20:11Z",
+"generated": "2026-12-18T18:57:39Z",
 "region": "Europe",
-"count": 65,
+"count": 62,
 "jobs": [
+{
+"id": "greenhouse:raisin:5042753101",
+"company": "Raisin",
+"title": "Digital Designer",
+"location": "New York, New York, United States",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5042753101",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "ashby:perk:62c4f21a-ae51-4c72-ab20-3d59c1ebe2ae",
+"company": "Perk (TravelPerk)",
+"title": "Senior Product Designer - Travel & Spend",
+"location": "Boston",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://jobs.ashbyhq.com/Perk/62c4f21a-ae51-4c72-ab20-3d59c1ebe2ae",
+"source": "ashby",
+"region": "Europe",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "arbeitnow:Arbeitnow:designer-fur-branding-und-onlineshops-dusseldorf-352147",
+"company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+"title": "Designer für Branding und Onlineshops (m/w/d)",
+"location": "Düsseldorf",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/designer-fur-branding-und-onlineshops-dusseldorf-352147",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-marketplace-london-273721",
+"company": "Clearscoretechnologylimited",
+"title": "Product Designer - Marketplace",
+"location": "London",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/product-designer-marketplace-london-273721",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-18"
+},
 {
 "id": "arbeitnow:Arbeitnow:design-engineer-uk-london-225903",
 "company": "Writer",
@@ -88,18 +136,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-growth-germany-414565",
-"company": "Voy",
-"title": "Senior Product Designer, Growth (Germany)",
-"location": "",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/voy/senior-product-designer-growth-germany-414565",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-ui-ux-designer-geneva-444031",
 "company": "Alohi",
 "title": "Senior UI/UX Designer",
@@ -112,16 +148,16 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:ui-ux-communication-designer-ai-native-design-code-berlin-257938",
-"company": "ZAUBAR",
-"title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
-"location": "Berlin",
+"id": "arbeitnow:Arbeitnow:senior-product-designer-growth-germany-414565",
+"company": "Voy",
+"title": "Senior Product Designer, Growth (Germany)",
+"location": "",
 "remote": null,
 "posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+"url": "https://www.arbeitnow.com/jobs/companies/voy/senior-product-designer-growth-germany-414565",
 "source": "Arbeitnow",
 "region": "Europe",
-"firstSeen": "2026-12-17"
+"firstSeen": "2026-12-18"
 },
 {
 "id": "arbeitnow:Arbeitnow:staff-product-designer-b2c-zurich-469808",
@@ -143,42 +179,6 @@
 "remote": null,
 "posted": "2026-12-17",
 "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-berlin-15689",
-"company": "Doctolib",
-"title": "Senior Visual Product Designer (x/f/m)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-visual-product-designer-berlin-15689",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173",
-"company": "Staffbase",
-"title": "Staff Product Designer - Employee AI",
-"location": "Berlin; Chemnitz, Sachsen; Dresden, Sachsen",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/staffbase/staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:ux-ui-designer-berlin-448907",
-"company": "NDI - Neue Deutsche Infrastruktur GmbH",
-"title": "UX/UI Designer (w/m/d)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-448907",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"
@@ -220,25 +220,49 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "arbeitnow:Arbeitnow:forward-deployed-product-designer-80126",
-"company": "Banyansoftware",
-"title": "Forward Deployed Product Designer",
-"location": "",
+"id": "arbeitnow:Arbeitnow:ui-ux-communication-designer-ai-native-design-code-berlin-257938",
+"company": "ZAUBAR",
+"title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
+"location": "Berlin",
 "remote": null,
 "posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/banyansoftware/forward-deployed-product-designer-80126",
+"url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"
 },
 {
-"id": "arbeitnow:Arbeitnow:lead-staff-product-designer-london-207224",
-"company": "Mimica",
-"title": "Lead/Staff Product Designer",
-"location": "Remote Anywhere",
+"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-berlin-15689",
+"company": "Doctolib",
+"title": "Senior Visual Product Designer (x/f/m)",
+"location": "Berlin",
 "remote": null,
 "posted": "2026-12-17",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/mimica/lead-staff-product-designer-london-207224",
+"url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-visual-product-designer-berlin-15689",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-17"
+},
+{
+"id": "arbeitnow:Arbeitnow:staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173",
+"company": "Staffbase",
+"title": "Staff Product Designer - Employee AI",
+"location": "Berlin; Chemnitz, Sachsen; Dresden, Sachsen",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://www.arbeitnow.com/jobs/companies/staffbase/staff-product-designer-employee-ai-berlin-chemnitz-sachsen-dresden-sachsen-33173",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-17"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-ui-designer-berlin-448907",
+"company": "NDI - Neue Deutsche Infrastruktur GmbH",
+"title": "UX/UI Designer (w/m/d)",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-17",
+"url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/ux-ui-designer-berlin-448907",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"
@@ -292,54 +316,6 @@
 "firstSeen": "2026-12-16"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-397680",
-"company": "NDI - Neue Deutsche Infrastruktur GmbH",
-"title": "Senior Product Designer (f/m/d)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143",
-"company": "isaraerospace",
-"title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
-"location": "Parsdorf, Bavaria",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-propulsion-design-engineer-thrust-chamber-assembly-parsdorf-bavaria-487143",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "arbeitnow:Arbeitnow:ui-ux-engineer-berlin-49136",
-"company": "Bsteuern",
-"title": "UI/UX Engineer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.com/jobs/companies/bsteuern/ui-ux-engineer-berlin-49136",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "arbeitnow:Arbeitnow:founding-product-designer-berlin-180772",
-"company": "Almedia",
-"title": "Founding Product Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.com/jobs/companies/almedia/founding-product-designer-berlin-180772",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-design-systems-manager-zurich-125782",
 "company": "Getyourguide",
 "title": "Senior Design Systems Manager",
@@ -352,12 +328,24 @@
 "firstSeen": "2026-12-16"
 },
 {
+"id": "greenhouse:stripe:8432336",
+"company": "Stripe",
+"title": "Staff Product Designer",
+"location": "Canada",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://stripe.com/jobs/search?gh_jid=8432336",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
 "id": "greenhouse:deliveroo:8206037",
 "company": "Deliveroo",
 "title": "Mid-Weight Designer - Kuwaiti National Only",
 "location": "Kuwait, Kuwait",
 "remote": null,
-"posted": "2026-12-16",
+"posted": "2026-12-18",
 "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206037",
 "source": "greenhouse",
 "region": "Europe",
@@ -472,18 +460,6 @@
 "firstSeen": "2026-11-24"
 },
 {
-"id": "greenhouse:okta:8022979",
-"company": "Okta (Spain)",
-"title": "Senior Product Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-18"
-},
-{
 "id": "greenhouse:raisin:5035931101",
 "company": "Raisin",
 "title": "Senior Product Designer (m/f/d)",
@@ -544,18 +520,6 @@
 "firstSeen": "2026-11-11"
 },
 {
-"id": "greenhouse:okta:8232605",
-"company": "Okta (Spain)",
-"title": "Staff UX Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-12-15",
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-04"
-},
-{
 "id": "greenhouse:okta:8351641",
 "company": "Okta (Spain)",
 "title": "Staff Product Designer",
@@ -573,7 +537,7 @@
 "title": "Product Design Manager",
 "location": "United Kingdom",
 "remote": null,
-"posted": "2026-12-15",
+"posted": "2026-12-18",
 "url": "https://job-boards.greenhouse.io/tide/jobs/8178946003",
 "source": "greenhouse",
 "region": "Europe",
@@ -595,9 +559,9 @@
 "id": "greenhouse:okta:8311018",
 "company": "Okta (Spain)",
 "title": "Senior Product Designer - Enterprise Security",
-"location": "Toronto, Ontario, Canada",
+"location": "Dublin; Toronto, ON, Canada",
 "remote": null,
-"posted": "2026-12-11",
+"posted": "2026-12-18",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
 "source": "greenhouse",
 "region": "Europe",
@@ -621,11 +585,35 @@
 "title": "Senior Digital Designer",
 "location": "New York, New York, United States",
 "remote": null,
-"posted": "2026-12-17",
+"posted": "2026-12-18",
 "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5008476101",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-20"
+},
+{
+"id": "greenhouse:ebury:5006123101",
+"company": "Ebury",
+"title": "Senior Product Designer - Mobile",
+"location": "Valencia",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006123101",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:ebury:5006120101",
+"company": "Ebury",
+"title": "Senior Product Designer - Onboarding & Activation",
+"location": "Valencia",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006120101",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:monzo:8185694",
@@ -736,18 +724,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -760,25 +736,13 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:ebury:5006123101",
-"company": "Ebury",
-"title": "Senior Product Designer - Mobile",
-"location": "Valencia",
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
 "remote": null,
-"posted": "2026-11-16",
-"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006123101",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:ebury:5006120101",
-"company": "Ebury",
-"title": "Senior Product Designer - Onboarding & Activation",
-"location": "Valencia",
-"remote": null,
-"posted": "2026-11-16",
-"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006120101",
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

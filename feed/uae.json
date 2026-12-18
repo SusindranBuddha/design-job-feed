@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-18T08:20:11Z",
+"generated": "2026-12-18T18:57:39Z",
 "region": "UAE",
-"count": 7,
+"count": 9,
 "jobs": [
+{
+"id": "smartrecruiters:DeliveryHero:744000167853789",
+"company": "talabat",
+"title": "Product Designer",
+"location": "Dubai, ae",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167853789",
+"source": "smartrecruiters",
+"region": "UAE",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "smartrecruiters:EtihadAirways5:744000167841479",
+"company": "Etihad Airways",
+"title": "Senior UX Service Designer - Guest 360",
+"location": "Abu Dhabi, ae",
+"remote": null,
+"posted": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167841479",
+"source": "smartrecruiters",
+"region": "UAE",
+"firstSeen": "2026-12-18"
+},
 {
 "id": "smartrecruiters:DeliveryHero:744000167667069",
 "company": "talabat",

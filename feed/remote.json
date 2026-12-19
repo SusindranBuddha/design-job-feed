@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-19T07:57:28Z",
+"generated": "2026-12-19T18:28:06Z",
 "region": "Remote",
-"count": 188,
+"count": 187,
 "jobs": [
+{
+"id": "jobicy:Jobicy:169945",
+"company": "Nextiva",
+"title": "Senior Product Designer",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-12-19",
+"url": "https://jobicy.com/jobs/169945-senior-product-designer-25",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-19"
+},
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/stripe/jobs/product-designer-terminal",
 "company": "Stripe",
@@ -11,6 +23,18 @@
 "remote": "remote",
 "posted": "2026-12-15",
 "url": "https://himalayas.app/companies/stripe/jobs/product-designer-terminal?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-19"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/hutwork/jobs/product-designer",
+"company": "Hutwork",
+"title": "Product Designer",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-11-24",
+"url": "https://himalayas.app/companies/hutwork/jobs/product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-19"
@@ -148,18 +172,6 @@
 "firstSeen": "2026-12-16"
 },
 {
-"id": "jobicy:Jobicy:169356",
-"company": "Reliable Robotics Corporation",
-"title": "Sr. FPGA Design Engineer, Radar",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-16",
-"url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote",
 "company": "Powerprozesse",
 "title": "Software-Architect / System-Designer (100% Remote)",
@@ -167,18 +179,6 @@
 "remote": "remote",
 "posted": "2026-12-16",
 "url": "https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/emerald-zebra/jobs/lead-product-designer-fintech-remote",
-"company": "Emerald Zebra",
-"title": "Lead Product Designer, Fintech, Remote",
-"location": "Cyprus",
-"remote": "remote",
-"posted": "2026-12-11",
-"url": "https://himalayas.app/companies/emerald-zebra/jobs/lead-product-designer-fintech-remote?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-16"
@@ -240,18 +240,6 @@
 "posted": "2026-12-14",
 "url": "https://himalayas.app/companies/imprint/jobs/staff-product-designer-5635989648?utm_source=api",
 "source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-14"
-},
-{
-"id": "ashby:clera:a0889d9c-79da-4ac1-b8bd-28c93d6284e3",
-"company": "Clera",
-"title": "Founding Product Designer",
-"location": "San Francisco",
-"remote": "OnSite",
-"posted": "2026-12-13",
-"url": "https://jobs.ashbyhq.com/Clera/a0889d9c-79da-4ac1-b8bd-28c93d6284e3",
-"source": "ashby",
 "region": "Remote",
 "firstSeen": "2026-12-14"
 },

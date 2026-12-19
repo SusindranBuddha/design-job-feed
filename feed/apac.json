@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-19T07:57:28Z",
+"generated": "2026-12-19T18:28:06Z",
 "region": "APAC",
-"count": 86,
+"count": 83,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:f3a0c4a475086d61c7952b23db86bd62",
@@ -911,32 +911,6 @@
 "firstSeen": "2026-11-20"
 },
 {
-"id": "mcf:MyCareersFuture:1865ce491f0e8b3a1cdca2c4be60baca",
-"company": "MORGAN MCKINLEY PTE. LTD.",
-"title": "UX Designer (1 Year Contract)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-morgan-mckinley-1865ce491f0e8b3a1cdca2c4be60baca",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6500-8500 /Monthly",
-"firstSeen": "2026-11-19"
-},
-{
-"id": "mcf:MyCareersFuture:640674cce7ac6a4a1ac523f226b83542",
-"company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
-"title": "Product Designer (UI/UX)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-designer-manpower-staffing-services-640674cce7ac6a4a1ac523f226b83542",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6500-7100 /Monthly",
-"firstSeen": "2026-11-19"
-},
-{
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",
 "company": "Airwallex",
 "title": "Product Design Lead, Payments",
@@ -985,19 +959,6 @@
 "region": "APAC",
 "salary": "SGD 6000-9000 /Monthly",
 "firstSeen": "2026-10-21"
-},
-{
-"id": "mcf:MyCareersFuture:7c2800f5061217d64d41d01fd478ac06",
-"company": "DCONSTRUCT PLUS PTE. LTD.",
-"title": "UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-19",
-"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-designer-dconstruct-plus-7c2800f5061217d64d41d01fd478ac06",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-7000 /Monthly",
-"firstSeen": "2026-10-19"
 },
 {
 "id": "ashby:airwallex:552c4ab2-f483-4ecf-a631-f28880db7df5",

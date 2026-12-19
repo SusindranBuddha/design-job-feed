@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-19T07:57:28Z",
+"generated": "2026-12-19T18:28:06Z",
 "region": "Europe",
-"count": 65,
+"count": 64,
 "jobs": [
 {
 "id": "arbeitnow:Arbeitnow:cad-design-engineer-munich-314704",
@@ -52,6 +52,30 @@
 "firstSeen": "2026-12-19"
 },
 {
+"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-496503",
+"company": "Polarsteps",
+"title": "Senior Product Designer",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/senior-product-designer-amsterdam-496503",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
+"company": "Finom",
+"title": "Senior Product Designer (Remote in Europe)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
+{
 "id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-332023",
 "company": "Supercell",
 "title": "Founding UI/UX Artist, Unannounced Game",
@@ -71,18 +95,6 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/freelance-creative-designer-paris-118585",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -184,18 +196,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:product-designer-marketplace-london-273721",
-"company": "Clearscoretechnologylimited",
-"title": "Product Designer - Marketplace",
-"location": "London",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/product-designer-marketplace-london-273721",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "greenhouse:stripe:8485545",
 "company": "Stripe",
 "title": "Product Designer, Revenue",
@@ -268,18 +268,6 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-levallois-perret-284487",
-"company": "Doctolib",
-"title": "Senior Visual Product Designer (x/f/m)",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-visual-product-designer-levallois-perret-284487",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
 "id": "arbeitnow:Arbeitnow:forward-deployed-product-designer-160250",
 "company": "Banyansoftware",
 "title": "Forward Deployed Product Designer",
@@ -316,13 +304,13 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "arbeitnow:Arbeitnow:medior-ux-designer-zwolle-355751",
-"company": "Friday Recruitment",
-"title": "Medior UX Designer",
-"location": "Zwolle, Overijssel, Nederland",
+"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-levallois-perret-284487",
+"company": "Doctolib",
+"title": "Senior Visual Product Designer (x/f/m)",
+"location": "Paris",
 "remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/medior-ux-designer-zwolle-355751",
+"posted": "2026-12-17",
+"url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-visual-product-designer-levallois-perret-284487",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"

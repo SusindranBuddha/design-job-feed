@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-19T07:57:28Z",
+"generated": "2026-12-19T18:28:06Z",
 "region": "Nordics",
-"count": 50,
+"count": 51,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31876792",
+"company": "Magnusson, Pontus",
+"title": "UX- och gränssnittsdesigner hos Numera",
+"location": "",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31876792",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-19"
+},
 {
 "id": "platsbanken:Platsbanken:31872469",
 "company": "Klaravik AB",

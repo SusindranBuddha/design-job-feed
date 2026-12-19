@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-18T18:57:39Z",
+"generated": "2026-12-19T07:57:28Z",
 "region": "APAC",
-"count": 85,
+"count": 86,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:f3a0c4a475086d61c7952b23db86bd62",
@@ -949,12 +949,25 @@
 "firstSeen": "2026-11-17"
 },
 {
+"id": "mcf:MyCareersFuture:1ce12fdd005fc159630666cd28e73de5",
+"company": "K.P.P. PACKAGING PTE LTD",
+"title": "Structural Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.mycareersfuture.gov.sg/job/design/structural-designer-kpp-packaging-1ce12fdd005fc159630666cd28e73de5",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3000-4000 /Monthly",
+"firstSeen": "2026-11-10"
+},
+{
 "id": "greenhouse:zipcolimited:4719148006",
 "company": "Zip Co",
 "title": "Senior Product Designer",
 "location": "United States",
 "remote": null,
-"posted": "2026-12-01",
+"posted": "2026-12-18",
 "url": "https://job-boards.greenhouse.io/zipcolimited/jobs/4719148006",
 "source": "greenhouse",
 "region": "APAC",

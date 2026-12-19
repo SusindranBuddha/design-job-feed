@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-18T18:57:39Z",
+"generated": "2026-12-19T07:57:28Z",
 "region": "Remote",
-"count": 190,
+"count": 188,
 "jobs": [
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/stripe/jobs/product-designer-terminal",
+"company": "Stripe",
+"title": "Product Designer, Terminal",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-15",
+"url": "https://himalayas.app/companies/stripe/jobs/product-designer-terminal?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-19"
+},
 {
 "id": "ashby:clera:8e6949fa-be57-4fa0-846c-d579bfb2c88f",
 "company": "Clera",
@@ -117,7 +129,7 @@
 "title": "Senior UX Designer, Marketing",
 "location": "Remote, Canada; Remote, United States",
 "remote": null,
-"posted": "2026-12-16",
+"posted": "2026-12-18",
 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
 "source": "greenhouse",
 "region": "Remote",
@@ -700,18 +712,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/akitabox/jobs/ui-ux-designer",
-"company": "AkitaBox",
-"title": "UI/UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-02",
-"url": "https://himalayas.app/companies/akitabox/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
 "company": "MetaMask",
 "title": "Product Designer, Money",
@@ -904,18 +904,6 @@
 "firstSeen": "2026-11-22"
 },
 {
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/carrot-manager-product-design",
-"company": "Carrot",
-"title": "Manager, Product Design",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-11-22",
-"url": "https://weworkremotely.com/remote-jobs/carrot-manager-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-11-22"
-},
-{
 "id": "remoteok:Remote OK:1137928",
 "company": "LastPass",
 "title": "Senior Product Design Manager",
@@ -928,16 +916,16 @@
 "firstSeen": "2026-11-22"
 },
 {
-"id": "remoteok:Remote OK:1137927",
-"company": "Carrot",
-"title": "Manager, Product Design",
-"location": "Worldwide",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer",
+"company": "Riseup Labs",
+"title": "Sr. UI/UX Designer",
+"location": "Bangladesh",
 "remote": "remote",
-"posted": "2026-11-21",
-"url": "https://remoteOK.com/remote-jobs/remote-manager-product-design-carrot-1137927",
-"source": "Remote OK",
+"posted": "2026-12-18",
+"url": "https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
-"firstSeen": "2026-11-22"
+"firstSeen": "2026-11-21"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer",
@@ -1072,6 +1060,18 @@
 "firstSeen": "2026-11-19"
 },
 {
+"id": "jobicy:Jobicy:163073",
+"company": "Homebound",
+"title": "Senior Product Designer, Mobile",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-19",
+"url": "https://jobicy.com/jobs/163073-senior-product-designer-mobile-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-18"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/careerswift/jobs/product-designer-ux-ui-6363142903",
 "company": "Careerswift",
 "title": "Product Designer (UX/UI)",
@@ -1130,18 +1130,6 @@
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-11-16"
-},
-{
-"id": "jobicy:Jobicy:162305",
-"company": "Reedsy",
-"title": "Senior Product Designer - Remote Europe",
-"location": "Belgium, France, Germany, Ireland, Italy, Netherlands, Poland, Portugal, Spain, UK",
-"remote": "remote",
-"posted": "2026-12-16",
-"url": "https://jobicy.com/jobs/162305-senior-product-designer-remote-europe",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-15"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/kpi-solutions/jobs/autocad-designer-warehouse-racking-systems-2d-design",
@@ -1490,18 +1478,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-24"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/wearekettle/jobs/product-design-lead-ai",
-"company": "Kettle",
-"title": "Product Design Lead, AI",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/wearekettle/jobs/product-design-lead-ai?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-23"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/granum/jobs/senior-product-designer",

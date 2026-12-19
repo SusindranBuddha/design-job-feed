@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-18T18:57:39Z",
+"generated": "2026-12-19T07:57:28Z",
 "region": "Nordics",
-"count": 51,
+"count": 50,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31872469",
@@ -268,18 +268,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "platsbanken:Platsbanken:31815296",
-"company": "Skatteverket",
-"title": "UX-designer",
-"location": "Umeå",
-"remote": null,
-"posted": "2026-12-04",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31815296",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-04"
-},
-{
 "id": "platsbanken:Platsbanken:31808037",
 "company": "NXT Interim AB",
 "title": "UX Designer | Solna",
@@ -472,6 +460,42 @@
 "firstSeen": "2026-10-22"
 },
 {
+"id": "greenhouse:alphasense:8511573002",
+"company": "AlphaSense",
+"title": "Principal Design Engineer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8511573002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8516245002",
+"company": "AlphaSense",
+"title": "Senior/Staff Design Engineer",
+"location": "London, Greater London, England, United Kingdom",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8516245002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:alphasense:8531119002",
+"company": "AlphaSense",
+"title": "Senior/Staff Product Designer",
+"location": "Remote - United Kingdom",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
+"source": "greenhouse",
+"region": "Nordics",
+"firstSeen": "2026-10-17"
+},
+{
 "id": "greenhouse:smartlyio:6208020004",
 "company": "Smartly",
 "title": "Lead Product Designer",
@@ -527,42 +551,6 @@
 "remote": null,
 "posted": "2026-12-08",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4434504009",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:alphasense:8511573002",
-"company": "AlphaSense",
-"title": "Principal Design Engineer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8511573002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:alphasense:8516245002",
-"company": "AlphaSense",
-"title": "Senior/Staff Design Engineer",
-"location": "London, Greater London, England, United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8516245002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-10-16",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

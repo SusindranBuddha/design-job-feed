@@ -1,8 +1,68 @@
 {
-"generated": "2026-12-19T18:28:06Z",
+"generated": "2026-12-20T08:14:14Z",
 "region": "Europe",
-"count": 64,
+"count": 65,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
+"company": "Knowunity GmbH",
+"title": "Product Designer",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:visual-designer-london-132631",
+"company": "Strava",
+"title": "Visual Designer",
+"location": "Strava London",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
+"company": "Parallel",
+"title": "Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:remote-senior-design-engineer-aec-data-centers-273843",
+"company": "Build",
+"title": "Senior Design Engineer, AEC (Data Centers)",
+"location": "Remote",
+"remote": "remote",
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-496503",
+"company": "Polarsteps",
+"title": "Senior Product Designer",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/senior-product-designer-amsterdam-496503",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
 {
 "id": "arbeitnow:Arbeitnow:cad-design-engineer-munich-314704",
 "company": "The Exploration Company",
@@ -52,18 +112,6 @@
 "firstSeen": "2026-12-19"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-496503",
-"company": "Polarsteps",
-"title": "Senior Product Designer",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/senior-product-designer-amsterdam-496503",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
 "company": "Finom",
 "title": "Senior Product Designer (Remote in Europe)",
@@ -76,18 +124,6 @@
 "firstSeen": "2026-12-19"
 },
 {
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-332023",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-332023",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
 "id": "arbeitnow:Arbeitnow:freelance-creative-designer-paris-118585",
 "company": "Adikteev",
 "title": "Freelance Creative Designer",
@@ -95,6 +131,18 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/freelance-creative-designer-paris-118585",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
+{
+"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-332023",
+"company": "Supercell",
+"title": "Founding UI/UX Artist, Unannounced Game",
+"location": "London",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-332023",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -220,18 +268,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-growth-germany-414565",
-"company": "Voy",
-"title": "Senior Product Designer, Growth (Germany)",
-"location": "",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/voy/senior-product-designer-growth-germany-414565",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "arbeitnow:Arbeitnow:staff-product-designer-b2c-zurich-469808",
 "company": "Getyourguide",
 "title": "Staff Product Designer (B2C)",
@@ -275,30 +311,6 @@
 "remote": null,
 "posted": "2026-12-17",
 "url": "https://www.arbeitnow.nl/jobs/companies/banyansoftware/forward-deployed-product-designer-160250",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:ui-ux-communication-designer-ai-native-design-code-berlin-257938",
-"company": "ZAUBAR",
-"title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/zaubar/ui-ux-communication-designer-ai-native-design-code-berlin-257938",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-berlin-15689",
-"company": "Doctolib",
-"title": "Senior Visual Product Designer (x/f/m)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.com/jobs/companies/doctolib/senior-visual-product-designer-berlin-15689",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"

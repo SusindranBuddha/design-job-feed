@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-19T18:28:06Z",
+"generated": "2026-12-20T08:14:14Z",
 "region": "Remote",
-"count": 187,
+"count": 185,
 "jobs": [
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer",
+"company": "Ideaware",
+"title": "LATAM UX/UI Designer",
+"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
+"remote": "remote",
+"posted": "2026-12-20",
+"url": "https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
+"company": "Step Up For Students",
+"title": "Senior Designer, UI/UX",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-20",
+"url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
 {
 "id": "jobicy:Jobicy:169945",
 "company": "Nextiva",
@@ -40,18 +64,6 @@
 "firstSeen": "2026-12-19"
 },
 {
-"id": "ashby:clera:8e6949fa-be57-4fa0-846c-d579bfb2c88f",
-"company": "Clera",
-"title": "Founding Design Engineer",
-"location": "Palo Alto",
-"remote": "Remote",
-"posted": "2026-12-18",
-"url": "https://jobs.ashbyhq.com/Clera/8e6949fa-be57-4fa0-846c-d579bfb2c88f",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "jobicy:Jobicy:169785",
 "company": "TeamSnap",
 "title": "Product Designer, Scheduling",
@@ -83,30 +95,6 @@
 "remote": "remote",
 "posted": "2026-12-18",
 "url": "https://himalayas.app/companies/caju/jobs/pessoa-product-designer-senior-design-system-ai?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid",
-"company": "Holiday World",
-"title": "UI/UX Designer(UNPAID)",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-13",
-"url": "https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159",
-"company": "Pavago",
-"title": "UX/UI Designer",
-"location": "South Africa",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-18"
@@ -796,18 +784,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine",
-"company": "Ehvert Engineering Inc.",
-"title": "ICT Designer (Ukraine)",
-"location": "Ukraine",
-"remote": "remote",
-"posted": "2026-11-26",
-"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-27"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -1000,6 +976,18 @@
 "firstSeen": "2026-11-20"
 },
 {
+"id": "jobicy:Jobicy:163237",
+"company": "BJAK",
+"title": "UI Designer - AI Neobank App",
+"location": "Germany",
+"remote": "remote",
+"posted": "2026-12-20",
+"url": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-11-19"
+},
+{
 "id": "ashby:n8n:10ad6075-8917-4812-af67-d83e25ac1031",
 "company": "n8n",
 "title": "Product Design Manager",
@@ -1032,18 +1020,6 @@
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/sequoia-connect/jobs/remote-sr-ux-ui-designer?utm_source=api",
 "source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-19"
-},
-{
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/tebra-product-designer",
-"company": "Tebra",
-"title": "Product Designer",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://weworkremotely.com/remote-jobs/tebra-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-11-19"
 },

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-20T08:14:14Z",
+"generated": "2026-12-20T18:26:00Z",
 "region": "APAC",
-"count": 83,
+"count": 80,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:f3a0c4a475086d61c7952b23db86bd62",
@@ -870,45 +870,6 @@
 "region": "APAC",
 "salary": "SGD 4500-6500 /Monthly",
 "firstSeen": "2026-11-22"
-},
-{
-"id": "mcf:MyCareersFuture:ff4f621775308cee6d1d60b9353e1db5",
-"company": "WEBSPARKS PTE. LTD.",
-"title": "UX Designer, Statistical Production Workflows (Public Sector)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-statistical-production-workflows-websparks-ff4f621775308cee6d1d60b9353e1db5",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-10000 /Monthly",
-"firstSeen": "2026-11-20"
-},
-{
-"id": "mcf:MyCareersFuture:e776b0078d5999ceb92d1c90fe995bf8",
-"company": "TRINITY CONSULTING SERVICES PTE. LTD.",
-"title": "Senior Designer -UX/UI",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-designer-uxui-trinity-consulting-services-e776b0078d5999ceb92d1c90fe995bf8",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 8000-10000 /Monthly",
-"firstSeen": "2026-11-20"
-},
-{
-"id": "mcf:MyCareersFuture:8906d2370141738cd78bdccd7ace88df",
-"company": "WEBSPARKS PTE. LTD.",
-"title": "Service Designer, Facilities Management Digital Platform (Public Sector)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/service-designer-facilities-management-digital-platform-websparks-8906d2370141738cd78bdccd7ace88df",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-10000 /Monthly",
-"firstSeen": "2026-11-20"
 },
 {
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",

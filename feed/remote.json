@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-20T08:14:14Z",
+"generated": "2026-12-20T18:26:00Z",
 "region": "Remote",
-"count": 185,
+"count": 186,
 "jobs": [
+{
+"id": "ashby:clera:03def4aa-9b6e-4705-9d32-2d496e34e4c2",
+"company": "Clera",
+"title": "Founding Product Designer",
+"location": "San Francisco",
+"remote": "OnSite",
+"posted": "2026-12-20",
+"url": "https://jobs.ashbyhq.com/Clera/03def4aa-9b6e-4705-9d32-2d496e34e4c2",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "jobicy:Jobicy:170065",
+"company": "Pika",
+"title": "Product Designer (AI Native)",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-20",
+"url": "https://jobicy.com/jobs/170065-product-designer-ai-native",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer",
 "company": "Ideaware",
@@ -23,6 +47,18 @@
 "remote": "remote",
 "posted": "2026-12-20",
 "url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards",
+"company": "wex",
+"title": "Lead Designer, Digital Experience Standards",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-19",
+"url": "https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-20"
@@ -1084,18 +1120,6 @@
 "firstSeen": "2026-11-17"
 },
 {
-"id": "jobicy:Jobicy:162577",
-"company": "Fever",
-"title": "Staff Product Design Engineer — Data",
-"location": "Spain",
-"remote": "remote",
-"posted": "2026-12-17",
-"url": "https://jobicy.com/jobs/162577-staff-product-design-engineer-data",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-16"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/kpi-solutions/jobs/autocad-designer-warehouse-racking-systems-2d-design",
 "company": "KPI Solutions",
 "title": "AutoCAD Designer - Warehouse Racking Systems (2D Design)",
@@ -1523,18 +1547,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/grantek/jobs/systems-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-21"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/workiva/jobs/principal-experience-designer-visual-design-design-systems",
-"company": "Workiva",
-"title": "Principal Experience Designer - Visual Design & Design Systems",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-21",
-"url": "https://himalayas.app/companies/workiva/jobs/principal-experience-designer-visual-design-design-systems?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-21"

@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-20T08:14:14Z",
+"generated": "2026-12-20T18:26:00Z",
 "region": "Europe",
-"count": 65,
+"count": 63,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
+"company": "Parallel",
+"title": "Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
 {
 "id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
 "company": "Knowunity GmbH",
@@ -23,18 +35,6 @@
 "remote": null,
 "posted": "2026-12-20",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
-"company": "Parallel",
-"title": "Product Designer",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-20"
@@ -88,6 +88,18 @@
 "firstSeen": "2026-12-19"
 },
 {
+"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
+"company": "Finom",
+"title": "Senior Product Designer (Remote in Europe)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
+{
 "id": "arbeitnow:Arbeitnow:senior-level-designer-frankfurt-216103",
 "company": "Crytek",
 "title": "Senior Level Designer",
@@ -107,18 +119,6 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-design-engineer-all-genders-munich-320666",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -191,18 +191,6 @@
 "remote": null,
 "posted": "2026-12-18",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-silicon-logical-design-engineer-bristol-cambridge-223086",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:graduate-asic-physical-design-engineer-london-424212",
-"company": "Optiverus",
-"title": "Graduate ASIC Physical Design Engineer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-asic-physical-design-engineer-london-424212",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -311,18 +299,6 @@
 "remote": null,
 "posted": "2026-12-17",
 "url": "https://www.arbeitnow.nl/jobs/companies/banyansoftware/forward-deployed-product-designer-160250",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-visual-product-designer-levallois-perret-284487",
-"company": "Doctolib",
-"title": "Senior Visual Product Designer (x/f/m)",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-visual-product-designer-levallois-perret-284487",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-21T08:58:36Z",
+"generated": "2026-12-21T22:05:56Z",
 "region": "APAC",
-"count": 78,
+"count": 77,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:985c4c984fbbe21dd0d860a6734adf8c",
@@ -183,19 +183,6 @@
 "region": "APAC",
 "salary": "SGD 8000-11500 /Monthly",
 "firstSeen": "2026-12-15"
-},
-{
-"id": "mcf:MyCareersFuture:e209e965c947e4bc68ea8db3c2e7d643",
-"company": "COMBUILDER PTE LTD",
-"title": "UI/UX Designer — AMK",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-14",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-%E2%80%94-amk-combuilder-e209e965c947e4bc68ea8db3c2e7d643",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4200-5000 /Monthly",
-"firstSeen": "2026-12-14"
 },
 {
 "id": "mcf:MyCareersFuture:4e09d44f388f5f61bb4c3ce792a7d7d5",

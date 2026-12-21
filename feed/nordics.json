@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-21T08:58:36Z",
+"generated": "2026-12-21T22:05:56Z",
 "region": "Nordics",
-"count": 48,
+"count": 49,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31881348",
+"company": "Algoryx AB",
+"title": "Lead Product Designer - Forma nästa generations ingenjörsverktyg",
+"location": "Umeå",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31881348",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "platsbanken:Platsbanken:31885072",
+"company": "JobBusters Aktiebolag",
+"title": "UX Designer",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31885072",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-21"
+},
 {
 "id": "platsbanken:Platsbanken:31876792",
 "company": "Magnusson, Pontus",
@@ -95,18 +119,6 @@
 "remote": null,
 "posted": "2026-12-16",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858372",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "platsbanken:Platsbanken:31857930",
-"company": "markley Konsult AB",
-"title": "System Design Engineer",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31857930",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-16"

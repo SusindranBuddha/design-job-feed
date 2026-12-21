@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-21T08:58:36Z",
+"generated": "2026-12-21T22:05:56Z",
 "region": "Europe",
-"count": 65,
+"count": 64,
 "jobs": [
+{
+"id": "greenhouse:ebury:5085933101",
+"company": "Ebury",
+"title": "Senior Product Designer - Channels",
+"location": "Valencia",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5085933101",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-ux-ui-rotterdam-438629",
+"company": "Wellis",
+"title": "Product Designer (UX/UI)",
+"location": "Rotterdam, Zuid-Holland, Netherlands",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://www.arbeitnow.nl/jobs/companies/wellis/product-designer-ux-ui-rotterdam-438629",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-21"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-ux-ui-design-germany-212028",
 "company": "Jobgether",
@@ -64,18 +88,6 @@
 "firstSeen": "2026-12-21"
 },
 {
-"id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
-"company": "Knowunity GmbH",
-"title": "Product Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
 "id": "arbeitnow:Arbeitnow:visual-designer-london-132631",
 "company": "Strava",
 "title": "Visual Designer",
@@ -83,6 +95,18 @@
 "remote": null,
 "posted": "2026-12-20",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
+"company": "Knowunity GmbH",
+"title": "Product Designer",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-20"
@@ -232,18 +256,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:designer-fur-branding-und-onlineshops-dusseldorf-352147",
-"company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
-"title": "Designer für Branding und Onlineshops (m/w/d)",
-"location": "Düsseldorf",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/designer-fur-branding-und-onlineshops-dusseldorf-352147",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "greenhouse:stripe:8485545",
 "company": "Stripe",
 "title": "Product Designer, Revenue",
@@ -287,18 +299,6 @@
 "remote": null,
 "posted": "2026-12-17",
 "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:ux-product-designer-amsterdam-255044",
-"company": "Attendi",
-"title": "UX Product Designer",
-"location": "Amsterdam, Noord-Holland, Netherlands",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.nl/jobs/companies/attendi/ux-product-designer-amsterdam-255044",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-17"
@@ -595,9 +595,9 @@
 "id": "greenhouse:okta:8311018",
 "company": "Okta (Spain)",
 "title": "Senior Product Designer - Enterprise Security",
-"location": "Dublin; Toronto, ON, Canada",
+"location": "Toronto, ON, Canada",
 "remote": null,
-"posted": "2026-12-18",
+"posted": "2026-12-21",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
 "source": "greenhouse",
 "region": "Europe",
@@ -626,18 +626,6 @@
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-20"
-},
-{
-"id": "greenhouse:ebury:5006123101",
-"company": "Ebury",
-"title": "Senior Product Designer - Mobile",
-"location": "Valencia",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006123101",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:ebury:5006120101",
@@ -760,18 +748,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862042",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862038",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -779,6 +755,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862042",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

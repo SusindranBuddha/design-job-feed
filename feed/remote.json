@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-21T08:58:36Z",
+"generated": "2026-12-21T22:05:56Z",
 "region": "Remote",
-"count": 183,
+"count": 182,
 "jobs": [
+{
+"id": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
+"company": "Supabase",
+"title": "Senior Product Designer",
+"location": "Remote, Global",
+"remote": "Remote",
+"posted": "2026-12-21",
+"url": "https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "jobicy:Jobicy:170298",
+"company": "Phantom",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-21",
+"url": "https://jobicy.com/jobs/170298-senior-product-designer-26",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-21"
+},
 {
 "id": "ashby:clera:03def4aa-9b6e-4705-9d32-2d496e34e4c2",
 "company": "Clera",
@@ -47,18 +71,6 @@
 "remote": "remote",
 "posted": "2026-12-20",
 "url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-20"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards",
-"company": "wex",
-"title": "Lead Designer, Digital Experience Standards",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-19",
-"url": "https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-20"
@@ -112,6 +124,18 @@
 "firstSeen": "2026-12-18"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid",
+"company": "Holiday World",
+"title": "UI/UX Designer(UNPAID)",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-13",
+"url": "https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-18"
+},
+{
 "id": "ashby:clera:7b30fe02-8e33-4e62-a081-ef9af8b1706a",
 "company": "Clera",
 "title": "Technical Designer, Children's Sportswear",
@@ -153,7 +177,7 @@
 "title": "Senior UX Designer, Marketing",
 "location": "Remote, Canada; Remote, United States",
 "remote": null,
-"posted": "2026-12-18",
+"posted": "2026-12-21",
 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
 "source": "greenhouse",
 "region": "Remote",
@@ -326,18 +350,6 @@
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-11"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/codekeeper/jobs/ui-ux-designer",
-"company": "Codekeeper",
-"title": "UI/UX Designer",
-"location": "Philippines",
-"remote": "remote",
-"posted": "2026-12-10",
-"url": "https://himalayas.app/companies/codekeeper/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-10"
 },
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
@@ -916,18 +928,6 @@
 "firstSeen": "2026-11-21"
 },
 {
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer",
-"company": "Gusto, Inc.",
-"title": "Staff Product Designer",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-11-21",
-"url": "https://weworkremotely.com/remote-jobs/gusto-inc-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-11-21"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer",
 "company": "People Can Fly",
 "title": "Senior AI Designer",
@@ -1022,18 +1022,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-19"
-},
-{
-"id": "jobicy:Jobicy:163073",
-"company": "Homebound",
-"title": "Senior Product Designer, Mobile",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-19",
-"url": "https://jobicy.com/jobs/163073-senior-product-designer-mobile-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-18"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/careerswift/jobs/product-designer-ux-ui-6363142903",
@@ -1437,7 +1425,7 @@
 "title": "Senior Product Designer",
 "location": "Canada, United States",
 "remote": "remote",
-"posted": "2026-11-19",
+"posted": "2026-12-20",
 "url": "https://himalayas.app/companies/granum/jobs/senior-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",

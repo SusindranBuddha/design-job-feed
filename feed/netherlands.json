@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-21T08:58:36Z",
+"generated": "2026-12-21T22:05:56Z",
 "region": "Netherlands",
-"count": 11,
+"count": 12,
 "jobs": [
+{
+"id": "greenhouse:flexport:8256562",
+"company": "Flexport",
+"title": "Senior Product Designer",
+"location": "Amsterdam, Netherlands",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://job-boards.greenhouse.io/flexport/jobs/8256562",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-12-21"
+},
 {
 "id": "greenhouse:elastic:8488753",
 "company": "Elastic",

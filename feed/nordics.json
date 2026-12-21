@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-20T18:26:00Z",
+"generated": "2026-12-21T08:58:36Z",
 "region": "Nordics",
-"count": 51,
+"count": 48,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31876792",
@@ -95,18 +95,6 @@
 "remote": null,
 "posted": "2026-12-16",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858372",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "platsbanken:Platsbanken:31859281",
-"company": "Agile Resources AB",
-"title": "Senior System Design Engineer – Fordons-EE",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31859281",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-16"
@@ -304,18 +292,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "platsbanken:Platsbanken:31806288",
-"company": "EISS Rekrytering & Search AB",
-"title": "UX Designer till Tekniska verken",
-"location": "Linköping",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31806288",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "platsbanken:Platsbanken:31792937",
 "company": "Agile Resources AB",
 "title": "Senior UX-designer för webb och mobil",
@@ -410,18 +386,6 @@
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-19"
-},
-{
-"id": "platsbanken:Platsbanken:31709189",
-"company": "H & M Hennes & Mauritz GBC AB",
-"title": "Senior Digital Product Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-10",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31709189",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-10"
 },
 {
 "id": "greenhouse:oura:4476343009",

@@ -1,19 +1,67 @@
 {
-"generated": "2026-12-20T18:26:00Z",
+"generated": "2026-12-21T08:58:36Z",
 "region": "Europe",
-"count": 63,
+"count": 65,
 "jobs": [
 {
-"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
-"company": "Parallel",
-"title": "Product Designer",
-"location": "Paris",
+"id": "arbeitnow:Arbeitnow:senior-ux-ui-design-germany-212028",
+"company": "Jobgether",
+"title": "(Senior) UX/UI Design",
+"location": "Germany",
 "remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
+"posted": "2026-12-21",
+"url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-ux-ui-design-germany-212028",
 "source": "Arbeitnow",
 "region": "Europe",
-"firstSeen": "2026-12-20"
+"firstSeen": "2026-12-21"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-designer-besthorpe-154035",
+"company": "Zeal Network",
+"title": "UX Designer (f/m/d)",
+"location": "Besthorpe",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-besthorpe-154035",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-emea-london-202103",
+"company": "Monday.com",
+"title": "Product​ Designer​​ (EMEA)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/product-designer-emea-london-202103",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-63930",
+"company": "Theodo",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/senior-product-designer-london-63930",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-21"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-builder-london-351230",
+"company": "Lupa Pets",
+"title": "Senior Product Designer (Builder)",
+"location": "London",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/senior-product-designer-builder-london-351230",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-21"
 },
 {
 "id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
@@ -35,6 +83,18 @@
 "remote": null,
 "posted": "2026-12-20",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
+"company": "Parallel",
+"title": "Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-20",
+"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-20"
@@ -64,6 +124,18 @@
 "firstSeen": "2026-12-19"
 },
 {
+"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
+"company": "Finom",
+"title": "Senior Product Designer (Remote in Europe)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-19",
+"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-19"
+},
+{
 "id": "arbeitnow:Arbeitnow:cad-design-engineer-munich-314704",
 "company": "The Exploration Company",
 "title": "CAD Design Engineer",
@@ -83,18 +155,6 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -124,30 +184,6 @@
 "firstSeen": "2026-12-19"
 },
 {
-"id": "arbeitnow:Arbeitnow:freelance-creative-designer-paris-118585",
-"company": "Adikteev",
-"title": "Freelance Creative Designer",
-"location": "Paris, Île-de-France, France",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.fr/jobs/companies/adikteev/freelance-creative-designer-paris-118585",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-332023",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-332023",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
 "id": "arbeitnow:Arbeitnow:graduate-asic-physical-design-engineer-amsterdam-467152",
 "company": "Optiverus",
 "title": "Graduate ASIC Physical Design Engineer",
@@ -167,30 +203,6 @@
 "remote": null,
 "posted": "2026-12-18",
 "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-silicon-logical-design-engineer-bristol-cambridge-36759",
-"company": "Graphcore",
-"title": "Senior Silicon Logical Design Engineer",
-"location": "Bristol; Cambridge",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-silicon-logical-design-engineer-bristol-cambridge-36759",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:principal-silicon-logical-design-engineer-bristol-cambridge-223086",
-"company": "Graphcore",
-"title": "Principal Silicon Logical Design Engineer",
-"location": "Bristol; Cambridge",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-silicon-logical-design-engineer-bristol-cambridge-223086",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -470,6 +482,18 @@
 "source": "smartrecruiters",
 "region": "Europe",
 "firstSeen": "2026-11-24"
+},
+{
+"id": "greenhouse:okta:8022979",
+"company": "Okta (Spain)",
+"title": "Senior Product Designer",
+"location": "Bengaluru",
+"remote": null,
+"posted": "2026-12-21",
+"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-11-18"
 },
 {
 "id": "greenhouse:raisin:5035931101",

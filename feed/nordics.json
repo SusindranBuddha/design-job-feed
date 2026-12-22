@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-21T22:05:56Z",
+"generated": "2026-12-22T08:57:45Z",
 "region": "Nordics",
-"count": 49,
+"count": 50,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31887395",
+"company": "Silex Microsystems AB",
+"title": "MEMS Design Engineer",
+"location": "Järfälla",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31887395",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "platsbanken:Platsbanken:31881348",
 "company": "Algoryx AB",

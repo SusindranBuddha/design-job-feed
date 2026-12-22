@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-21T22:05:56Z",
+"generated": "2026-12-22T08:57:45Z",
 "region": "Remote",
-"count": 182,
+"count": 183,
 "jobs": [
+{
+"id": "remoteok:Remote OK:1139348",
+"company": "GitLab",
+"title": "Senior UX Designer, Marketing",
+"location": "North America",
+"remote": "remote",
+"posted": "2026-12-21",
+"url": "https://remoteOK.com/remote-jobs/remote-senior-ux-designer-marketing-gitlab-1139348",
+"source": "Remote OK",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
 "company": "Supabase",
@@ -74,18 +86,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-20"
-},
-{
-"id": "jobicy:Jobicy:169945",
-"company": "Nextiva",
-"title": "Senior Product Designer",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-12-19",
-"url": "https://jobicy.com/jobs/169945-senior-product-designer-25",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-19"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/stripe/jobs/product-designer-terminal",
@@ -520,18 +520,6 @@
 "firstSeen": "2026-12-06"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure",
-"company": "Canonical",
-"title": "UX Designer - Infrastructure",
-"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bo",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer",
 "company": "Wikimedia Foundation",
 "title": "Senior UX Designer",
@@ -539,6 +527,18 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-06"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure",
+"company": "Canonical",
+"title": "UX Designer - Infrastructure",
+"location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bo",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-06"
@@ -892,16 +892,16 @@
 "firstSeen": "2026-11-22"
 },
 {
-"id": "remoteok:Remote OK:1137928",
+"id": "jobicy:Jobicy:163712",
 "company": "LastPass",
 "title": "Senior Product Design Manager",
-"location": "Europe",
+"location": "Hungary",
 "remote": "remote",
-"posted": "2026-11-21",
-"url": "https://remoteOK.com/remote-jobs/remote-senior-product-design-manager-lastpass-1137928",
-"source": "Remote OK",
+"posted": "2026-12-22",
+"url": "https://jobicy.com/jobs/163712-senior-product-design-manager",
+"source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-11-22"
+"firstSeen": "2026-11-21"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/riseup-labs/jobs/sr-ui-ux-designer",
@@ -1418,6 +1418,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-24"
+},
+{
+"id": "jobicy:Jobicy:156212",
+"company": "Life360",
+"title": "Senior Product Designer II, Revenue Experimentation",
+"location": "Canada, USA",
+"remote": "remote",
+"posted": "2026-12-22",
+"url": "https://jobicy.com/jobs/156212-senior-product-designer-ii-revenue-experimentation",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-10-22"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/granum/jobs/senior-product-designer",

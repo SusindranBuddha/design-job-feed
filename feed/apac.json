@@ -1,8 +1,60 @@
 {
-"generated": "2026-12-21T22:05:56Z",
+"generated": "2026-12-22T08:57:45Z",
 "region": "APAC",
-"count": 77,
+"count": 81,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:7fd0f21c759c1320ea052e54b0f3b466",
+"company": "OUS GROUP PTE. LTD.",
+"title": "UI/UX Designer (2+ Years Experience)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-designer-ous-group-7fd0f21c759c1320ea052e54b0f3b466",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3800-5500 /Monthly",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "mcf:MyCareersFuture:14b1896bccafed22758eb9e9071ac64b",
+"company": "APAR TECHNOLOGIES PTE. LTD.",
+"title": "UI/UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-apar-technologies-14b1896bccafed22758eb9e9071ac64b",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 8500-9500 /Monthly",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "mcf:MyCareersFuture:e3c241853f4ebf1b1ffe8cbf09fccce1",
+"company": "MAVERICKS CONSULTING PTE. LTD.",
+"title": "Senior UI & UX Strategy Consultant",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-ui-ux-strategy-consultant-mavericks-consulting-e3c241853f4ebf1b1ffe8cbf09fccce1",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 8000-16000 /Monthly",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "mcf:MyCareersFuture:e8512bb64c1411c60efc6e8ebbb62a7e",
+"company": "MAVERICKS CONSULTING PTE. LTD.",
+"title": "UI & UX Strategy Consultant",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.mycareersfuture.gov.sg/job/consulting/ui-ux-strategy-consultant-mavericks-consulting-e8512bb64c1411c60efc6e8ebbb62a7e",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-10000 /Monthly",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "mcf:MyCareersFuture:985c4c984fbbe21dd0d860a6734adf8c",
 "company": "GRABTAXI HOLDINGS PTE. LTD.",

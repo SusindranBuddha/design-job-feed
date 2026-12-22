@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-22T08:57:45Z",
+"generated": "2026-12-22T20:26:38Z",
 "region": "India",
-"count": 17,
+"count": 19,
 "jobs": [
+{
+"id": "lever:gohighlevel:726389ca-785f-4410-a6c1-7aeee6bf6ebe",
+"company": "HighLevel",
+"title": "Sr. Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-10-07",
+"url": "https://jobs.lever.co/gohighlevel/726389ca-785f-4410-a6c1-7aeee6bf6ebe",
+"source": "lever",
+"region": "India",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "lever:gohighlevel:9f9f56ee-247c-44c8-a905-ecc3aa8f94bf",
 "company": "HighLevel",
@@ -38,6 +50,18 @@
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-12-02"
+},
+{
+"id": "greenhouse:razorpaysoftwareprivatelimited:4757185005",
+"company": "Razorpay",
+"title": "Product Designer II",
+"location": "Bengaluru",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005",
+"source": "greenhouse",
+"region": "India",
+"firstSeen": "2026-11-24"
 },
 {
 "id": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",

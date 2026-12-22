@@ -1,8 +1,68 @@
 {
-"generated": "2026-12-22T08:57:45Z",
+"generated": "2026-12-22T20:26:38Z",
 "region": "Remote",
-"count": 183,
+"count": 186,
 "jobs": [
+{
+"id": "greenhouse:gitlab:8995512002",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Automations and Events",
+"location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8995512002",
+"source": "greenhouse",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "greenhouse:gitlab:8995507002",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Models",
+"location": "Remote, Israel; Remote, Poland; Remote, United Kingdom",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8995507002",
+"source": "greenhouse",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "jobicy:Jobicy:170422",
+"company": "Five9",
+"title": "Conversational Designer - AI Services",
+"location": "UK",
+"remote": "remote",
+"posted": "2026-12-22",
+"url": "https://jobicy.com/jobs/170422-conversational-designer-ai-services",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/sr-product-designer-3231156628",
+"company": "HighLevel",
+"title": "Sr. Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-22",
+"url": "https://himalayas.app/companies/highlevel/jobs/sr-product-designer-3231156628?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote",
+"company": "CrowdStrike",
+"title": "Digital Product Manager - Site UX (Remote)",
+"location": "USA Only",
+"remote": "remote",
+"posted": "2026-12-22",
+"url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "remoteok:Remote OK:1139348",
 "company": "GitLab",
@@ -177,7 +237,7 @@
 "title": "Senior UX Designer, Marketing",
 "location": "Remote, Canada; Remote, United States",
 "remote": null,
-"posted": "2026-12-21",
+"posted": "2026-12-22",
 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
 "source": "greenhouse",
 "region": "Remote",
@@ -1312,18 +1372,6 @@
 "firstSeen": "2026-10-30"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/thatch/jobs/product-designer-5628717428",
-"company": "Thatch",
-"title": "Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/thatch/jobs/product-designer-5628717428?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-30"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/fluxcap/jobs/product-designer",
 "company": "Fluxcap",
 "title": "Product Designer",
@@ -1871,18 +1919,6 @@
 "remote": null,
 "posted": "2026-12-04",
 "url": "https://job-boards.eu.greenhouse.io/proton/jobs/4999112101",
-"source": "greenhouse",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:clearstreet:8241344",
-"company": "Clear Street",
-"title": "Senior Product Designer — Trading",
-"location": "Remote",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://job-boards.greenhouse.io/clearstreet/jobs/8241344",
 "source": "greenhouse",
 "region": "Remote",
 "firstSeen": "2026-10-17"

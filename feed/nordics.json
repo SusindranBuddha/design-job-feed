@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-22T08:57:45Z",
+"generated": "2026-12-22T20:26:38Z",
 "region": "Nordics",
-"count": 50,
+"count": 51,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31887395",
@@ -11,6 +11,30 @@
 "remote": null,
 "posted": "2026-12-22",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31887395",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "platsbanken:Platsbanken:31893809",
+"company": "Knightec Group Hardware and Design AB",
+"title": "Senior UX/UI-designer med fokus på UI och visuell design",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31893809",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "platsbanken:Platsbanken:31893183",
+"company": "Myndigheten För Tillgängliga Medier",
+"title": "UX-designer",
+"location": "Malmö",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31893183",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-22"
@@ -564,18 +588,6 @@
 "posted": "2026-10-16",
 "url": "https://job-boards.greenhouse.io/alphasense/jobs/8530664002",
 "source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "platsbanken:Platsbanken:31586855",
-"company": "Sinch Sweden AB",
-"title": "Sr Product Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-10-12",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31586855",
-"source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-10-17"
 },

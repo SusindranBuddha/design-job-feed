@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-22T08:57:45Z",
+"generated": "2026-12-22T20:26:38Z",
 "region": "Europe",
-"count": 65,
+"count": 56,
 "jobs": [
+{
+"id": "greenhouse:intercom:8506949",
+"company": "Intercom",
+"title": "Principal Product Designer, Design Systems",
+"location": "Berlin, Germany; Dublin, Ireland; London, England",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/8506949",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-after-sales-paris-191099",
+"company": "Backmarket",
+"title": "Senior Product Designer - After Sales",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-product-designer-after-sales-paris-191099",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-pcb-design-engineer-zurich-216549",
 "company": "Destinusgroup",
@@ -11,6 +35,66 @@
 "remote": null,
 "posted": "2026-12-22",
 "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-187275",
+"company": "Saga",
+"title": "Senior Product Designer",
+"location": "Amsterdam, Noord-Holland, Netherlands",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.nl/jobs/companies/saga/senior-product-designer-amsterdam-187275",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-level-designer-utrecht-351410",
+"company": "sonyinteractiveentertainmentglobal",
+"title": "Senior Level Designer",
+"location": "Utrecht",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.nl/jobs/companies/sonyinteractiveentertainmentglobal/senior-level-designer-utrecht-351410",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:service-designerin-cologne-17669",
+"company": "WEBUILDAI GmbH",
+"title": "Service Designer:in (w/d/m)",
+"location": "Cologne",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.com/jobs/companies/webuildai-gmbh/service-designerin-cologne-17669",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:ux-ui-designer-e-commerce-cro-berlin-95675",
+"company": "Sectionheroes",
+"title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+"location": "Berlin",
+"remote": "remote",
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-95675",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:visual-designer-london-136236",
+"company": "Humaans",
+"title": "Visual Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/humaans/visual-designer-london-136236",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-22"
@@ -64,102 +148,6 @@
 "firstSeen": "2026-12-21"
 },
 {
-"id": "arbeitnow:Arbeitnow:ux-designer-besthorpe-154035",
-"company": "Zeal Network",
-"title": "UX Designer (f/m/d)",
-"location": "Besthorpe",
-"remote": null,
-"posted": "2026-12-21",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/zeal-network/ux-designer-besthorpe-154035",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-emea-london-202103",
-"company": "Monday.com",
-"title": "Product​ Designer​​ (EMEA)",
-"location": "London",
-"remote": null,
-"posted": "2026-12-21",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/product-designer-emea-london-202103",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-london-63930",
-"company": "Theodo",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/theodo/senior-product-designer-london-63930",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-builder-london-351230",
-"company": "Lupa Pets",
-"title": "Senior Product Designer (Builder)",
-"location": "London",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/lupa-pets/senior-product-designer-builder-london-351230",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-berlin-183061",
-"company": "Knowunity GmbH",
-"title": "Product Designer",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/product-designer-berlin-183061",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
-"id": "arbeitnow:Arbeitnow:visual-designer-london-132631",
-"company": "Strava",
-"title": "Visual Designer",
-"location": "Strava London",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/strava/visual-designer-london-132631",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-paris-129513",
-"company": "Parallel",
-"title": "Product Designer",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-20",
-"url": "https://www.arbeitnow.fr/jobs/companies/parallel/product-designer-paris-129513",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
-"id": "arbeitnow:Arbeitnow:remote-senior-design-engineer-aec-data-centers-273843",
-"company": "Build",
-"title": "Senior Design Engineer, AEC (Data Centers)",
-"location": "Remote",
-"remote": "remote",
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-20"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-496503",
 "company": "Polarsteps",
 "title": "Senior Product Designer",
@@ -179,54 +167,6 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:cad-design-engineer-munich-314704",
-"company": "The Exploration Company",
-"title": "CAD Design Engineer",
-"location": "Munich, Germany",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-munich-314704",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:cad-design-engineer-thermal-control-system-munich-302333",
-"company": "The Exploration Company",
-"title": "CAD Design Engineer -Thermal Control System",
-"location": "Munich, Germany",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-level-designer-frankfurt-216103",
-"company": "Crytek",
-"title": "Senior Level Designer",
-"location": "Frankfurt",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.com/jobs/companies/crytek/senior-level-designer-frankfurt-216103",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-structures-design-engineer-all-genders-munich-320666",
-"company": "væridion",
-"title": "Senior Structures Design Engineer (all genders)",
-"location": "Munich HQ",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-design-engineer-all-genders-munich-320666",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -328,18 +268,6 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "arbeitnow:Arbeitnow:forward-deployed-product-designer-160250",
-"company": "Banyansoftware",
-"title": "Forward Deployed Product Designer",
-"location": "",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.nl/jobs/companies/banyansoftware/forward-deployed-product-designer-160250",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
 "id": "ashby:9fin:d18e5b7c-d980-47b4-aebb-e5f2b93b61e1",
 "company": "9fin",
 "title": "Product Design Manager",
@@ -359,18 +287,6 @@
 "remote": null,
 "posted": "2026-12-16",
 "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-design-systems-manager-zurich-125782",
-"company": "Getyourguide",
-"title": "Senior Design Systems Manager",
-"location": "Zurich",
-"remote": null,
-"posted": "2026-12-15",
-"url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/senior-design-systems-manager-zurich-125782",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-16"
@@ -448,18 +364,6 @@
 "firstSeen": "2026-12-09"
 },
 {
-"id": "smartrecruiters:Wise:744000165005539",
-"company": "Wise",
-"title": "Senior Product Designer - Verification",
-"location": "London, gb",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://jobs.smartrecruiters.com/Wise/744000165005539",
-"source": "smartrecruiters",
-"region": "Europe",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "greenhouse:intercom:6706842",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -480,18 +384,6 @@
 "posted": "2026-12-17",
 "url": "https://stripe.com/jobs/search?gh_jid=8397257",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "smartrecruiters:Wise:744000163216250",
-"company": "Wise",
-"title": "Staff Product Designer – Tooling Platform",
-"location": "London, gb",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://jobs.smartrecruiters.com/Wise/744000163216250",
-"source": "smartrecruiters",
 "region": "Europe",
 "firstSeen": "2026-11-24"
 },
@@ -760,18 +652,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -779,6 +659,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

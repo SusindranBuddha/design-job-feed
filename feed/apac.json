@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-22T08:57:45Z",
+"generated": "2026-12-22T20:26:38Z",
 "region": "APAC",
-"count": 81,
+"count": 80,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:7fd0f21c759c1320ea052e54b0f3b466",
@@ -160,19 +160,6 @@
 "firstSeen": "2026-12-17"
 },
 {
-"id": "mcf:MyCareersFuture:061858e06de5e0216c3ca98ed761342d",
-"company": "SCIENTEC CONSULTING PTE. LTD.",
-"title": "Game UIUX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.mycareersfuture.gov.sg/job/design/game-uiux-designer-scientec-consulting-061858e06de5e0216c3ca98ed761342d",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3500-5000 /Monthly",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "mcf:MyCareersFuture:66e8e6c9aafb1301e0897d8767314ec6",
 "company": "WEBSPARKS PTE. LTD.",
 "title": "UX Designer, Singapore Government Design System",
@@ -183,6 +170,19 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 5000-7500 /Monthly",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "mcf:MyCareersFuture:061858e06de5e0216c3ca98ed761342d",
+"company": "SCIENTEC CONSULTING PTE. LTD.",
+"title": "Game UIUX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://www.mycareersfuture.gov.sg/job/design/game-uiux-designer-scientec-consulting-061858e06de5e0216c3ca98ed761342d",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3500-5000 /Monthly",
 "firstSeen": "2026-12-16"
 },
 {
@@ -416,19 +416,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 7500-10300 /Monthly",
-"firstSeen": "2026-12-09"
-},
-{
-"id": "mcf:MyCareersFuture:6c424f184fa3a9cd0728d211c246027b",
-"company": "KRIS INFOTECH PTE. LTD.",
-"title": "UX/UI Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-08",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-designer-kris-infotech-6c424f184fa3a9cd0728d211c246027b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6300-8800 /Monthly",
 "firstSeen": "2026-12-09"
 },
 {

@@ -1,21 +1,8 @@
 {
-"generated": "2026-12-23T08:50:10Z",
+"generated": "2026-12-23T19:58:44Z",
 "region": "Nordics",
-"count": 51,
+"count": 45,
 "jobs": [
-{
-"id": "workday:saxobank:/job/Headquarters/Senior-Product-Designer--Website-Experience--16-months-_R-19655",
-"company": "Saxo Bank",
-"title": "Senior Product Designer, Website Experience (16 months)",
-"location": "Headquarters",
-"remote": null,
-"posted": null,
-"url": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank/job/Headquarters/Senior-Product-Designer--Website-Experience--16-months-_R-19655",
-"source": "workday",
-"region": "Nordics",
-"postedText": "Posted 7 Days Ago",
-"firstSeen": "2026-12-23"
-},
 {
 "id": "platsbanken:Platsbanken:31887395",
 "company": "Silex Microsystems AB",
@@ -108,30 +95,6 @@
 "remote": null,
 "posted": "2026-12-18",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31871433",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "platsbanken:Platsbanken:31873165",
-"company": "Alten Sverige Aktiebolag",
-"title": "Mechanical design engineer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31873165",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "platsbanken:Platsbanken:31872708",
-"company": "Agile Resources AB",
-"title": "System Design Engineer – Vehicle Motion Management",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31872708",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-18"
@@ -483,42 +446,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-22"
-},
-{
-"id": "greenhouse:alphasense:8511573002",
-"company": "AlphaSense",
-"title": "Principal Design Engineer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8511573002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:alphasense:8516245002",
-"company": "AlphaSense",
-"title": "Senior/Staff Design Engineer",
-"location": "London, Greater London, England, United Kingdom",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8516245002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:alphasense:8531119002",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "Remote - United Kingdom",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://job-boards.greenhouse.io/alphasense/jobs/8531119002",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "greenhouse:smartlyio:6208020004",

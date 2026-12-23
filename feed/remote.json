@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-23T08:50:10Z",
+"generated": "2026-12-23T19:58:44Z",
 "region": "Remote",
-"count": 185,
+"count": 189,
 "jobs": [
+{
+"id": "jobicy:Jobicy:170810",
+"company": "StackAdapt",
+"title": "Principal Product Designer (AI Experience)",
+"location": "Canada, USA",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://jobicy.com/jobs/170810-principal-product-designer-ai-experience",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "jobicy:Jobicy:170806",
+"company": "StackAdapt",
+"title": "Principal Product Designer",
+"location": "Canada, USA",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://jobicy.com/jobs/170806-principal-product-designer-3",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "jobicy:Jobicy:170771",
+"company": "A Place For Mom",
+"title": "Lead Product Designer, Family Experience",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://jobicy.com/jobs/170771-lead-product-designer-family-experience",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
 {
 "id": "jobicy:Jobicy:170524",
 "company": "Lunar Energy",
@@ -12,6 +48,30 @@
 "posted": "2026-12-23",
 "url": "https://jobicy.com/jobs/170524-staff-frontend-designer",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Automations and Events",
+"location": "EMEA Only",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Models",
+"location": "EMEA Only",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+"source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-23"
 },
@@ -252,18 +312,6 @@
 "posted": "2026-12-22",
 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
 "source": "greenhouse",
-"region": "Remote",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "ashby:clera:c11ed7d2-c8bf-4fd3-b729-db7ed8a7dd4f",
-"company": "Clera",
-"title": "Member of Technical Staff, Design Engineer",
-"location": "New York",
-"remote": "Remote",
-"posted": "2026-12-16",
-"url": "https://jobs.ashbyhq.com/Clera/c11ed7d2-c8bf-4fd3-b729-db7ed8a7dd4f",
-"source": "ashby",
 "region": "Remote",
 "firstSeen": "2026-12-16"
 },
@@ -880,6 +928,18 @@
 "firstSeen": "2026-11-27"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine",
+"company": "Ehvert Engineering Inc.",
+"title": "ICT Designer (Ukraine)",
+"location": "Ukraine",
+"remote": "remote",
+"posted": "2026-11-26",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-27"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -1007,18 +1067,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-21"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149",
-"company": "Ehvert Engineering Inc.",
-"title": "ICT Design Engineer (Information and Communications Technology)",
-"location": "Philippines",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-21"

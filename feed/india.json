@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-23T08:50:10Z",
+"generated": "2026-12-23T19:58:44Z",
 "region": "India",
-"count": 18,
+"count": 17,
 "jobs": [
 {
 "id": "lever:gohighlevel:726389ca-785f-4410-a6c1-7aeee6bf6ebe",
@@ -62,18 +62,6 @@
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-11-23"
-},
-{
-"id": "greenhouse:razorpaysoftwareprivatelimited:4754926005",
-"company": "Razorpay",
-"title": "Communication Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-11-18",
-"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754926005",
-"source": "greenhouse",
-"region": "India",
-"firstSeen": "2026-11-18"
 },
 {
 "id": "lever:gohighlevel:84831da0-2dbf-4c92-bb9d-379bc20c61e5",

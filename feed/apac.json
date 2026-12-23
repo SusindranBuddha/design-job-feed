@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-23T08:50:10Z",
+"generated": "2026-12-23T19:58:44Z",
 "region": "APAC",
-"count": 78,
+"count": 79,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:bbc350f3c160cc470e189249b5dda8ab",
+"company": "PERSOL SINGAPORE PTE. LTD.",
+"title": "Senior Product Manager (Gov Design System) - 12 months contract",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-product-manager-12-months-contract-persol-singapore-bbc350f3c160cc470e189249b5dda8ab",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-12000 /Monthly",
+"firstSeen": "2026-12-23"
+},
 {
 "id": "mcf:MyCareersFuture:d34a1726a82e8d448c07a3f5270a76a4",
 "company": "RENDER PRIVATE LIMITED",
@@ -729,6 +742,32 @@
 "firstSeen": "2026-12-01"
 },
 {
+"id": "mcf:MyCareersFuture:54456ef75ea9a8203657ef420d8ce0ab",
+"company": "TALENTSIS PTE. LTD.",
+"title": "[T04] Electrical System Design Engineer - Permanent Role",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-electrical-system-design-engineer-permanent-role-talentsis-54456ef75ea9a8203657ef420d8ce0ab",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-8000 /Monthly",
+"firstSeen": "2026-11-30"
+},
+{
+"id": "mcf:MyCareersFuture:9d299f7e2d8fe92f94498a6753502222",
+"company": "INTERNET SHARING PTE. LTD.",
+"title": "UI Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-11-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ui-designer-internet-sharing-9d299f7e2d8fe92f94498a6753502222",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-6200 /Monthly",
+"firstSeen": "2026-11-30"
+},
+{
 "id": "mcf:MyCareersFuture:20a74200495fb27bae545ad96ffb71aa",
 "company": "RAPSYS TECHNOLOGIES PTE. LTD.",
 "title": "UI/UX Designer",
@@ -818,32 +857,6 @@
 "region": "APAC",
 "salary": "SGD 6000-9500 /Monthly",
 "firstSeen": "2026-11-24"
-},
-{
-"id": "mcf:MyCareersFuture:ca446da114c642b105c5b4dbd68235a0",
-"company": "HCL SINGAPORE PTE. LTD.",
-"title": "UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ux-designer-hcl-singapore-ca446da114c642b105c5b4dbd68235a0",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6500-9000 /Monthly",
-"firstSeen": "2026-11-23"
-},
-{
-"id": "mcf:MyCareersFuture:d5d5f83ddd84ef76d9eeeb1d17a9bf6b",
-"company": "WEBSPARKS PTE. LTD.",
-"title": "UX/UI Designer for GDT (Contract)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uxui-designer-gdt-websparks-d5d5f83ddd84ef76d9eeeb1d17a9bf6b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4500-6500 /Monthly",
-"firstSeen": "2026-11-22"
 },
 {
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",

@@ -1,40 +1,76 @@
 {
-"generated": "2026-12-23T08:50:10Z",
+"generated": "2026-12-23T19:58:44Z",
 "region": "Europe",
-"count": 63,
+"count": 67,
 "jobs": [
 {
-"id": "arbeitnow:Arbeitnow:senior-digital-product-designer-london-29178",
-"company": "Quantexa",
-"title": "Senior Digital Product Designer",
-"location": "London",
+"id": "greenhouse:deliveroo:8511261",
+"company": "Deliveroo",
+"title": "Designer - Fixed Term Contract",
+"location": "Dubai, United Arab Emirates",
 "remote": null,
 "posted": "2026-12-23",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/senior-digital-product-designer-london-29178",
+"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8511261",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
+"company": "pd media",
+"title": "Webentwickler WordPress & UI/UX (m/w/d)",
+"location": "Augsburg, Bayern, Deutschland",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-london-470850",
-"company": "Lawhive",
-"title": "Senior Product Designer",
-"location": "London",
+"id": "arbeitnow:Arbeitnow:product-designer-london-351788",
+"company": "Nous",
+"title": "Product Designer",
+"location": "Nous HQ",
 "remote": null,
 "posted": "2026-12-23",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/lawhive/senior-product-designer-london-470850",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/nous/product-designer-london-351788",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
 },
 {
-"id": "arbeitnow:Arbeitnow:consultante-product-designer-paris-131936",
-"company": "Thiga",
-"title": "Consultant.e Product Designer",
+"id": "arbeitnow:Arbeitnow:design-engineer-design-builder-london-231693",
+"company": "Nous",
+"title": "Design Engineer (Design Builder)",
+"location": "Nous HQ",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/nous/design-engineer-design-builder-london-231693",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-design-engineer-battersea-power-station-485000",
+"company": "Sharkninjaoperatingllc",
+"title": "Senior Product Design Engineer",
+"location": "Battersea Power Station",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-product-design-engineer-battersea-power-station-485000",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
+"company": "Voodoo",
+"title": "Senior Level Designer (Multiplayer Modes) - Paper.io 2",
 "location": "Paris",
 "remote": null,
 "posted": "2026-12-23",
-"url": "https://www.arbeitnow.fr/jobs/companies/thiga/consultante-product-designer-paris-131936",
+"url": "https://www.arbeitnow.fr/jobs/companies/voodoo/senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -71,6 +107,42 @@
 "remote": null,
 "posted": "2026-12-23",
 "url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-designer-amsterdam-59478",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-digital-product-designer-london-29178",
+"company": "Quantexa",
+"title": "Senior Digital Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/senior-digital-product-designer-london-29178",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:consultante-product-designer-paris-131936",
+"company": "Thiga",
+"title": "Consultant.e Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.fr/jobs/companies/thiga/consultante-product-designer-paris-131936",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-470850",
+"company": "Lawhive",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/lawhive/senior-product-designer-london-470850",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -148,6 +220,18 @@
 "firstSeen": "2026-12-22"
 },
 {
+"id": "arbeitnow:Arbeitnow:senior-pcb-design-engineer-zurich-216549",
+"company": "Destinusgroup",
+"title": "Senior PCB Design Engineer",
+"location": "Zürich, Switzerland",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-187275",
 "company": "Saga",
 "title": "Senior Product Designer",
@@ -179,18 +263,6 @@
 "remote": null,
 "posted": "2026-12-22",
 "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-product-designer-after-sales-paris-191099",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-22"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-pcb-design-engineer-zurich-216549",
-"company": "Destinusgroup",
-"title": "Senior PCB Design Engineer",
-"location": "Zürich, Switzerland",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-22"
@@ -340,30 +412,6 @@
 "firstSeen": "2026-12-18"
 },
 {
-"id": "arbeitnow:Arbeitnow:staff-product-designer-b2c-zurich-469808",
-"company": "Getyourguide",
-"title": "Staff Product Designer (B2C)",
-"location": "Zurich",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.ch/jobs/companies/getyourguide/staff-product-designer-b2c-zurich-469808",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-frontend-entwicklerin-ux-ui-zurich-306450",
-"company": "Coopers Group AG",
-"title": "Senior Frontend Entwickler:in (UX/UI)",
-"location": "Zürich",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-frontend-entwicklerin-ux-ui-zurich-306450",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-17"
-},
-{
 "id": "ashby:9fin:d18e5b7c-d980-47b4-aebb-e5f2b93b61e1",
 "company": "9fin",
 "title": "Product Design Manager",
@@ -376,6 +424,18 @@
 "firstSeen": "2026-12-16"
 },
 {
+"id": "greenhouse:deliveroo:8206037",
+"company": "Deliveroo",
+"title": "Designer - Kuwaiti National Only",
+"location": "Kuwait, Kuwait",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206037",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-15"
+},
+{
 "id": "greenhouse:stripe:8432336",
 "company": "Stripe",
 "title": "Staff Product Designer",
@@ -383,18 +443,6 @@
 "remote": null,
 "posted": "2026-12-18",
 "url": "https://stripe.com/jobs/search?gh_jid=8432336",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-15"
-},
-{
-"id": "greenhouse:deliveroo:8206037",
-"company": "Deliveroo",
-"title": "Mid-Weight Designer - Kuwaiti National Only",
-"location": "Kuwait, Kuwait",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206037",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-12-15"
@@ -736,18 +784,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -755,6 +791,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

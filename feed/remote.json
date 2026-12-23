@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-22T20:26:38Z",
+"generated": "2026-12-23T08:50:10Z",
 "region": "Remote",
-"count": 186,
+"count": 185,
 "jobs": [
+{
+"id": "jobicy:Jobicy:170524",
+"company": "Lunar Energy",
+"title": "Staff Frontend Designer",
+"location": "UK",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://jobicy.com/jobs/170524-staff-frontend-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-23"
+},
 {
 "id": "greenhouse:gitlab:8995512002",
 "company": "GitLab",
@@ -112,18 +124,6 @@
 "firstSeen": "2026-12-20"
 },
 {
-"id": "jobicy:Jobicy:170065",
-"company": "Pika",
-"title": "Product Designer (AI Native)",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-20",
-"url": "https://jobicy.com/jobs/170065-product-designer-ai-native",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-20"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ideaware-co/jobs/latam-ux-ui-designer",
 "company": "Ideaware",
 "title": "LATAM UX/UI Designer",
@@ -143,6 +143,18 @@
 "remote": "remote",
 "posted": "2026-12-20",
 "url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-20"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards",
+"company": "wex",
+"title": "Lead Designer, Digital Experience Standards",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-19",
+"url": "https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-20"
@@ -172,18 +184,6 @@
 "firstSeen": "2026-12-19"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/caju/jobs/pessoa-product-designer-senior-design-system-ai",
-"company": "Caju",
-"title": "Pessoa Product Designer Sênior (Design System & AI)",
-"location": "Brazil",
-"remote": "remote",
-"posted": "2026-12-18",
-"url": "https://himalayas.app/companies/caju/jobs/pessoa-product-designer-senior-design-system-ai?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid",
 "company": "Holiday World",
 "title": "UI/UX Designer(UNPAID)",
@@ -191,6 +191,18 @@
 "remote": "remote",
 "posted": "2026-12-13",
 "url": "https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159",
+"company": "Pavago",
+"title": "UX/UI Designer",
+"location": "South Africa",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-18"
@@ -580,18 +592,6 @@
 "firstSeen": "2026-12-06"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer",
-"company": "Wikimedia Foundation",
-"title": "Senior UX Designer",
-"location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerl",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure",
 "company": "Canonical",
 "title": "UX Designer - Infrastructure",
@@ -599,6 +599,18 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-06"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer",
+"company": "Wikimedia Foundation",
+"title": "Senior UX Designer",
+"location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerl",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-06"
@@ -1036,18 +1048,6 @@
 "firstSeen": "2026-11-20"
 },
 {
-"id": "jobicy:Jobicy:163237",
-"company": "BJAK",
-"title": "UI Designer - AI Neobank App",
-"location": "Germany",
-"remote": "remote",
-"posted": "2026-12-20",
-"url": "https://jobicy.com/jobs/163237-ui-designer-ai-neobank-app",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-11-19"
-},
-{
 "id": "ashby:n8n:10ad6075-8917-4812-af67-d83e25ac1031",
 "company": "n8n",
 "title": "Product Design Manager",
@@ -1454,18 +1454,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-25"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806",
-"company": "Prism Studio",
-"title": "Lead UX/UI Designer",
-"location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germa",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-24"
 },
 {
 "id": "jobicy:Jobicy:156212",

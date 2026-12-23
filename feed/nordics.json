@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-22T20:26:38Z",
+"generated": "2026-12-23T08:50:10Z",
 "region": "Nordics",
 "count": 51,
 "jobs": [
+{
+"id": "workday:saxobank:/job/Headquarters/Senior-Product-Designer--Website-Experience--16-months-_R-19655",
+"company": "Saxo Bank",
+"title": "Senior Product Designer, Website Experience (16 months)",
+"location": "Headquarters",
+"remote": null,
+"posted": null,
+"url": "https://saxobank.wd3.myworkdayjobs.com/CareeratSaxoBank/job/Headquarters/Senior-Product-Designer--Website-Experience--16-months-_R-19655",
+"source": "workday",
+"region": "Nordics",
+"postedText": "Posted 7 Days Ago",
+"firstSeen": "2026-12-23"
+},
 {
 "id": "platsbanken:Platsbanken:31887395",
 "company": "Silex Microsystems AB",
@@ -323,18 +336,6 @@
 "remote": null,
 "posted": "2026-12-02",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31808037",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "platsbanken:Platsbanken:31806701",
-"company": "Statistiska Centralbyrån",
-"title": "Senior UX-designer med kompetens inom designsystem",
-"location": "Solna",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31806701",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-03"

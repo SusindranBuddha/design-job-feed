@@ -1,8 +1,140 @@
 {
-"generated": "2026-12-22T20:26:38Z",
+"generated": "2026-12-23T08:50:10Z",
 "region": "Europe",
-"count": 56,
+"count": 63,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-digital-product-designer-london-29178",
+"company": "Quantexa",
+"title": "Senior Digital Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/senior-digital-product-designer-london-29178",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-470850",
+"company": "Lawhive",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/lawhive/senior-product-designer-london-470850",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:consultante-product-designer-paris-131936",
+"company": "Thiga",
+"title": "Consultant.e Product Designer",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.fr/jobs/companies/thiga/consultante-product-designer-paris-131936",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:aerospace-technical-designer-basel-275333",
+"company": "OnTarget Communications",
+"title": "Aerospace Technical Designer",
+"location": "Basel, Basel-Stadt, Switzerland",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aerospace-technical-designer-basel-275333",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-zurich-277695",
+"company": "Bjak",
+"title": "Product Designer (UI/UX)",
+"location": "Switzerland",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-59478",
+"company": "Flexport",
+"title": "Senior Product Designer",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-designer-amsterdam-59478",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:principal-product-designer-x-berlin-395731",
+"company": "EMIL Group GmbH",
+"title": "Principal Product Designer (w/m/d/x)",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-product-designer-x-berlin-395731",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:founding-designer-german-speaking-munich-84316",
+"company": "Bowatt",
+"title": "Founding Designer (German-speaking)",
+"location": "Munich",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-designer-german-speaking-munich-84316",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:mixed-signal-ic-design-engineer-paris-286997",
+"company": "Arago",
+"title": "Mixed-signal IC Design Engineer",
+"location": "Paris Office",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.fr/jobs/companies/arago/mixed-signal-ic-design-engineer-paris-286997",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-hardware-design-engineer-paris-365641",
+"company": "Arago",
+"title": "Senior Hardware Design Engineer",
+"location": "Paris Office",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.fr/jobs/companies/arago/senior-hardware-design-engineer-paris-365641",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-analog-ic-design-engineer-paris-469825",
+"company": "Arago",
+"title": "Senior Analog IC Design Engineer",
+"location": "Paris Office",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.fr/jobs/companies/arago/senior-analog-ic-design-engineer-paris-469825",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
 {
 "id": "greenhouse:intercom:8506949",
 "company": "Intercom",
@@ -12,30 +144,6 @@
 "posted": "2026-12-22",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/8506949",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-22"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-after-sales-paris-191099",
-"company": "Backmarket",
-"title": "Senior Product Designer - After Sales",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-product-designer-after-sales-paris-191099",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-22"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-pcb-design-engineer-zurich-216549",
-"company": "Destinusgroup",
-"title": "Senior PCB Design Engineer",
-"location": "Zürich, Switzerland",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-22"
 },
@@ -59,6 +167,30 @@
 "remote": null,
 "posted": "2026-12-22",
 "url": "https://www.arbeitnow.nl/jobs/companies/sonyinteractiveentertainmentglobal/senior-level-designer-utrecht-351410",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-after-sales-paris-191099",
+"company": "Backmarket",
+"title": "Senior Product Designer - After Sales",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.fr/jobs/companies/backmarket/senior-product-designer-after-sales-paris-191099",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-22"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-pcb-design-engineer-zurich-216549",
+"company": "Destinusgroup",
+"title": "Senior PCB Design Engineer",
+"location": "Zürich, Switzerland",
+"remote": null,
+"posted": "2026-12-22",
+"url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-22"
@@ -100,18 +232,6 @@
 "firstSeen": "2026-12-22"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-london-409979",
-"company": "Sahajsoftware",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-21",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/sahajsoftware/senior-product-designer-london-409979",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-22"
-},
-{
 "id": "greenhouse:ebury:5085933101",
 "company": "Ebury",
 "title": "Senior Product Designer - Channels",
@@ -136,18 +256,6 @@
 "firstSeen": "2026-12-21"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-ux-ui-design-germany-212028",
-"company": "Jobgether",
-"title": "(Senior) UX/UI Design",
-"location": "Germany",
-"remote": null,
-"posted": "2026-12-21",
-"url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-ux-ui-design-germany-212028",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-496503",
 "company": "Polarsteps",
 "title": "Senior Product Designer",
@@ -155,18 +263,6 @@
 "remote": null,
 "posted": "2026-12-19",
 "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/senior-product-designer-amsterdam-496503",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-19"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-349743",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-349743",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-19"
@@ -276,18 +372,6 @@
 "posted": "2026-12-16",
 "url": "https://jobs.ashbyhq.com/9fin/d18e5b7c-d980-47b4-aebb-e5f2b93b61e1",
 "source": "ashby",
-"region": "Europe",
-"firstSeen": "2026-12-16"
-},
-{
-"id": "arbeitnow:Arbeitnow:professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-"company": "Wavestone Germany AG",
-"title": "Professional Fullstack Entwickler - Angular / PHP / UX/UI (80%) (Ref.Nr.: 48599)",
-"location": "Bern",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-fullstack-entwickler-angular-php-ux-ui-80-refnr-48599-bern-203857",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-16"
 },
@@ -652,18 +736,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862042",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862038",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -671,6 +743,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862042",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

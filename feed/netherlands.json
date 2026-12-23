@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-22T20:26:38Z",
+"generated": "2026-12-23T08:50:10Z",
 "region": "Netherlands",
 "count": 12,
 "jobs": [
@@ -16,18 +16,6 @@
 "firstSeen": "2026-12-21"
 },
 {
-"id": "greenhouse:elastic:8488753",
-"company": "Elastic",
-"title": "Senior Product Design Manager",
-"location": "United States",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "greenhouse:elastic:8494540",
 "company": "Elastic",
 "title": "Senior Product Design Manager",
@@ -35,6 +23,18 @@
 "remote": null,
 "posted": "2026-12-16",
 "url": "https://jobs.elastic.co/jobs?gh_jid=8494540&gh_jid=8494540",
+"source": "greenhouse",
+"region": "Netherlands",
+"firstSeen": "2026-12-16"
+},
+{
+"id": "greenhouse:elastic:8488753",
+"company": "Elastic",
+"title": "Senior Product Design Manager",
+"location": "United States",
+"remote": null,
+"posted": "2026-12-16",
+"url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
 "source": "greenhouse",
 "region": "Netherlands",
 "firstSeen": "2026-12-16"

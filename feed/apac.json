@@ -1,8 +1,21 @@
 {
-"generated": "2026-12-23T19:58:44Z",
+"generated": "2026-12-24T08:54:41Z",
 "region": "APAC",
-"count": 79,
+"count": 77,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
+"company": "WEBSPARKS PTE. LTD.",
+"title": "Senior UX / Service Designer for MOF (min 7 years of experience)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ux-service-designer-mof-websparks-a0c68e54a845c5d7947614d8410b5886",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 7000-9500 /Monthly",
+"firstSeen": "2026-12-24"
+},
 {
 "id": "mcf:MyCareersFuture:bbc350f3c160cc470e189249b5dda8ab",
 "company": "PERSOL SINGAPORE PTE. LTD.",
@@ -666,19 +679,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "mcf:MyCareersFuture:3a9f46fac902224aad5e2fa56bb8d12e",
-"company": "RENDER PRIVATE LIMITED",
-"title": "Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/others/designer-tk-electricians-3a9f46fac902224aad5e2fa56bb8d12e",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3200-6000 /Monthly",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "ashby:airwallex:9e3fe3e8-0300-4b82-b351-a2620f294b74",
 "company": "Airwallex",
 "title": "Staff Product Designer, Design Systems",
@@ -740,32 +740,6 @@
 "region": "APAC",
 "salary": "SGD 9500-12000 /Monthly",
 "firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:54456ef75ea9a8203657ef420d8ce0ab",
-"company": "TALENTSIS PTE. LTD.",
-"title": "[T04] Electrical System Design Engineer - Permanent Role",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/t04-electrical-system-design-engineer-permanent-role-talentsis-54456ef75ea9a8203657ef420d8ce0ab",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-8000 /Monthly",
-"firstSeen": "2026-11-30"
-},
-{
-"id": "mcf:MyCareersFuture:9d299f7e2d8fe92f94498a6753502222",
-"company": "INTERNET SHARING PTE. LTD.",
-"title": "UI Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/ui-designer-internet-sharing-9d299f7e2d8fe92f94498a6753502222",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-6200 /Monthly",
-"firstSeen": "2026-11-30"
 },
 {
 "id": "mcf:MyCareersFuture:20a74200495fb27bae545ad96ffb71aa",

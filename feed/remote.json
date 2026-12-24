@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-23T19:58:44Z",
+"generated": "2026-12-24T08:54:41Z",
 "region": "Remote",
-"count": 189,
+"count": 191,
 "jobs": [
+{
+"id": "jobicy:Jobicy:170922",
+"company": "Jobber",
+"title": "Staff Service Designer",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://jobicy.com/jobs/170922-staff-service-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/authorclimb/jobs/product-designer",
+"company": "AuthorClimb",
+"title": "Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-12",
+"url": "https://himalayas.app/companies/authorclimb/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/angel-studios/jobs/sr-product-designer-membership-growth-team",
+"company": "Angel Studios",
+"title": "Sr Product Designer, Membership Growth team",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-05",
+"url": "https://himalayas.app/companies/angel-studios/jobs/sr-product-designer-membership-growth-team?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
 {
 "id": "jobicy:Jobicy:170810",
 "company": "StackAdapt",
@@ -359,18 +395,6 @@
 "remote": "remote",
 "posted": "2026-11-25",
 "url": "https://himalayas.app/companies/upstart/jobs/senior-product-designer-growth?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-15"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/parentsquare/jobs/senior-product-designer",
-"company": "ParentSquare",
-"title": "Senior Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/parentsquare/jobs/senior-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-15"
@@ -868,18 +892,6 @@
 "firstSeen": "2026-12-01"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/everon/jobs/system-designer-ii",
-"company": "Everon",
-"title": "System Designer II",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-30",
-"url": "https://himalayas.app/companies/everon/jobs/system-designer-ii?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-01"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/everon/jobs/system-designer",
 "company": "Everon",
 "title": "System Designer",
@@ -890,18 +902,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/udio/jobs/senior-product-designer",
-"company": "Udio",
-"title": "Senior Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/udio/jobs/senior-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-30"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/hire-overseas/jobs/senior-product-designer-pcs946",
@@ -1024,6 +1024,18 @@
 "firstSeen": "2026-11-22"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149",
+"company": "Ehvert Engineering Inc.",
+"title": "ICT Design Engineer (Information and Communications Technology)",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-21"
+},
+{
 "id": "jobicy:Jobicy:163712",
 "company": "LastPass",
 "title": "Senior Product Design Manager",
@@ -1132,6 +1144,18 @@
 "firstSeen": "2026-11-19"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ngp-van/jobs/mb-lead-product-designer",
+"company": "NGP VAN",
+"title": "MB-Lead Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://himalayas.app/companies/ngp-van/jobs/mb-lead-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-18"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/careerswift/jobs/product-designer-ux-ui-6363142903",
 "company": "Careerswift",
 "title": "Product Designer (UX/UI)",
@@ -1151,18 +1175,6 @@
 "remote": "remote",
 "posted": "2026-11-18",
 "url": "https://himalayas.app/companies/micro1/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ngp-van/jobs/mb-lead-product-designer",
-"company": "NGP VAN",
-"title": "MB-Lead Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-10-24",
-"url": "https://himalayas.app/companies/ngp-van/jobs/mb-lead-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-18"
@@ -1502,6 +1514,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-25"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806",
+"company": "Prism Studio",
+"title": "Lead UX/UI Designer",
+"location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germa",
+"remote": "remote",
+"posted": "2026-12-23",
+"url": "https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-24"
 },
 {
 "id": "jobicy:Jobicy:156212",

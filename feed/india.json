@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-23T19:58:44Z",
+"generated": "2026-12-24T08:54:41Z",
 "region": "India",
-"count": 17,
+"count": 16,
 "jobs": [
 {
 "id": "lever:gohighlevel:726389ca-785f-4410-a6c1-7aeee6bf6ebe",
@@ -119,18 +119,6 @@
 "remote": "onsite",
 "posted": "2026-10-06",
 "url": "https://jobs.lever.co/mindtickle/729831a1-3b5d-42b1-8fae-de4ee21a1dc4",
-"source": "lever",
-"region": "India",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "lever:mindtickle:d22d1e61-9a11-4e19-ae78-2f170efbb0c2",
-"company": "Mindtickle",
-"title": "Senior Product Designer",
-"location": "Bengaluru, Karnataka",
-"remote": "onsite",
-"posted": "2026-10-06",
-"url": "https://jobs.lever.co/mindtickle/d22d1e61-9a11-4e19-ae78-2f170efbb0c2",
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-10-17"

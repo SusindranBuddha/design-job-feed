@@ -1,8 +1,68 @@
 {
-"generated": "2026-12-24T08:54:41Z",
+"generated": "2026-12-24T19:59:47Z",
 "region": "Remote",
-"count": 191,
+"count": 196,
 "jobs": [
+{
+"id": "ashby:clera:646d278f-1a5a-4e16-8d0a-81caff4585a8",
+"company": "Clera",
+"title": "Member of Technical Staff, Design Engineer",
+"location": "New York",
+"remote": "Remote",
+"posted": "2026-12-24",
+"url": "https://jobs.ashbyhq.com/Clera/646d278f-1a5a-4e16-8d0a-81caff4585a8",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "jobicy:Jobicy:171173",
+"company": "BOLD",
+"title": "Senior Prompt Designer II",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-24",
+"url": "https://jobicy.com/jobs/171173-senior-prompt-designer-ii",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "jobicy:Jobicy:171148",
+"company": "PointClickCare",
+"title": "(US) Learning Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-24",
+"url": "https://jobicy.com/jobs/171148-us-learning-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "jobicy:Jobicy:171141",
+"company": "PointClickCare",
+"title": "(Canada) Learning Designer",
+"location": "Canada",
+"remote": "remote",
+"posted": "2026-12-24",
+"url": "https://jobicy.com/jobs/171141-canada-learning-designer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "jobicy:Jobicy:171137",
+"company": "Armada",
+"title": "Senior Mechanical Design Engineer – Liquid Cooling Systems",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-24",
+"url": "https://jobicy.com/jobs/171137-senior-mechanical-design-engineer-liquid-cooling-systems",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
 {
 "id": "jobicy:Jobicy:170922",
 "company": "Jobber",
@@ -12,6 +72,18 @@
 "posted": "2026-12-23",
 "url": "https://jobicy.com/jobs/170922-staff-service-designer",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875",
+"company": "Prelim",
+"title": "Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-14",
+"url": "https://himalayas.app/companies/prelim/jobs/product-designer-6721536875?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-24"
 },
@@ -35,6 +107,30 @@
 "remote": "remote",
 "posted": "2026-12-05",
 "url": "https://himalayas.app/companies/angel-studios/jobs/sr-product-designer-membership-growth-team?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time",
+"company": "Xperteez Technology",
+"title": "UI/UX Designer | Remote - Full Time",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-23",
+"url": "https://himalayas.app/companies/xperteez-technology/jobs/ui-ux-designer-remote-full-time?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design",
+"company": "abridge",
+"title": "Member of Design Staff, Product Design",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-05",
+"url": "https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-24"
@@ -232,18 +328,6 @@
 "firstSeen": "2026-12-20"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
-"company": "Step Up For Students",
-"title": "Senior Designer, UI/UX",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-20",
-"url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-20"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/wex/jobs/lead-designer-digital-experience-standards",
 "company": "wex",
 "title": "Lead Designer, Digital Experience Standards",
@@ -302,18 +386,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-18"
-},
-{
-"id": "ashby:clera:7b30fe02-8e33-4e62-a081-ef9af8b1706a",
-"company": "Clera",
-"title": "Technical Designer, Children's Sportswear",
-"location": "New York",
-"remote": "Remote",
-"posted": "2026-12-17",
-"url": "https://jobs.ashbyhq.com/Clera/7b30fe02-8e33-4e62-a081-ef9af8b1706a",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-17"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/engine/jobs/staff-product-designer-growth-activation",
@@ -940,6 +1012,18 @@
 "firstSeen": "2026-11-27"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer",
+"company": "Ehvert Engineering Inc.",
+"title": "Fire Alarm & Fire Protection Design Engineer",
+"location": "Ukraine",
+"remote": "remote",
+"posted": "2026-12-21",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-25"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -1504,18 +1588,6 @@
 "firstSeen": "2026-10-28"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/simulmedia/jobs/product-designer-ai-native-b2b",
-"company": "Simulmedia",
-"title": "Product Designer (AI-Native, B2B)",
-"location": "Ukraine",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/simulmedia/jobs/product-designer-ai-native-b2b?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-25"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/prism-studio/jobs/lead-ux-ui-designer-8750788806",
 "company": "Prism Studio",
 "title": "Lead UX/UI Designer",
@@ -1607,18 +1679,6 @@
 "remote": "remote",
 "posted": "2026-12-01",
 "url": "https://himalayas.app/companies/autopilot-is/jobs/product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-21"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/gladly/jobs/senior-product-designer-ai-platform",
-"company": "Gladly",
-"title": "Senior Product Designer, AI Platform",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/gladly/jobs/senior-product-designer-ai-platform?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-21"

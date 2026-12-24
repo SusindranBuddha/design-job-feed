@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-24T08:54:41Z",
+"generated": "2026-12-24T19:59:47Z",
 "region": "APAC",
 "count": 77,
 "jobs": [
@@ -679,6 +679,19 @@
 "firstSeen": "2026-12-02"
 },
 {
+"id": "mcf:MyCareersFuture:3a9f46fac902224aad5e2fa56bb8d12e",
+"company": "RENDER PRIVATE LIMITED",
+"title": "Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://www.mycareersfuture.gov.sg/job/others/designer-tk-electricians-3a9f46fac902224aad5e2fa56bb8d12e",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3200-6000 /Monthly",
+"firstSeen": "2026-12-02"
+},
+{
 "id": "ashby:airwallex:9e3fe3e8-0300-4b82-b351-a2620f294b74",
 "company": "Airwallex",
 "title": "Staff Product Designer, Design Systems",
@@ -817,19 +830,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 7000-9500 /Monthly",
-"firstSeen": "2026-11-24"
-},
-{
-"id": "mcf:MyCareersFuture:bf67908229cf75c4e14502d1b069f173",
-"company": "ACTIVATE INTERACTIVE PTE LTD",
-"title": "Experience & Interface Designer - A26459",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-24",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/experience-interface-designer-a26459-activate-interactive-bf67908229cf75c4e14502d1b069f173",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-9500 /Monthly",
 "firstSeen": "2026-11-24"
 },
 {

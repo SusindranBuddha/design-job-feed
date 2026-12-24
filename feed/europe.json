@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-24T08:54:41Z",
+"generated": "2026-12-24T19:59:47Z",
 "region": "Europe",
-"count": 68,
+"count": 72,
 "jobs": [
+{
+"id": "greenhouse:intercom:8509526",
+"company": "Intercom",
+"title": "Staff Product Designer, Web Foundations",
+"location": "Berlin, Germany; Dublin, Ireland; London, England",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/8509526",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
 {
 "id": "arbeitnow:Arbeitnow:product-designer-parsdorf-bavaria-400409",
 "company": "isaraerospace",
@@ -11,6 +23,102 @@
 "remote": null,
 "posted": "2026-12-24",
 "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:founding-design-engineer-codespeak-london-363515",
+"company": "Hirehire",
+"title": "Founding Design Engineer | CodeSpeak",
+"location": "London",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/hirehire/founding-design-engineer-codespeak-london-363515",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-263033",
+"company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-product-designer-london-263033",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:lead-product-designer-6-month-contract-london-312295",
+"company": "Flagstone",
+"title": "Lead Product Designer - 6 month contract",
+"location": "London Office",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/flagstone/lead-product-designer-6-month-contract-london-312295",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:design-engineer-london-328780",
+"company": "Spruce",
+"title": "Design Engineer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/design-engineer-london-328780",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:lead-product-designer-london-79281",
+"company": "Spruce",
+"title": "Lead Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/lead-product-designer-london-79281",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-347310",
+"company": "Spruce",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/senior-product-designer-london-347310",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:propulsion-design-engineer-all-genders-delft-255654",
+"company": "væridion",
+"title": "Propulsion Design Engineer (all genders)",
+"location": "Delft",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.nl/jobs/companies/vaeridion/propulsion-design-engineer-all-genders-delft-255654",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-354601",
+"company": "Finom",
+"title": "Senior Product Designer (Remote in Europe)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-24",
+"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-354601",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-24"
@@ -47,18 +155,6 @@
 "remote": null,
 "posted": "2026-12-24",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/senior-lead-product-designer-operations-cardiff-22484",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-354601",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-354601",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-24"
@@ -124,6 +220,18 @@
 "firstSeen": "2026-12-23"
 },
 {
+"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
+"company": "pd media",
+"title": "Webentwickler WordPress & UI/UX (m/w/d)",
+"location": "Augsburg, Bayern, Deutschland",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
 "id": "arbeitnow:Arbeitnow:aerospace-technical-designer-basel-275333",
 "company": "OnTarget Communications",
 "title": "Aerospace Technical Designer",
@@ -148,18 +256,6 @@
 "firstSeen": "2026-12-23"
 },
 {
-"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
-"company": "pd media",
-"title": "Webentwickler WordPress & UI/UX (m/w/d)",
-"location": "Augsburg, Bayern, Deutschland",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-59478",
 "company": "Flexport",
 "title": "Senior Product Designer",
@@ -172,30 +268,6 @@
 "firstSeen": "2026-12-23"
 },
 {
-"id": "arbeitnow:Arbeitnow:product-designer-london-351788",
-"company": "Nous",
-"title": "Product Designer",
-"location": "Nous HQ",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/nous/product-designer-london-351788",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:design-engineer-design-builder-london-231693",
-"company": "Nous",
-"title": "Design Engineer (Design Builder)",
-"location": "Nous HQ",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/nous/design-engineer-design-builder-london-231693",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
 "company": "Voodoo",
 "title": "Senior Level Designer (Multiplayer Modes) - Paper.io 2",
@@ -203,18 +275,6 @@
 "remote": null,
 "posted": "2026-12-23",
 "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-design-engineer-battersea-power-station-485000",
-"company": "Sharkninjaoperatingllc",
-"title": "Senior Product Design Engineer",
-"location": "Battersea Power Station",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-product-design-engineer-battersea-power-station-485000",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -408,18 +468,6 @@
 "posted": "2026-12-17",
 "url": "https://stripe.com/jobs/search?gh_jid=8485545",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-ui-ux-designer-geneva-444031",
-"company": "Alohi",
-"title": "Senior UI/UX Designer",
-"location": "Geneva",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.arbeitnow.ch/jobs/companies/alohi/senior-ui-ux-designer-geneva-444031",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-18"
 },
@@ -796,18 +844,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -815,6 +851,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

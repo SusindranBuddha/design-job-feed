@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-25T09:03:12Z",
+"generated": "2026-12-25T19:52:05Z",
 "region": "APAC",
-"count": 76,
+"count": 72,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
@@ -779,58 +779,6 @@
 "region": "APAC",
 "salary": "SGD 6000-8000 /Monthly",
 "firstSeen": "2026-11-26"
-},
-{
-"id": "mcf:MyCareersFuture:a77f43ba00a732971cbfd81bd37f7008",
-"company": "WSH EXPERTS PTE. LTD.",
-"title": "UI/UX Designer / Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-product-designer-wsh-experts-a77f43ba00a732971cbfd81bd37f7008",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-8000 /Monthly",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "mcf:MyCareersFuture:249f20f2f78f845bc14d11d0eff670f5",
-"company": "SCIENTEC CONSULTING PTE. LTD.",
-"title": "UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-scientec-consulting-249f20f2f78f845bc14d11d0eff670f5",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5000-10000 /Monthly",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "mcf:MyCareersFuture:a13175eda2ea58519f238f09f296b466",
-"company": "ZURICH INSURANCE COMPANY LTD (SINGAPORE BRANCH)",
-"title": "Lead UI/UX Product Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://www.mycareersfuture.gov.sg/job/insurance/lead-uiux-product-designer-zurich-insurance-company-a13175eda2ea58519f238f09f296b466",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 15000-19500 /Monthly",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "mcf:MyCareersFuture:03b77ac98681051395b95075eb7df169",
-"company": "WEBSPARKS PTE. LTD.",
-"title": "Senior UX / Service Designer for MOF (min 7 years of experience)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-ux-service-designer-mof-websparks-03b77ac98681051395b95075eb7df169",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-9500 /Monthly",
-"firstSeen": "2026-11-24"
 },
 {
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",

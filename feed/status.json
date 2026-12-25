@@ -1,10 +1,10 @@
 {
-"generated": "2026-12-25T09:03:12Z",
+"generated": "2026-12-25T19:52:05Z",
 "sources": 162,
 "ok": 135,
 "errors": 27,
-"designRoles": 421,
-"newRoles": 6,
+"designRoles": 414,
+"newRoles": 9,
 "detail": [
 {
 "company": "Aspire",
@@ -20,7 +20,7 @@
 "region": "APAC",
 "status": "error",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/CommBank_Careers/jobs",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "DBS",
@@ -28,7 +28,7 @@
 "region": "APAC",
 "status": "error",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dbs.wd3.myworkdayjobs.com/wday/cxs/dbs/DBS_Careers/jobs",
-"secs": 0.7
+"secs": 0.6
 },
 {
 "company": "GXS Bank",
@@ -36,7 +36,7 @@
 "region": "APAC",
 "status": "error",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gxs.wd3.myworkdayjobs.com/wday/cxs/gxs/GXS/jobs",
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Open Government Products",
@@ -52,7 +52,7 @@
 "region": "APAC",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/paidyinc",
-"secs": 0.6
+"secs": 0.3
 },
 {
 "company": "GetYourGuide",
@@ -60,7 +60,7 @@
 "region": "Europe",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/getyourguide",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Iterable",
@@ -76,7 +76,7 @@
 "region": "Europe",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lendable",
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "State Street",
@@ -92,7 +92,7 @@
 "region": "Europe",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/truelayer",
-"secs": 0.3
+"secs": 0.4
 },
 {
 "company": "BrowserStack",
@@ -100,7 +100,7 @@
 "region": "India",
 "status": "error",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Innovaccer",
@@ -116,7 +116,7 @@
 "region": "India",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/phonepe",
-"secs": 0.4
+"secs": 0.3
 },
 {
 "company": "Postman",
@@ -140,7 +140,7 @@
 "region": "India",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/tekion",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Aiven",
@@ -156,7 +156,7 @@
 "region": "Nordics",
 "status": "error",
 "error": "RuntimeError: no job links found on listing page",
-"secs": 0.8
+"secs": 1.1
 },
 {
 "company": "Epidemic Sound",
@@ -172,7 +172,7 @@
 "region": "Nordics",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://klarnagroup.teamtailor.com/jobs",
-"secs": 0.9
+"secs": 0.8
 },
 {
 "company": "Saxo Bank",
@@ -180,7 +180,7 @@
 "region": "Nordics",
 "status": "error",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Tink",
@@ -188,7 +188,7 @@
 "region": "Nordics",
 "status": "error",
 "error": "SSLError: HTTPSConnectionPool(host='jobs.tink.se', port=443): Max retries exceeded with url: /jobs (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERI",
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Too Good To Go",
@@ -196,7 +196,7 @@
 "region": "Nordics",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/toogoodtogo",
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Unity",
@@ -220,7 +220,7 @@
 "region": "UAE",
 "status": "error",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/huspy",
-"secs": 0.6
+"secs": 0.5
 },
 {
 "company": "Agoda",
@@ -229,7 +229,7 @@
 "status": "ok",
 "total": 296,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Airwallex",
@@ -238,7 +238,7 @@
 "status": "ok",
 "total": 526,
 "design": 7,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Blinq",
@@ -247,7 +247,7 @@
 "status": "ok",
 "total": 12,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Carousell",
@@ -274,7 +274,7 @@
 "status": "ok",
 "total": 24,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Grab",
@@ -292,7 +292,7 @@
 "status": "ok",
 "total": 5,
 "design": 0,
-"secs": 1.1
+"secs": 1.2
 },
 {
 "company": "Karbon",
@@ -301,7 +301,7 @@
 "status": "ok",
 "total": 6,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Mercari",
@@ -310,16 +310,16 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "MyCareersFuture",
 "type": "mcf",
 "region": "APAC",
 "status": "ok",
-"total": 259,
-"design": 72,
-"secs": 22.2
+"total": 248,
+"design": 67,
+"secs": 21.5
 },
 {
 "company": "Ninja Van",
@@ -328,7 +328,7 @@
 "status": "ok",
 "total": 121,
 "design": 0,
-"secs": 0.2
+"secs": 0.3
 },
 {
 "company": "Nium",
@@ -337,7 +337,7 @@
 "status": "ok",
 "total": 40,
 "design": 0,
-"secs": 1.9
+"secs": 0.3
 },
 {
 "company": "Padlet",
@@ -346,7 +346,7 @@
 "status": "ok",
 "total": 20,
 "design": 2,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "PayPay",
@@ -364,7 +364,7 @@
 "status": "ok",
 "total": 31,
 "design": 0,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Trust Bank",
@@ -373,7 +373,7 @@
 "status": "ok",
 "total": 17,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Xendit",
@@ -382,7 +382,7 @@
 "status": "ok",
 "total": 17,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Zip Co",
@@ -391,7 +391,7 @@
 "status": "ok",
 "total": 37,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "9fin",
@@ -400,7 +400,7 @@
 "status": "ok",
 "total": 35,
 "design": 2,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Allwyn",
@@ -417,8 +417,8 @@
 "region": "Europe",
 "status": "ok",
 "total": 1500,
-"design": 31,
-"secs": 0.6
+"design": 27,
+"secs": 0.8
 },
 {
 "company": "Bitpanda",
@@ -427,7 +427,7 @@
 "status": "ok",
 "total": 18,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Blacklane",
@@ -436,7 +436,7 @@
 "status": "ok",
 "total": 6,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Celonis",
@@ -445,7 +445,7 @@
 "status": "ok",
 "total": 249,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Checkout.com",
@@ -463,7 +463,7 @@
 "status": "ok",
 "total": 12,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Deliverect",
@@ -472,7 +472,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 1.3
+"secs": 0.2
 },
 {
 "company": "Deliveroo",
@@ -490,7 +490,7 @@
 "status": "ok",
 "total": 185,
 "design": 2,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "GoCardless",
@@ -499,7 +499,7 @@
 "status": "ok",
 "total": 27,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "HelloFresh",
@@ -517,7 +517,7 @@
 "status": "ok",
 "total": 168,
 "design": 6,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Moniepoint",
@@ -526,7 +526,7 @@
 "status": "ok",
 "total": 48,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Monzo",
@@ -535,7 +535,7 @@
 "status": "ok",
 "total": 63,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "N26",
@@ -544,7 +544,7 @@
 "status": "ok",
 "total": 17,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Okta (Spain)",
@@ -571,7 +571,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.0
+"secs": 4.1
 },
 {
 "company": "Raisin",
@@ -580,7 +580,7 @@
 "status": "ok",
 "total": 26,
 "design": 4,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Scalable Capital",
@@ -589,7 +589,7 @@
 "status": "ok",
 "total": 113,
 "design": 0,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Starling Bank",
@@ -616,16 +616,16 @@
 "status": "ok",
 "total": 46,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Tide",
 "type": "greenhouse",
 "region": "Europe",
 "status": "ok",
-"total": 84,
+"total": 81,
 "design": 3,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Trade Republic",
@@ -643,14 +643,14 @@
 "status": "ok",
 "total": 6,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Wise",
 "type": "smartrecruiters",
 "region": "Europe",
 "status": "ok",
-"total": 269,
+"total": 265,
 "design": 0,
 "secs": 0.9
 },
@@ -661,7 +661,7 @@
 "status": "ok",
 "total": 19,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Backbase (India)",
@@ -679,7 +679,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "CRED",
@@ -697,7 +697,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.1
+"secs": 0.7
 },
 {
 "company": "Freshworks",
@@ -706,7 +706,7 @@
 "status": "ok",
 "total": 116,
 "design": 0,
-"secs": 0.5
+"secs": 0.6
 },
 {
 "company": "Groww",
@@ -715,7 +715,7 @@
 "status": "ok",
 "total": 8,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "HighLevel",
@@ -724,7 +724,7 @@
 "status": "ok",
 "total": 79,
 "design": 11,
-"secs": 0.1
+"secs": 13.4
 },
 {
 "company": "Meesho",
@@ -733,7 +733,7 @@
 "status": "ok",
 "total": 63,
 "design": 0,
-"secs": 0.5
+"secs": 6.2
 },
 {
 "company": "Mindtickle",
@@ -742,7 +742,7 @@
 "status": "ok",
 "total": 17,
 "design": 2,
-"secs": 1.1
+"secs": 0.2
 },
 {
 "company": "Razorpay",
@@ -751,7 +751,7 @@
 "status": "ok",
 "total": 20,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Swiggy",
@@ -760,7 +760,7 @@
 "status": "ok",
 "total": 124,
 "design": 0,
-"secs": 0.6
+"secs": 0.7
 },
 {
 "company": "Adyen",
@@ -769,7 +769,7 @@
 "status": "ok",
 "total": 194,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Bitvavo",
@@ -787,7 +787,7 @@
 "status": "ok",
 "total": 19,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Elastic",
@@ -805,7 +805,7 @@
 "status": "ok",
 "total": 231,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "HousingAnywhere",
@@ -814,7 +814,7 @@
 "status": "ok",
 "total": 6,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Lightspeed",
@@ -841,7 +841,7 @@
 "status": "ok",
 "total": 38,
 "design": 0,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Rentman",
@@ -868,7 +868,7 @@
 "status": "ok",
 "total": 30,
 "design": 2,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "TomTom",
@@ -877,7 +877,7 @@
 "status": "ok",
 "total": 19,
 "design": 0,
-"secs": 0.8
+"secs": 0.3
 },
 {
 "company": "Vio",
@@ -886,7 +886,7 @@
 "status": "ok",
 "total": 6,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "bol.com",
@@ -895,7 +895,7 @@
 "status": "ok",
 "total": 19,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "bunq",
@@ -913,7 +913,7 @@
 "status": "ok",
 "total": 157,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Kahoot!",
@@ -949,7 +949,7 @@
 "status": "ok",
 "total": 26,
 "design": 1,
-"secs": 0.1
+"secs": 1.0
 },
 {
 "company": "Oura",
@@ -958,7 +958,7 @@
 "status": "ok",
 "total": 98,
 "design": 6,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Platsbanken",
@@ -967,7 +967,7 @@
 "status": "ok",
 "total": 183,
 "design": 57,
-"secs": 8.7
+"secs": 7.5
 },
 {
 "company": "Pleo",
@@ -994,7 +994,7 @@
 "status": "ok",
 "total": 30,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Rovio",
@@ -1003,7 +1003,7 @@
 "status": "ok",
 "total": 1,
 "design": 0,
-"secs": 0.1
+"secs": 8.8
 },
 {
 "company": "Smartly",
@@ -1012,7 +1012,7 @@
 "status": "ok",
 "total": 64,
 "design": 2,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Spotify",
@@ -1021,7 +1021,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.1
+"secs": 0.2
 },
 {
 "company": "Truecaller",
@@ -1030,7 +1030,7 @@
 "status": "ok",
 "total": 39,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Trustly",
@@ -1048,7 +1048,7 @@
 "status": "ok",
 "total": 37,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Vivino",
@@ -1057,7 +1057,7 @@
 "status": "ok",
 "total": 0,
 "design": 0,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Voi",
@@ -1066,7 +1066,7 @@
 "status": "ok",
 "total": 84,
 "design": 0,
-"secs": 0.1
+"secs": 0.3
 },
 {
 "company": "Wolt",
@@ -1084,7 +1084,7 @@
 "status": "ok",
 "total": 2,
 "design": 0,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Canonical",
@@ -1102,7 +1102,7 @@
 "status": "ok",
 "total": 28,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Clera",
@@ -1110,7 +1110,7 @@
 "region": "Remote",
 "status": "ok",
 "total": 306,
-"design": 3,
+"design": 4,
 "secs": 0.1
 },
 {
@@ -1138,7 +1138,7 @@
 "status": "ok",
 "total": 9,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Contentsquare (incl. Hotjar)",
@@ -1147,7 +1147,7 @@
 "status": "ok",
 "total": 18,
 "design": 1,
-"secs": 1.9
+"secs": 14.1
 },
 {
 "company": "DuckDuckGo",
@@ -1165,7 +1165,7 @@
 "status": "ok",
 "total": 246,
 "design": 3,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Himalayas",
@@ -1174,7 +1174,7 @@
 "status": "ok",
 "total": 180,
 "design": 140,
-"secs": 0.3
+"secs": 0.8
 },
 {
 "company": "Hugging Face",
@@ -1191,8 +1191,8 @@
 "region": "Remote",
 "status": "ok",
 "total": 150,
-"design": 15,
-"secs": 0.8
+"design": 14,
+"secs": 1.0
 },
 {
 "company": "Linear",
@@ -1226,9 +1226,9 @@
 "type": "greenhouse",
 "region": "Remote",
 "status": "ok",
-"total": 42,
+"total": 43,
 "design": 2,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "Railway",
@@ -1246,7 +1246,7 @@
 "status": "ok",
 "total": 70,
 "design": 5,
-"secs": 0.5
+"secs": 0.9
 },
 {
 "company": "Remotive",
@@ -1291,7 +1291,7 @@
 "status": "ok",
 "total": 9,
 "design": 0,
-"secs": 0.1
+"secs": 1.1
 },
 {
 "company": "Vercel",
@@ -1307,7 +1307,7 @@
 "type": "wwr",
 "region": "Remote",
 "status": "ok",
-"total": 35,
+"total": 34,
 "design": 22,
 "secs": 0.1
 },
@@ -1318,7 +1318,7 @@
 "status": "ok",
 "total": 17,
 "design": 1,
-"secs": 0.0
+"secs": 0.1
 },
 {
 "company": "WunderGraph",
@@ -1327,7 +1327,7 @@
 "status": "ok",
 "total": 3,
 "design": 0,
-"secs": 0.1
+"secs": 0.0
 },
 {
 "company": "Zapier",
@@ -1354,7 +1354,7 @@
 "status": "ok",
 "total": 7,
 "design": 0,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Etihad Airways",
@@ -1372,7 +1372,7 @@
 "status": "ok",
 "total": 5,
 "design": 0,
-"secs": 0.3
+"secs": 0.2
 },
 {
 "company": "Property Finder",
@@ -1381,7 +1381,7 @@
 "status": "ok",
 "total": 39,
 "design": 2,
-"secs": 0.8
+"secs": 0.7
 },
 {
 "company": "Qashio",
@@ -1399,7 +1399,7 @@
 "status": "ok",
 "total": 33,
 "design": 0,
-"secs": 1.3
+"secs": 1.1
 },
 {
 "company": "Tamara",
@@ -1408,7 +1408,7 @@
 "status": "ok",
 "total": 47,
 "design": 1,
-"secs": 0.2
+"secs": 0.1
 },
 {
 "company": "Ziina",
@@ -1424,9 +1424,9 @@
 "type": "smartrecruiters",
 "region": "UAE",
 "status": "ok",
-"total": 793,
+"total": 794,
 "design": 5,
-"secs": 2.7
+"secs": 2.2
 },
 {
 "company": "think-cell",
@@ -1435,7 +1435,7 @@
 "status": "ok",
 "total": 22,
 "design": 0,
-"secs": 0.0
+"secs": 0.1
 }
 ]
 }

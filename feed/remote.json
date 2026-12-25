@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-25T09:03:12Z",
+"generated": "2026-12-25T19:52:05Z",
 "region": "Remote",
-"count": 193,
+"count": 194,
 "jobs": [
+{
+"id": "ashby:clera:5897b40b-3b7c-487c-bb5b-e9c421ccca36",
+"company": "Clera",
+"title": "Technical Designer, Children's Sportswear",
+"location": "New York",
+"remote": "Remote",
+"posted": "2026-12-25",
+"url": "https://jobs.ashbyhq.com/Clera/5897b40b-3b7c-487c-bb5b-e9c421ccca36",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "jobicy:Jobicy:171550",
+"company": "Truelogic",
+"title": "Senior Production Designer - Advertising",
+"location": "Mexico",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171550-senior-production-designer-advertising-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "jobicy:Jobicy:171549",
+"company": "Truelogic",
+"title": "Senior Design Systems Designer - Advertising",
+"location": "Mexico",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171549-senior-design-systems-designer-advertising",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer",
+"company": "Prointegrate",
+"title": "UI/UX Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-25"
+},
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
 "company": "Comfrt",
@@ -160,18 +208,6 @@
 "firstSeen": "2026-12-23"
 },
 {
-"id": "jobicy:Jobicy:170524",
-"company": "Lunar Energy",
-"title": "Staff Frontend Designer",
-"location": "UK",
-"remote": "remote",
-"posted": "2026-12-23",
-"url": "https://jobicy.com/jobs/170524-staff-frontend-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-23"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
 "company": "GitLab",
 "title": "Staff Product Designer, AI Automations and Events",
@@ -216,18 +252,6 @@
 "posted": "2026-12-22",
 "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995507002",
 "source": "greenhouse",
-"region": "Remote",
-"firstSeen": "2026-12-22"
-},
-{
-"id": "jobicy:Jobicy:170422",
-"company": "Five9",
-"title": "Conversational Designer - AI Services",
-"location": "UK",
-"remote": "remote",
-"posted": "2026-12-22",
-"url": "https://jobicy.com/jobs/170422-conversational-designer-ai-services",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-22"
 },
@@ -347,18 +371,6 @@
 "remote": "remote",
 "posted": "2026-12-13",
 "url": "https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159",
-"company": "Pavago",
-"title": "UX/UI Designer",
-"location": "South Africa",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-18"

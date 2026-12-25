@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-25T09:03:12Z",
+"generated": "2026-12-25T19:52:05Z",
 "region": "Europe",
-"count": 71,
+"count": 67,
 "jobs": [
 {
 "id": "arbeitnow:Arbeitnow:werkstudent-ux-ui-design-frankfurt-327213",
@@ -11,6 +11,78 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-service-designer-product-experience-427216",
+"company": "capco",
+"title": "Senior Service Designer - Product & Experience",
+"location": "",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-service-designer-product-experience-427216",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:aerospace-technical-designer-auch-418560",
+"company": "OnTarget Communications",
+"title": "Aerospace Technical Designer",
+"location": "Auch, Occitanie, France",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:grafik-editorial-designer-in-80-100-st-gallen-161653",
+"company": "Complemedia AG",
+"title": "Grafik- & Editorial Designer/in (80–100 %)",
+"location": "St. Gallen",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/grafik-editorial-designer-in-80-100-st-gallen-161653",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-ux-designer-amsterdam-25339",
+"company": "Studytube",
+"title": "Senior UX Designer",
+"location": "Amsterdam, Noord-Holland, Nederland",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:founding-product-designer-london-206181",
+"company": "Goodmaven",
+"title": "Founding Product Designer",
+"location": "London, UK",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/goodmaven/founding-product-designer-london-206181",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-29587",
+"company": "SumUp",
+"title": "Senior Product Designer",
+"location": "London, England, United Kingdom",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-29587",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -35,18 +107,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/highlevel/staff-product-designer-united-kingdom-351552",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:aerospace-technical-designer-auch-418560",
-"company": "OnTarget Communications",
-"title": "Aerospace Technical Designer",
-"location": "Auch, Occitanie, France",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -196,66 +256,6 @@
 "firstSeen": "2026-12-24"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-lead-product-designer-operations-cardiff-22484",
-"company": "Monzoreferrals",
-"title": "Senior Lead Product Designer, Operations",
-"location": "Cardiff",
-"remote": null,
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/monzoreferrals/senior-lead-product-designer-operations-cardiff-22484",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "arbeitnow:Arbeitnow:remote-staff-product-designer-ai-models-304375",
-"company": "gitlab",
-"title": "Staff Product Designer, AI Models",
-"location": "Remote",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "arbeitnow:Arbeitnow:remote-staff-product-designer-ai-automations-and-events-190417",
-"company": "gitlab",
-"title": "Staff Product Designer, AI Automations and Events",
-"location": "Remote",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "arbeitnow:Arbeitnow:principal-product-designer-design-systems-london-236102",
-"company": "intercom",
-"title": "Principal Product Designer, Design Systems",
-"location": "London",
-"remote": null,
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/principal-product-designer-design-systems-london-236102",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-design-london-242161",
-"company": "Axle Careers",
-"title": "Product Design",
-"location": "London",
-"remote": null,
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/axle-careers/product-design-london-242161",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
 "id": "greenhouse:deliveroo:8511261",
 "company": "Deliveroo",
 "title": "Designer - Fixed Term Contract",
@@ -311,42 +311,6 @@
 "remote": null,
 "posted": "2026-12-23",
 "url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-designer-amsterdam-59478",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
-"company": "Voodoo",
-"title": "Senior Level Designer (Multiplayer Modes) - Paper.io 2",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.fr/jobs/companies/voodoo/senior-level-designer-multiplayer-modes-paperio-2-paris-23696",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:principal-product-designer-x-berlin-395731",
-"company": "EMIL Group GmbH",
-"title": "Principal Product Designer (w/m/d/x)",
-"location": "Berlin",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-product-designer-x-berlin-395731",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:founding-designer-german-speaking-munich-84316",
-"company": "Bowatt",
-"title": "Founding Designer (German-speaking)",
-"location": "Munich",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.com/jobs/companies/bowatt/founding-designer-german-speaking-munich-84316",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -408,18 +372,6 @@
 "posted": "2026-12-21",
 "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5085933101",
 "source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-12-21"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-ux-ui-rotterdam-438629",
-"company": "Wellis",
-"title": "Product Designer (UX/UI)",
-"location": "Rotterdam, Zuid-Holland, Netherlands",
-"remote": null,
-"posted": "2026-12-21",
-"url": "https://www.arbeitnow.nl/jobs/companies/wellis/product-designer-ux-ui-rotterdam-438629",
-"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-21"
 },

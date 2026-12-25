@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-24T19:59:47Z",
+"generated": "2026-12-25T09:03:12Z",
 "region": "APAC",
-"count": 77,
+"count": 76,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
@@ -843,19 +843,6 @@
 "source": "ashby",
 "region": "APAC",
 "firstSeen": "2026-11-17"
-},
-{
-"id": "mcf:MyCareersFuture:1ce12fdd005fc159630666cd28e73de5",
-"company": "K.P.P. PACKAGING PTE LTD",
-"title": "Structural Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-19",
-"url": "https://www.mycareersfuture.gov.sg/job/design/structural-designer-kpp-packaging-1ce12fdd005fc159630666cd28e73de5",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3000-4000 /Monthly",
-"firstSeen": "2026-11-10"
 },
 {
 "id": "greenhouse:zipcolimited:4719148006",

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-26T08:41:51Z",
+"generated": "2026-12-26T18:53:20Z",
 "region": "APAC",
-"count": 72,
+"count": 70,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
@@ -768,19 +768,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "mcf:MyCareersFuture:1e4ab9cb552db77fb8d02639405dedf1",
-"company": "BGC GROUP PTE. LTD.",
-"title": "UX/ Product Designer (Figma | Public Sector | 12-24 months contact)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ux-product-designer-bgc-group-1e4ab9cb552db77fb8d02639405dedf1",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-11-26"
-},
-{
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",
 "company": "Airwallex",
 "title": "Product Design Lead, Payments",
@@ -803,19 +790,6 @@
 "source": "greenhouse",
 "region": "APAC",
 "firstSeen": "2026-11-02"
-},
-{
-"id": "mcf:MyCareersFuture:612aed06159204ac846034c42fc0b3b7",
-"company": "TAIDII PTE. LTD.",
-"title": "UI/ UX Designer [EdTech Products]",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://www.mycareersfuture.gov.sg/job/design/ui-ux-designer-edtech-products-taidii-612aed06159204ac846034c42fc0b3b7",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-9000 /Monthly",
-"firstSeen": "2026-10-21"
 },
 {
 "id": "ashby:airwallex:552c4ab2-f483-4ecf-a631-f28880db7df5",

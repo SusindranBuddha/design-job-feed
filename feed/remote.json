@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-26T08:41:51Z",
+"generated": "2026-12-26T18:53:20Z",
 "region": "Remote",
-"count": 193,
+"count": 194,
 "jobs": [
+{
+"id": "jobicy:Jobicy:171760",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Models",
+"location": "Israel, Poland, UK",
+"remote": "remote",
+"posted": "2026-12-26",
+"url": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-26"
+},
 {
 "id": "jobicy:Jobicy:171648",
 "company": "GitLab",
@@ -84,18 +96,6 @@
 "posted": "2026-12-25",
 "url": "https://jobicy.com/jobs/171549-senior-design-systems-designer-advertising",
 "source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer",
-"company": "Prointegrate",
-"title": "UI/UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-25",
-"url": "https://himalayas.app/companies/prointegrate/jobs/ui-ux-designer?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-25"
 },
@@ -371,6 +371,18 @@
 "remote": "remote",
 "posted": "2026-12-13",
 "url": "https://himalayas.app/companies/holiday-world/jobs/ui-ux-designer-unpaid?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-18"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159",
+"company": "Pavago",
+"title": "UX/UI Designer",
+"location": "South Africa",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-4024274159?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-18"
@@ -1012,6 +1024,18 @@
 "firstSeen": "2026-11-27"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer",
+"company": "Ehvert Engineering Inc.",
+"title": "Fire Alarm & Fire Protection Design Engineer",
+"location": "Ukraine",
+"remote": "remote",
+"posted": "2026-12-21",
+"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-25"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -1523,18 +1547,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/coolgames-com/jobs/senior-game-designer-systems-liveops-remote-or-on-site-full-time?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-29"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-fully-remote-hybr",
-"company": "SUNOTEC EOOD",
-"title": "Senior Electrical Design Engineer - Renewable Energy Systems (Fully Remote, Hybr",
-"location": "Bulgaria",
-"remote": "remote",
-"posted": "2026-10-27",
-"url": "https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-fully-remote-hybr?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-29"

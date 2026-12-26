@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-25T19:52:05Z",
+"generated": "2026-12-26T08:41:51Z",
 "region": "Remote",
-"count": 194,
+"count": 193,
 "jobs": [
+{
+"id": "jobicy:Jobicy:171648",
+"company": "GitLab",
+"title": "Staff Product Designer, AI Automations and Events",
+"location": "Israel, Poland, UK",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171648-staff-product-designer-ai-automations-and-events",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "jobicy:Jobicy:171613",
+"company": "Popl Co",
+"title": "Senior Product Designer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171613-senior-product-designer-27",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "jobicy:Jobicy:171609",
+"company": "BJAK",
+"title": "Mobile UI Designer",
+"location": "South Korea",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171609-mobile-ui-designer-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "jobicy:Jobicy:171608",
+"company": "BJAK",
+"title": "Product Designer (UI/UX)",
+"location": "Sweden",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://jobicy.com/jobs/171608-product-designer-ui-ux-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-26"
+},
 {
 "id": "ashby:clera:5897b40b-3b7c-487c-bb5b-e9c421ccca36",
 "company": "Clera",
@@ -124,30 +172,6 @@
 "firstSeen": "2026-12-24"
 },
 {
-"id": "jobicy:Jobicy:171137",
-"company": "Armada",
-"title": "Senior Mechanical Design Engineer – Liquid Cooling Systems",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://jobicy.com/jobs/171137-senior-mechanical-design-engineer-liquid-cooling-systems",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "jobicy:Jobicy:170922",
-"company": "Jobber",
-"title": "Staff Service Designer",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-12-23",
-"url": "https://jobicy.com/jobs/170922-staff-service-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/authorclimb/jobs/product-designer",
 "company": "AuthorClimb",
 "title": "Product Designer",
@@ -172,40 +196,16 @@
 "firstSeen": "2026-12-24"
 },
 {
-"id": "jobicy:Jobicy:170810",
-"company": "StackAdapt",
-"title": "Principal Product Designer (AI Experience)",
-"location": "Canada, USA",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design",
+"company": "abridge",
+"title": "Member of Design Staff, Product Design",
+"location": "United States",
 "remote": "remote",
-"posted": "2026-12-23",
-"url": "https://jobicy.com/jobs/170810-principal-product-designer-ai-experience",
-"source": "Jobicy",
+"posted": "2026-11-05",
+"url": "https://himalayas.app/companies/abridge/jobs/member-of-design-staff-product-design?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "jobicy:Jobicy:170806",
-"company": "StackAdapt",
-"title": "Principal Product Designer",
-"location": "Canada, USA",
-"remote": "remote",
-"posted": "2026-12-23",
-"url": "https://jobicy.com/jobs/170806-principal-product-designer-3",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "jobicy:Jobicy:170771",
-"company": "A Place For Mom",
-"title": "Lead Product Designer, Family Experience",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-23",
-"url": "https://jobicy.com/jobs/170771-lead-product-designer-family-experience",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-23"
+"firstSeen": "2026-12-24"
 },
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
@@ -1012,18 +1012,6 @@
 "firstSeen": "2026-11-27"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer",
-"company": "Ehvert Engineering Inc.",
-"title": "Fire Alarm & Fire Protection Design Engineer",
-"location": "Ukraine",
-"remote": "remote",
-"posted": "2026-12-21",
-"url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/fire-alarm-fire-protection-design-engineer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-25"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce",
 "company": "TechOpX",
 "title": "Product Designer, Mobile Commerce",
@@ -1106,6 +1094,18 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-22"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer",
+"company": "People Can Fly",
+"title": "Senior AI Designer",
+"location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germa",
+"remote": "remote",
+"posted": "2026-12-25",
+"url": "https://himalayas.app/companies/people-can-fly/jobs/senior-ai-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-21"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-design-engineer-information-and-communications-technology-6604833149",
@@ -1679,18 +1679,6 @@
 "remote": "remote",
 "posted": "2026-12-09",
 "url": "https://himalayas.app/companies/rippling/jobs/product-design-lead-hris?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/premier-global-links/jobs/product-design-lead",
-"company": "Premier Global Links",
-"title": "Product Design Lead",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-08",
-"url": "https://himalayas.app/companies/premier-global-links/jobs/product-design-lead?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-18"

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-25T19:52:05Z",
+"generated": "2026-12-26T08:41:51Z",
 "region": "Nordics",
-"count": 45,
+"count": 44,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31887395",
@@ -348,18 +348,6 @@
 "posted": "2026-12-08",
 "url": "https://job-boards.greenhouse.io/oura/jobs/4519420009",
 "source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "platsbanken:Platsbanken:31775348",
-"company": "Agile Resources AB",
-"title": "UI/UX-designer för mobila applikationer",
-"location": "Lund",
-"remote": null,
-"posted": "2026-11-25",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31775348",
-"source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-25"
 },

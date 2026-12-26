@@ -1,8 +1,80 @@
 {
-"generated": "2026-12-25T19:52:05Z",
+"generated": "2026-12-26T08:41:51Z",
 "region": "Europe",
-"count": 67,
+"count": 70,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-designer-rtw-kensington-office-london-260146",
+"company": "Mulberry",
+"title": "Senior Designer RTW",
+"location": "Kensington Office, London",
+"remote": null,
+"posted": "2026-12-26",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/mulberry/senior-designer-rtw-kensington-office-london-260146",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "arbeitnow:Arbeitnow:remote-product-designer-10960",
+"company": "360Learning",
+"title": "Product Designer",
+"location": "Paris, Remote",
+"remote": null,
+"posted": "2026-12-26",
+"url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "arbeitnow:Arbeitnow:staff-product-designer-web-foundations-berlin-111629",
+"company": "intercom",
+"title": "Staff Product Designer, Web Foundations",
+"location": "Berlin",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "arbeitnow:Arbeitnow:staff-product-designer-web-foundations-london-93651",
+"company": "intercom",
+"title": "Staff Product Designer, Web Foundations",
+"location": "London",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/staff-product-designer-web-foundations-london-93651",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-26"
+},
+{
+"id": "arbeitnow:Arbeitnow:grafik-editorial-designer-in-80-100-st-gallen-161653",
+"company": "Complemedia AG",
+"title": "Grafik- & Editorial Designer/in (80–100 %)",
+"location": "St. Gallen",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/grafik-editorial-designer-in-80-100-st-gallen-161653",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-ux-designer-amsterdam-25339",
+"company": "Studytube",
+"title": "Senior UX Designer",
+"location": "Amsterdam, Noord-Holland, Nederland",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
 {
 "id": "arbeitnow:Arbeitnow:werkstudent-ux-ui-design-frankfurt-327213",
 "company": "ABRIO GmbH",
@@ -35,30 +107,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:grafik-editorial-designer-in-80-100-st-gallen-161653",
-"company": "Complemedia AG",
-"title": "Grafik- & Editorial Designer/in (80–100 %)",
-"location": "St. Gallen",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/grafik-editorial-designer-in-80-100-st-gallen-161653",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-ux-designer-amsterdam-25339",
-"company": "Studytube",
-"title": "Senior UX Designer",
-"location": "Amsterdam, Noord-Holland, Nederland",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -244,18 +292,6 @@
 "firstSeen": "2026-12-24"
 },
 {
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-487756",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-24",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-487756",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-24"
-},
-{
 "id": "greenhouse:deliveroo:8511261",
 "company": "Deliveroo",
 "title": "Designer - Fixed Term Contract",
@@ -292,18 +328,6 @@
 "firstSeen": "2026-12-23"
 },
 {
-"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
-"company": "pd media",
-"title": "Webentwickler WordPress & UI/UX (m/w/d)",
-"location": "Augsburg, Bayern, Deutschland",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-59478",
 "company": "Flexport",
 "title": "Senior Product Designer",
@@ -311,6 +335,18 @@
 "remote": null,
 "posted": "2026-12-23",
 "url": "https://www.arbeitnow.nl/jobs/companies/flexport/senior-product-designer-amsterdam-59478",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-23"
+},
+{
+"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
+"company": "pd media",
+"title": "Webentwickler WordPress & UI/UX (m/w/d)",
+"location": "Augsburg, Bayern, Deutschland",
+"remote": null,
+"posted": "2026-12-23",
+"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -784,18 +820,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -803,6 +827,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

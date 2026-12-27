@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-26T18:53:20Z",
+"generated": "2026-12-27T08:52:13Z",
 "region": "Europe",
-"count": 65,
+"count": 62,
 "jobs": [
 {
 "id": "arbeitnow:Arbeitnow:remote-product-designer-10960",
@@ -88,18 +88,6 @@
 "firstSeen": "2026-12-25"
 },
 {
-"id": "arbeitnow:Arbeitnow:werkstudent-ux-ui-design-frankfurt-327213",
-"company": "ABRIO GmbH",
-"title": "Werkstudent UX/UI Design (m/w/d)",
-"location": "Frankfurt, Hessen, Deutschland",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
 "id": "arbeitnow:Arbeitnow:aerospace-technical-designer-auch-418560",
 "company": "OnTarget Communications",
 "title": "Aerospace Technical Designer",
@@ -107,6 +95,18 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-25"
+},
+{
+"id": "arbeitnow:Arbeitnow:werkstudent-ux-ui-design-frankfurt-327213",
+"company": "ABRIO GmbH",
+"title": "Werkstudent UX/UI Design (m/w/d)",
+"location": "Frankfurt, Hessen, Deutschland",
+"remote": null,
+"posted": "2026-12-25",
+"url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -143,30 +143,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-29587",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-pcb-designer-ii-cambridge-united-kingdom-82706",
-"company": "CesiumAstro",
-"title": "Senior PCB Designer II",
-"location": "Cambridge, United Kingdom",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-pcb-designer-ii-cambridge-united-kingdom-82706",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:staff-product-designer-united-kingdom-351552",
-"company": "HighLevel",
-"title": "Staff Product Designer",
-"location": "United Kingdom",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/highlevel/staff-product-designer-united-kingdom-351552",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -263,18 +239,6 @@
 "remote": null,
 "posted": "2026-12-23",
 "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-23"
-},
-{
-"id": "arbeitnow:Arbeitnow:webentwickler-wordpress-ui-ux-augsburg-260456",
-"company": "pd media",
-"title": "Webentwickler WordPress & UI/UX (m/w/d)",
-"location": "Augsburg, Bayern, Deutschland",
-"remote": null,
-"posted": "2026-12-23",
-"url": "https://www.arbeitnow.com/jobs/companies/pd-media/webentwickler-wordpress-ui-ux-augsburg-260456",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-23"
@@ -760,18 +724,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862042",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "London, England",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862038",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -779,6 +731,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862042",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "London, England",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

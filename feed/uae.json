@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-26T18:53:20Z",
+"generated": "2026-12-27T08:52:13Z",
 "region": "UAE",
 "count": 10,
 "jobs": [
+{
+"id": "smartrecruiters:EtihadAirways5:744000169010289",
+"company": "Etihad Airways",
+"title": "Senior UX Service Designer - Guest 360",
+"location": "Abu Dhabi, ae",
+"remote": null,
+"posted": "2026-12-26",
+"url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000169010289",
+"source": "smartrecruiters",
+"region": "UAE",
+"firstSeen": "2026-12-27"
+},
 {
 "id": "greenhouse:tamara:5027483101",
 "company": "Tamara",
@@ -23,18 +35,6 @@
 "remote": null,
 "posted": "2026-12-18",
 "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000167853789",
-"source": "smartrecruiters",
-"region": "UAE",
-"firstSeen": "2026-12-18"
-},
-{
-"id": "smartrecruiters:EtihadAirways5:744000167841479",
-"company": "Etihad Airways",
-"title": "Senior UX Service Designer - Guest 360",
-"location": "Abu Dhabi, ae",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000167841479",
 "source": "smartrecruiters",
 "region": "UAE",
 "firstSeen": "2026-12-18"

@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-26T18:53:20Z",
+"generated": "2026-12-27T08:52:13Z",
 "region": "Remote",
-"count": 194,
+"count": 193,
 "jobs": [
+{
+"id": "jobicy:Jobicy:172026",
+"company": "Ashby",
+"title": "Design Engineer - UK",
+"location": "UK",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://jobicy.com/jobs/172026-design-engineer-uk-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-27"
+},
+{
+"id": "jobicy:Jobicy:172023",
+"company": "Ashby",
+"title": "Design Engineer - EU",
+"location": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-27"
+},
+{
+"id": "jobicy:Jobicy:172083",
+"company": "Nebius",
+"title": "Mechanical Design Engineer",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://jobicy.com/jobs/172083-mechanical-design-engineer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-27"
+},
 {
 "id": "jobicy:Jobicy:171760",
 "company": "GitLab",
@@ -64,18 +100,6 @@
 "firstSeen": "2026-12-26"
 },
 {
-"id": "ashby:clera:5897b40b-3b7c-487c-bb5b-e9c421ccca36",
-"company": "Clera",
-"title": "Technical Designer, Children's Sportswear",
-"location": "New York",
-"remote": "Remote",
-"posted": "2026-12-25",
-"url": "https://jobs.ashbyhq.com/Clera/5897b40b-3b7c-487c-bb5b-e9c421ccca36",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-25"
-},
-{
 "id": "jobicy:Jobicy:171550",
 "company": "Truelogic",
 "title": "Senior Production Designer - Advertising",
@@ -132,42 +156,6 @@
 "posted": "2026-12-24",
 "url": "https://jobs.ashbyhq.com/Clera/646d278f-1a5a-4e16-8d0a-81caff4585a8",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "jobicy:Jobicy:171173",
-"company": "BOLD",
-"title": "Senior Prompt Designer II",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://jobicy.com/jobs/171173-senior-prompt-designer-ii",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "jobicy:Jobicy:171148",
-"company": "PointClickCare",
-"title": "(US) Learning Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://jobicy.com/jobs/171148-us-learning-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "jobicy:Jobicy:171141",
-"company": "PointClickCare",
-"title": "(Canada) Learning Designer",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://jobicy.com/jobs/171141-canada-learning-designer",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-24"
 },

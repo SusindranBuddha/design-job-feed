@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-26T18:53:20Z",
+"generated": "2026-12-27T08:52:13Z",
 "region": "Nordics",
-"count": 44,
+"count": 43,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31887395",
@@ -324,18 +324,6 @@
 "posted": "2026-11-26",
 "url": "https://jobs.ashbyhq.com/legora/74caf8aa-f849-4edf-b5b0-fce1bc82a2ba",
 "source": "ashby",
-"region": "Nordics",
-"firstSeen": "2026-11-26"
-},
-{
-"id": "platsbanken:Platsbanken:31782800",
-"company": "Legora AB",
-"title": "Staff Product Designer",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-11-26",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31782800",
-"source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-11-26"
 },

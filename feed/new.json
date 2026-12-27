@@ -1,53 +1,17 @@
 {
-"generated": "2026-12-27T08:52:13Z",
-"count": 4,
+"generated": "2026-12-27T18:53:39Z",
+"count": 1,
 "jobs": [
 {
-"id": "jobicy:Jobicy:172026",
-"company": "Ashby",
-"title": "Design Engineer - UK",
-"location": "UK",
-"remote": "remote",
-"posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172026-design-engineer-uk-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-27"
-},
-{
-"id": "jobicy:Jobicy:172023",
-"company": "Ashby",
-"title": "Design Engineer - EU",
-"location": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland",
-"remote": "remote",
-"posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-27"
-},
-{
-"id": "jobicy:Jobicy:172083",
-"company": "Nebius",
-"title": "Mechanical Design Engineer",
+"id": "jobicy:Jobicy:172157",
+"company": "Bobbie",
+"title": "Digital Product Design Lead",
 "location": "USA",
 "remote": "remote",
 "posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172083-mechanical-design-engineer",
+"url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
 "source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-12-27"
-},
-{
-"id": "smartrecruiters:EtihadAirways5:744000169010289",
-"company": "Etihad Airways",
-"title": "Senior UX Service Designer - Guest 360",
-"location": "Abu Dhabi, ae",
-"remote": null,
-"posted": "2026-12-26",
-"url": "https://jobs.smartrecruiters.com/EtihadAirways5/744000169010289",
-"source": "smartrecruiters",
-"region": "UAE",
 "firstSeen": "2026-12-27"
 }
 ]

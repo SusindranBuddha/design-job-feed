@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-27T08:52:13Z",
+"generated": "2026-12-27T18:53:39Z",
 "region": "Remote",
-"count": 193,
+"count": 189,
 "jobs": [
+{
+"id": "jobicy:Jobicy:172157",
+"company": "Bobbie",
+"title": "Digital Product Design Lead",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-27"
+},
 {
 "id": "jobicy:Jobicy:172026",
 "company": "Ashby",
@@ -23,18 +35,6 @@
 "remote": "remote",
 "posted": "2026-12-27",
 "url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-27"
-},
-{
-"id": "jobicy:Jobicy:172083",
-"company": "Nebius",
-"title": "Mechanical Design Engineer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172083-mechanical-design-engineer",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-27"
@@ -136,18 +136,6 @@
 "firstSeen": "2026-12-25"
 },
 {
-"id": "jobicy:Jobicy:171300",
-"company": "Monzo",
-"title": "Lead Product Designer, Growth",
-"location": "UK",
-"remote": "remote",
-"posted": "2026-12-24",
-"url": "https://jobicy.com/jobs/171300-lead-product-designer-growth-3",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-25"
-},
-{
 "id": "ashby:clera:646d278f-1a5a-4e16-8d0a-81caff4585a8",
 "company": "Clera",
 "title": "Member of Technical Staff, Design Engineer",
@@ -156,6 +144,18 @@
 "posted": "2026-12-24",
 "url": "https://jobs.ashbyhq.com/Clera/646d278f-1a5a-4e16-8d0a-81caff4585a8",
 "source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-24"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875",
+"company": "Prelim",
+"title": "Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-14",
+"url": "https://himalayas.app/companies/prelim/jobs/product-designer-6721536875?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-24"
 },
@@ -988,18 +988,6 @@
 "firstSeen": "2026-11-30"
 },
 {
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/tilt-staff-product-designer",
-"company": "Tilt",
-"title": "Staff Product Designer",
-"location": "USA Only",
-"remote": "remote",
-"posted": "2026-11-27",
-"url": "https://weworkremotely.com/remote-jobs/tilt-staff-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-11-27"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine",
 "company": "Ehvert Engineering Inc.",
 "title": "ICT Designer (Ukraine)",
@@ -1055,18 +1043,6 @@
 "remote": "remote",
 "posted": "2026-11-25",
 "url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/senior-ict-designer-canada?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/givelify/jobs/lead-product-designer",
-"company": "Givelify",
-"title": "Lead Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/givelify/jobs/lead-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-25"
@@ -1384,18 +1360,6 @@
 "firstSeen": "2026-11-05"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/fluxon/jobs/senior-product-designer-6658565977",
-"company": "Fluxon",
-"title": "Senior Product Designer",
-"location": "Romania",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/fluxon/jobs/senior-product-designer-6658565977?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-04"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
 "company": "SUNOTEC EOOD",
 "title": "Senior Electrical Design Engineer - Renewable Energy Systems (Remote, Hybrid or",
@@ -1523,18 +1487,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/koru-ux-design-llp/jobs/ui-ux-designer-des-1-102026?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-29"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/coolgames-com/jobs/senior-game-designer-systems-liveops-remote-or-on-site-full-time",
-"company": "CoolGames",
-"title": "Senior Game Designer - Systems & LiveOps (remote or on-site, full time)",
-"location": "Netherlands",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/coolgames-com/jobs/senior-game-designer-systems-liveops-remote-or-on-site-full-time?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-29"

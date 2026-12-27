@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-27T08:52:13Z",
+"generated": "2026-12-27T18:53:39Z",
 "region": "APAC",
-"count": 70,
+"count": 69,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
@@ -753,19 +753,6 @@
 "region": "APAC",
 "salary": "SGD 9500-12000 /Monthly",
 "firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:20a74200495fb27bae545ad96ffb71aa",
-"company": "RAPSYS TECHNOLOGIES PTE. LTD.",
-"title": "UI/UX Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-11-27",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-rapsys-technologies-20a74200495fb27bae545ad96ffb71aa",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-11-27"
 },
 {
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",

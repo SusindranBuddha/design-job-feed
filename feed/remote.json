@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-27T18:53:39Z",
+"generated": "2026-12-28T09:51:43Z",
 "region": "Remote",
 "count": 189,
 "jobs": [
+{
+"id": "jobicy:Jobicy:172220",
+"company": "Oscar",
+"title": "Senior Product Designer, Design Systems",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui",
+"company": "Asite",
+"title": "Senior Product Designer (UX & UI)",
+"location": "India",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-28"
+},
 {
 "id": "jobicy:Jobicy:172157",
 "company": "Bobbie",
@@ -100,30 +124,6 @@
 "firstSeen": "2026-12-26"
 },
 {
-"id": "jobicy:Jobicy:171550",
-"company": "Truelogic",
-"title": "Senior Production Designer - Advertising",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-12-25",
-"url": "https://jobicy.com/jobs/171550-senior-production-designer-advertising-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "jobicy:Jobicy:171549",
-"company": "Truelogic",
-"title": "Senior Design Systems Designer - Advertising",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-12-25",
-"url": "https://jobicy.com/jobs/171549-senior-design-systems-designer-advertising",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-25"
-},
-{
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
 "company": "Comfrt",
 "title": "Senior Designer – Denim",
@@ -144,18 +144,6 @@
 "posted": "2026-12-24",
 "url": "https://jobs.ashbyhq.com/Clera/646d278f-1a5a-4e16-8d0a-81caff4585a8",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-24"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875",
-"company": "Prelim",
-"title": "Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-14",
-"url": "https://himalayas.app/companies/prelim/jobs/product-designer-6721536875?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-24"
 },
@@ -1132,18 +1120,6 @@
 "firstSeen": "2026-11-21"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/playstation-global/jobs/principal-ux-designer",
-"company": "PlayStation Global",
-"title": "Principal UX Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/playstation-global/jobs/principal-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-20"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/alphasense/jobs/senior-staff-product-designer-7779182954",
 "company": "AlphaSense",
 "title": "Senior/Staff Product Designer",
@@ -1360,6 +1336,18 @@
 "firstSeen": "2026-11-05"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/fluxon/jobs/senior-product-designer-6658565977",
+"company": "Fluxon",
+"title": "Senior Product Designer",
+"location": "Romania",
+"remote": "remote",
+"posted": "2026-12-27",
+"url": "https://himalayas.app/companies/fluxon/jobs/senior-product-designer-6658565977?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-04"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
 "company": "SUNOTEC EOOD",
 "title": "Senior Electrical Design Engineer - Renewable Energy Systems (Remote, Hybrid or",
@@ -1487,6 +1475,18 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/koru-ux-design-llp/jobs/ui-ux-designer-des-1-102026?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-10-29"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/coolgames-com/jobs/senior-game-designer-systems-liveops-remote-or-on-site-full-time",
+"company": "CoolGames",
+"title": "Senior Game Designer - Systems & LiveOps (remote or on-site, full time)",
+"location": "Netherlands",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/coolgames-com/jobs/senior-game-designer-systems-liveops-remote-or-on-site-full-time?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-29"

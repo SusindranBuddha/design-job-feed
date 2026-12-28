@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-27T18:53:39Z",
+"generated": "2026-12-28T09:51:43Z",
 "region": "Netherlands",
-"count": 11,
+"count": 10,
 "jobs": [
 {
 "id": "greenhouse:bolcomen:8996868002",
@@ -50,18 +50,6 @@
 "source": "ashby",
 "region": "Netherlands",
 "firstSeen": "2026-12-14"
-},
-{
-"id": "greenhouse:housinganywhere:8223141003",
-"company": "HousingAnywhere",
-"title": "Senior Product Designer - Post Booking Experience",
-"location": "Rotterdam, Zuid-Holland, Netherlands",
-"remote": null,
-"posted": "2026-12-03",
-"url": "https://job-boards.greenhouse.io/housinganywhere/jobs/8223141003",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-12-03"
 },
 {
 "id": "ashby:tebi:0b9193ad-fd98-43aa-8c40-8d6ca417ca48",

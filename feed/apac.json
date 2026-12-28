@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-27T18:53:39Z",
+"generated": "2026-12-28T09:51:43Z",
 "region": "APAC",
-"count": 69,
+"count": 67,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a0c68e54a845c5d7947614d8410b5886",
@@ -679,19 +679,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "mcf:MyCareersFuture:3a9f46fac902224aad5e2fa56bb8d12e",
-"company": "RENDER PRIVATE LIMITED",
-"title": "Designer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/others/designer-tk-electricians-3a9f46fac902224aad5e2fa56bb8d12e",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 3200-6000 /Monthly",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "ashby:airwallex:9e3fe3e8-0300-4b82-b351-a2620f294b74",
 "company": "Airwallex",
 "title": "Staff Product Designer, Design Systems",
@@ -739,19 +726,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 5500-6500 /Monthly",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:a12df39390822fe09a87a61516e1d091",
-"company": "THE GREAT EASTERN LIFE ASSURANCE COMPANY LIMITED",
-"title": "AVP, User Experience Design",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/insurance/avp-user-experience-design-great-eastern-life-assurance-company-a12df39390822fe09a87a61516e1d091",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 9500-12000 /Monthly",
 "firstSeen": "2026-12-01"
 },
 {

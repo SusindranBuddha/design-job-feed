@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-27T18:53:39Z",
+"generated": "2026-12-28T09:51:43Z",
 "region": "Nordics",
-"count": 43,
+"count": 44,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31903474",
+"company": "Friday Väst AB",
+"title": "Digital Product Designer to an International Technology Company",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31903474",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-28"
+},
 {
 "id": "platsbanken:Platsbanken:31887395",
 "company": "Silex Microsystems AB",
@@ -388,6 +400,19 @@
 "firstSeen": "2026-11-04"
 },
 {
+"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"company": "Unity",
+"title": "Product Designer, 2D",
+"location": "Singapore",
+"remote": null,
+"posted": null,
+"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"source": "workday",
+"region": "Nordics",
+"postedText": "Posted 30+ Days Ago",
+"firstSeen": "2026-11-02"
+},
+{
 "id": "platsbanken:Platsbanken:31665534",
 "company": "Q Innovations Sweden AB",
 "title": "FOUNDING PRODUCT DESIGNER",
@@ -443,18 +468,6 @@
 "remote": null,
 "posted": "2026-12-17",
 "url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126661004",
-"source": "greenhouse",
-"region": "Nordics",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:oura:4452942009",
-"company": "Oura",
-"title": "Staff Antenna Design Engineer",
-"location": "On-site - Oulu, North Ostrobothnia",
-"remote": null,
-"posted": "2026-12-16",
-"url": "https://job-boards.greenhouse.io/oura/jobs/4452942009",
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-10-17"

@@ -1,18 +1,66 @@
 {
-"generated": "2026-12-27T18:53:39Z",
-"count": 1,
+"generated": "2026-12-28T09:51:43Z",
+"count": 5,
 "jobs": [
 {
-"id": "jobicy:Jobicy:172157",
-"company": "Bobbie",
-"title": "Digital Product Design Lead",
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-378919",
+"company": "sumup",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2026-12-27",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-378919",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "greenhouse:razorpaysoftwareprivatelimited:4754447005",
+"company": "Razorpay",
+"title": "Communication Designer",
+"location": "Bengaluru",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005",
+"source": "greenhouse",
+"region": "India",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "platsbanken:Platsbanken:31903474",
+"company": "Friday Väst AB",
+"title": "Digital Product Designer to an International Technology Company",
+"location": "Göteborg",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31903474",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "jobicy:Jobicy:172220",
+"company": "Oscar",
+"title": "Senior Product Designer, Design Systems",
 "location": "USA",
 "remote": "remote",
 "posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
+"url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
 "source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-12-27"
+"firstSeen": "2026-12-28"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui",
+"company": "Asite",
+"title": "Senior Product Designer (UX & UI)",
+"location": "India",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-28"
 }
 ]
 }

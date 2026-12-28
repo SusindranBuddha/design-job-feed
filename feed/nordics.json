@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-28T09:51:43Z",
+"generated": "2026-12-28T23:50:36Z",
 "region": "Nordics",
 "count": 44,
 "jobs": [
@@ -11,6 +11,30 @@
 "remote": null,
 "posted": "2026-12-28",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31903474",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "platsbanken:Platsbanken:31905135",
+"company": "Memira AB",
+"title": "CRO- och UX-designer till Bergman Clinics",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31905135",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "platsbanken:Platsbanken:31906074",
+"company": "Incluso AB",
+"title": "Senior Mechanical Design Engineer",
+"location": "Jönköping",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31906074",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-28"
@@ -316,18 +340,6 @@
 "firstSeen": "2026-12-03"
 },
 {
-"id": "platsbanken:Platsbanken:31792937",
-"company": "Agile Resources AB",
-"title": "Senior UX-designer för webb och mobil",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-11-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31792937",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-11-30"
-},
-{
 "id": "ashby:legora:74caf8aa-f849-4edf-b5b0-fce1bc82a2ba",
 "company": "Legora",
 "title": "Staff Product Designer",
@@ -398,19 +410,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-11-04"
-},
-{
-"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"company": "Unity",
-"title": "Product Designer, 2D",
-"location": "Singapore",
-"remote": null,
-"posted": null,
-"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"source": "workday",
-"region": "Nordics",
-"postedText": "Posted 30+ Days Ago",
-"firstSeen": "2026-11-02"
 },
 {
 "id": "platsbanken:Platsbanken:31665534",

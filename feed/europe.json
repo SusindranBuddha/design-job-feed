@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-28T09:51:43Z",
+"generated": "2026-12-28T23:50:36Z",
 "region": "Europe",
-"count": 57,
+"count": 56,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-analog-design-engineer-newbury-england-234948",
+"company": "Cirrus",
+"title": "Senior Analog Design Engineer",
+"location": "Newbury, England",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/senior-analog-design-engineer-newbury-england-234948",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-staff-analog-design-engineer-pc-edinburgh-scotland-229152",
+"company": "Cirrus",
+"title": "Senior / Staff Analog Design Engineer (PC)",
+"location": "Edinburgh, Scotland",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/senior-staff-analog-design-engineer-pc-edinburgh-scotland-229152",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
+"company": "Finom",
+"title": "Senior Product Designer (Remote in Europe)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-28",
+"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-28"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-product-designer-london-378919",
 "company": "sumup",
@@ -14,18 +50,6 @@
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-28"
-},
-{
-"id": "arbeitnow:Arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
-"company": "Veratron AG",
-"title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
-"location": "Rüthi, Sankt Gallen, Schweiz",
-"remote": null,
-"posted": "2026-12-26",
-"url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-26"
 },
 {
 "id": "arbeitnow:Arbeitnow:remote-product-designer-10960",
@@ -40,13 +64,13 @@
 "firstSeen": "2026-12-26"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-designer-rtw-kensington-office-london-260146",
-"company": "Mulberry",
-"title": "Senior Designer RTW",
-"location": "Kensington Office, London",
+"id": "arbeitnow:Arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
+"company": "Veratron AG",
+"title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
+"location": "Rüthi, Sankt Gallen, Schweiz",
 "remote": null,
 "posted": "2026-12-26",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/mulberry/senior-designer-rtw-kensington-office-london-260146",
+"url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-26"
@@ -59,18 +83,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-26"
-},
-{
-"id": "arbeitnow:Arbeitnow:staff-product-designer-web-foundations-london-93651",
-"company": "intercom",
-"title": "Staff Product Designer, Web Foundations",
-"location": "London",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/intercom/staff-product-designer-web-foundations-london-93651",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-26"
@@ -119,18 +131,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.com/jobs/companies/abrio-gmbh/werkstudent-ux-ui-design-frankfurt-327213",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-service-designer-product-experience-427216",
-"company": "capco",
-"title": "Senior Service Designer - Product & Experience",
-"location": "",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-service-designer-product-experience-427216",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"
@@ -227,18 +227,6 @@
 "remote": null,
 "posted": "2026-12-22",
 "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/senior-pcb-design-engineer-zurich-216549",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-22"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-amsterdam-187275",
-"company": "Saga",
-"title": "Senior Product Designer",
-"location": "Amsterdam, Noord-Holland, Netherlands",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://www.arbeitnow.nl/jobs/companies/saga/senior-product-designer-amsterdam-187275",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-22"

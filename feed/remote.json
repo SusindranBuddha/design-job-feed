@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-29T09:39:56Z",
+"generated": "2026-12-29T21:14:28Z",
 "region": "Remote",
-"count": 187,
+"count": 188,
 "jobs": [
+{
+"id": "ashby:clera:d01eaa8c-b85c-4685-bdf8-8322f410fab8",
+"company": "Clera",
+"title": "Founding Product Designer",
+"location": "San Francisco",
+"remote": "OnSite",
+"posted": "2026-12-29",
+"url": "https://jobs.ashbyhq.com/Clera/d01eaa8c-b85c-4685-bdf8-8322f410fab8",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "jobicy:Jobicy:173139",
+"company": "Docplanner",
+"title": "Senior Product Designer (100% Remote within Spain)",
+"location": "Spain",
+"remote": "remote",
+"posted": "2026-12-29",
+"url": "https://jobicy.com/jobs/173139-senior-product-designer-100-remote-within-spain",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
 {
 "id": "jobicy:Jobicy:172960",
 "company": "Nivoda",
@@ -52,6 +76,42 @@
 "firstSeen": "2026-12-29"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/lifelancer/jobs/sr-product-designer-internal-systems-in-united-states-of-america-remote",
+"company": "Lifelancer",
+"title": "Sr. Product Designer, Internal Systems in United States of America : Remote |",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://himalayas.app/companies/lifelancer/jobs/sr-product-designer-internal-systems-in-united-states-of-america-remote?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/rise-data-labs/jobs/product-ux-ui-design-expert-ai-training-evaluation",
+"company": "Rise Data Labs",
+"title": "Product & UX/UI Design Expert — AI Training & Evaluation",
+"location": "Worldwide",
+"remote": "remote",
+"posted": "2026-11-30",
+"url": "https://himalayas.app/companies/rise-data-labs/jobs/product-ux-ui-design-expert-ai-training-evaluation?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-5397604915",
+"company": "Pavago",
+"title": "UX/UI Designer",
+"location": "Colombia",
+"remote": "remote",
+"posted": "2026-11-20",
+"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-5397604915?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
 "id": "jobicy:Jobicy:172467",
 "company": "The New York Times",
 "title": "Designer (Temporary)",
@@ -72,6 +132,18 @@
 "posted": "2026-12-27",
 "url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-28"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui",
+"company": "Asite",
+"title": "Senior Product Designer (UX & UI)",
+"location": "India",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-28"
 },
@@ -110,18 +182,6 @@
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-27"
-},
-{
-"id": "jobicy:Jobicy:171760",
-"company": "GitLab",
-"title": "Staff Product Designer, AI Models",
-"location": "Israel, Poland, UK",
-"remote": "remote",
-"posted": "2026-12-26",
-"url": "https://jobicy.com/jobs/171760-staff-product-designer-ai-models",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-26"
 },
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
@@ -359,18 +419,6 @@
 "remote": "remote",
 "posted": "2026-12-07",
 "url": "https://himalayas.app/companies/engine/jobs/staff-product-designer-growth-activation?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/token2049/jobs/product-designer",
-"company": "TOKEN2049",
-"title": "Product Designer",
-"location": "Hong Kong, Singapore",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/token2049/jobs/product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-17"
@@ -731,18 +779,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/canonical/jobs/ux-designer-infrastructure?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-06"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer",
-"company": "Wikimedia Foundation",
-"title": "Senior UX Designer",
-"location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerl",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/wikimedia-foundation/jobs/senior-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-06"
@@ -1144,6 +1180,18 @@
 "firstSeen": "2026-11-21"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/didomi/jobs/senior-product-designer",
+"company": "Didomi",
+"title": "Senior Product Designer",
+"location": "France",
+"remote": "remote",
+"posted": "2026-12-26",
+"url": "https://himalayas.app/companies/didomi/jobs/senior-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-20"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/playstation-global/jobs/principal-ux-designer",
 "company": "PlayStation Global",
 "title": "Principal UX Designer",
@@ -1151,18 +1199,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/playstation-global/jobs/principal-ux-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-20"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/alphasense/jobs/senior-staff-product-designer-7779182954",
-"company": "AlphaSense",
-"title": "Senior/Staff Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/alphasense/jobs/senior-staff-product-designer-7779182954?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-20"
@@ -1295,18 +1331,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer-6800743082?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894",
-"company": "Pavago",
-"title": "UX/UI Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/pavago/jobs/ux-ui-designer-2370830894?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-07"
@@ -2051,18 +2075,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/ux-woman/jobs/education-to-ux-design-career-changer-apprenticeship?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/slate-auto/jobs/designer-principal-ux",
-"company": "Slate",
-"title": "Designer, Principal UX",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/slate-auto/jobs/designer-principal-ux?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

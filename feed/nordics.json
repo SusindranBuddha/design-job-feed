@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-29T09:39:56Z",
+"generated": "2026-12-29T21:14:28Z",
 "region": "Nordics",
-"count": 44,
+"count": 40,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31903474",
@@ -220,42 +220,6 @@
 "firstSeen": "2026-12-14"
 },
 {
-"id": "platsbanken:Platsbanken:31843694",
-"company": "Nordic Investin Group Aktiebolag",
-"title": "Accessibility Designer Inclusive Commerce",
-"location": "Borås",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843694",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "platsbanken:Platsbanken:31843635",
-"company": "Nordic Investin Group Aktiebolag",
-"title": "Interaction Designer Automotive HMI",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843635",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "platsbanken:Platsbanken:31843588",
-"company": "Nordic Investin Group Aktiebolag",
-"title": "Product Designer AI Assisted Workflows",
-"location": "Jönköping",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843588",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
 "id": "platsbanken:Platsbanken:31840011",
 "company": "H & M Hennes & Mauritz GBC AB",
 "title": "Designer, Creative Technologist",
@@ -263,18 +227,6 @@
 "remote": null,
 "posted": "2026-12-11",
 "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840011",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-11"
-},
-{
-"id": "platsbanken:Platsbanken:31843576",
-"company": "Nordic Investin Group Aktiebolag",
-"title": "Service Designer Public Digital Access",
-"location": "Göteborg",
-"remote": null,
-"posted": "2026-12-11",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31843576",
 "source": "Platsbanken",
 "region": "Nordics",
 "firstSeen": "2026-12-11"

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-28T23:50:36Z",
+"generated": "2026-12-29T09:39:56Z",
 "region": "India",
-"count": 17,
+"count": 15,
 "jobs": [
 {
 "id": "greenhouse:razorpaysoftwareprivatelimited:4754447005",
@@ -64,18 +64,6 @@
 "firstSeen": "2026-11-24"
 },
 {
-"id": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",
-"company": "CRED",
-"title": "product design",
-"location": "bengaluru",
-"remote": "onsite",
-"posted": "2026-11-06",
-"url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
-"source": "lever",
-"region": "India",
-"firstSeen": "2026-11-23"
-},
-{
 "id": "lever:gohighlevel:84831da0-2dbf-4c92-bb9d-379bc20c61e5",
 "company": "HighLevel",
 "title": "Sr. Manager, Product Design",
@@ -98,18 +86,6 @@
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-11-03"
-},
-{
-"id": "greenhouse:razorpaysoftwareprivatelimited:4741222005",
-"company": "Razorpay",
-"title": "Lead Communication Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-11-23",
-"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741222005",
-"source": "greenhouse",
-"region": "India",
-"firstSeen": "2026-10-17"
 },
 {
 "id": "lever:gohighlevel:0ef426a8-6be5-4eb2-b28c-27cc96a18bd2",

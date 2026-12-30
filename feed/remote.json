@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-30T09:23:41Z",
+"generated": "2026-12-30T20:47:34Z",
 "region": "Remote",
-"count": 189,
+"count": 187,
 "jobs": [
+{
+"id": "jobicy:Jobicy:173495",
+"company": "CookUnity",
+"title": "Senior Designer, Horizons & Creators",
+"location": "Argentina",
+"remote": "remote",
+"posted": "2026-12-30",
+"url": "https://jobicy.com/jobs/173495-senior-designer-horizons-creators",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-30"
+},
 {
 "id": "jobicy:Jobicy:173235",
 "company": "Novel",
@@ -35,6 +47,18 @@
 "remote": "remote",
 "posted": "2026-12-16",
 "url": "https://himalayas.app/companies/kinsei-talent/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/99brightminds/jobs/senior-ui-ux-designer",
+"company": "99brightminds",
+"title": "Senior UI/UX Designer",
+"location": "Jordan",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/99brightminds/jobs/senior-ui-ux-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-30"
@@ -76,18 +100,6 @@
 "firstSeen": "2026-12-29"
 },
 {
-"id": "jobicy:Jobicy:172914",
-"company": "A Place For Mom",
-"title": "Staff Product Designer, Family Experience",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-29",
-"url": "https://jobicy.com/jobs/172914-staff-product-designer-family-experience",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-29"
-},
-{
 "id": "jobicy:Jobicy:172817",
 "company": "Binance",
 "title": "Product Designer",
@@ -107,6 +119,30 @@
 "remote": "remote",
 "posted": "2026-12-28",
 "url": "https://himalayas.app/companies/codekeeper/jobs/ui-ux-designer-5267625254?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/lifelancer/jobs/sr-product-designer-internal-systems-in-united-states-of-america-remote",
+"company": "Lifelancer",
+"title": "Sr. Product Designer, Internal Systems in United States of America : Remote |",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-04",
+"url": "https://himalayas.app/companies/lifelancer/jobs/sr-product-designer-internal-systems-in-united-states-of-america-remote?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/rise-data-labs/jobs/product-ux-ui-design-expert-ai-training-evaluation",
+"company": "Rise Data Labs",
+"title": "Product & UX/UI Design Expert — AI Training & Evaluation",
+"location": "Worldwide",
+"remote": "remote",
+"posted": "2026-11-30",
+"url": "https://himalayas.app/companies/rise-data-labs/jobs/product-ux-ui-design-expert-ai-training-evaluation?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-29"
@@ -136,18 +172,6 @@
 "firstSeen": "2026-12-28"
 },
 {
-"id": "jobicy:Jobicy:172220",
-"company": "Oscar",
-"title": "Senior Product Designer, Design Systems",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172220-senior-product-designer-design-systems-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-28"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui",
 "company": "Asite",
 "title": "Senior Product Designer (UX & UI)",
@@ -158,18 +182,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-28"
-},
-{
-"id": "jobicy:Jobicy:172157",
-"company": "Bobbie",
-"title": "Digital Product Design Lead",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-27",
-"url": "https://jobicy.com/jobs/172157-digital-product-design-lead-2",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-27"
 },
 {
 "id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/comfrt-senior-designer-denim",
@@ -424,18 +436,6 @@
 "firstSeen": "2026-12-16"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote",
-"company": "Powerprozesse",
-"title": "Software-Architect / System-Designer (100% Remote)",
-"location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, Egypt, Estonia, Hungary, Latvia, Lithuania, Morocco, North Macedonia, Romania, Serbia, Slovakia, Sl",
-"remote": "remote",
-"posted": "2026-12-16",
-"url": "https://himalayas.app/companies/powerprozesse/jobs/software-architect-system-designer-100-remote?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-16"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/mercury/jobs/senior-product-designer-invoicing",
 "company": "Mercury",
 "title": "Senior Product Designer - Invoicing",
@@ -659,18 +659,6 @@
 "remote": "remote",
 "posted": "2026-11-30",
 "url": "https://himalayas.app/companies/kubegrade/jobs/senior-ui-ux-designer-part-time?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-12-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer",
-"company": "ALTEN",
-"title": "2900 UX/UI Designer",
-"location": "Mexico",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/alten/jobs/2900-ux-ui-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-07"
@@ -1331,18 +1319,6 @@
 "remote": "remote",
 "posted": "2026-11-19",
 "url": "https://himalayas.app/companies/highlevel/jobs/staff-product-designer-6800743082?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-07"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/cloudcure/jobs/ui-ux-designer-part-time-contractor-4008913315",
-"company": "CloudCure",
-"title": "UI/UX Designer (Part-Time Contractor)",
-"location": "Canada",
-"remote": "remote",
-"posted": "2026-10-31",
-"url": "https://himalayas.app/companies/cloudcure/jobs/ui-ux-designer-part-time-contractor-4008913315?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-07"

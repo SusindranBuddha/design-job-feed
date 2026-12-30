@@ -1,20 +1,8 @@
 {
-"generated": "2026-12-30T09:23:41Z",
+"generated": "2026-12-30T20:47:34Z",
 "region": "India",
-"count": 15,
+"count": 13,
 "jobs": [
-{
-"id": "greenhouse:razorpaysoftwareprivatelimited:4754447005",
-"company": "Razorpay",
-"title": "Communication Designer",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-12-28",
-"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005",
-"source": "greenhouse",
-"region": "India",
-"firstSeen": "2026-12-28"
-},
 {
 "id": "lever:gohighlevel:726389ca-785f-4410-a6c1-7aeee6bf6ebe",
 "company": "HighLevel",
@@ -50,18 +38,6 @@
 "source": "lever",
 "region": "India",
 "firstSeen": "2026-12-04"
-},
-{
-"id": "greenhouse:razorpaysoftwareprivatelimited:4757185005",
-"company": "Razorpay",
-"title": "Product Designer II",
-"location": "Bengaluru",
-"remote": null,
-"posted": "2026-12-28",
-"url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005",
-"source": "greenhouse",
-"region": "India",
-"firstSeen": "2026-11-24"
 },
 {
 "id": "lever:gohighlevel:84831da0-2dbf-4c92-bb9d-379bc20c61e5",

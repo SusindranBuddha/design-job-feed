@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-30T09:23:41Z",
+"generated": "2026-12-30T20:47:34Z",
 "region": "APAC",
-"count": 67,
+"count": 71,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:fb02cb242d1b6bec48a3a6149851f3ea",
@@ -40,6 +40,19 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 6000-9000 /Monthly",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "mcf:MyCareersFuture:84aceee159dd46ab6f70e09b1303adb6",
+"company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
+"title": "Senior UX/UI Designer (Real Estate / BPM Applications)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-uxui-designer-manpower-staffing-services-84aceee159dd46ab6f70e09b1303adb6",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 9000-10000 /Monthly",
 "firstSeen": "2026-12-30"
 },
 {
@@ -729,6 +742,32 @@
 "firstSeen": "2026-12-01"
 },
 {
+"id": "mcf:MyCareersFuture:80272f84a327fc7247247e439b977cac",
+"company": "CORNERSTONE GLOBAL PARTNERS PTE. LTD.",
+"title": "Product Manager - Digital Design System",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-digital-design-system-cornerstone-global-partners-80272f84a327fc7247247e439b977cac",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5500-6500 /Monthly",
+"firstSeen": "2026-12-01"
+},
+{
+"id": "mcf:MyCareersFuture:a12df39390822fe09a87a61516e1d091",
+"company": "THE GREAT EASTERN LIFE ASSURANCE COMPANY LIMITED",
+"title": "AVP, User Experience Design",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-01",
+"url": "https://www.mycareersfuture.gov.sg/job/insurance/avp-user-experience-design-great-eastern-life-assurance-company-a12df39390822fe09a87a61516e1d091",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 9500-12000 /Monthly",
+"firstSeen": "2026-12-01"
+},
+{
 "id": "ashby:airwallex:b10d4dad-e0c6-451a-9dae-a4e5b86276fe",
 "company": "Airwallex",
 "title": "Product Design Lead, Payments",
@@ -739,6 +778,19 @@
 "source": "ashby",
 "region": "APAC",
 "firstSeen": "2026-11-17"
+},
+{
+"id": "mcf:MyCareersFuture:9524d36963a235acf32e50f09f31262d",
+"company": "PEARLY LUSTRE PTE. LTD.",
+"title": "Jewellery Designer – Product & Visual Design",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.mycareersfuture.gov.sg/job/design/jewellery-designer-%E2%80%93-product-visual-design-pearly-lustre-9524d36963a235acf32e50f09f31262d",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3000-5000 /Monthly",
+"firstSeen": "2026-11-13"
 },
 {
 "id": "greenhouse:zipcolimited:4719148006",

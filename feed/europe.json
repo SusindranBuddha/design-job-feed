@@ -1,8 +1,56 @@
 {
-"generated": "2026-12-30T09:23:41Z",
+"generated": "2026-12-30T20:47:34Z",
 "region": "Europe",
-"count": 63,
+"count": 61,
 "jobs": [
+{
+"id": "greenhouse:ebury:5090651101",
+"company": "Ebury",
+"title": "Senior Product Designer - Onboarding & Activation",
+"location": "Valencia",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5090651101",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:ui-designer-ai-neobank-app-zurich-102529",
+"company": "Bjak",
+"title": "UI Designer - AI Neobank App",
+"location": "Switzerland",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.ch/jobs/companies/bjak/ui-designer-ai-neobank-app-zurich-102529",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:mobile-ui-designer-netherlands-450740",
+"company": "Bjak",
+"title": "Mobile UI Designer",
+"location": "Netherlands",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.nl/jobs/companies/bjak/mobile-ui-designer-netherlands-450740",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-netherlands-206955",
+"company": "Bjak",
+"title": "Product Designer (UI/UX)",
+"location": "Netherlands",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
 {
 "id": "arbeitnow:Arbeitnow:mobile-ui-designer-germany-303949",
 "company": "Bjak",
@@ -64,42 +112,6 @@
 "firstSeen": "2026-12-30"
 },
 {
-"id": "arbeitnow:Arbeitnow:ui-designer-ai-neobank-app-zurich-102529",
-"company": "Bjak",
-"title": "UI Designer - AI Neobank App",
-"location": "Switzerland",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.ch/jobs/companies/bjak/ui-designer-ai-neobank-app-zurich-102529",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:mobile-ui-designer-netherlands-450740",
-"company": "Bjak",
-"title": "Mobile UI Designer",
-"location": "Netherlands",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.nl/jobs/companies/bjak/mobile-ui-designer-netherlands-450740",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-netherlands-206955",
-"company": "Bjak",
-"title": "Product Designer (UI/UX)",
-"location": "Netherlands",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
 "id": "arbeitnow:Arbeitnow:principal-design-engineer-mechanical-equipment-80-100-zurich-81582",
 "company": "Climeworks",
 "title": "Principal Design Engineer - Mechanical Equipment (80-100%)",
@@ -120,6 +132,18 @@
 "posted": "2026-12-29",
 "url": "https://careers.hellofresh.com/global/en/job/8432971?gh_jid=8432971",
 "source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-ui-amsterdam-168300",
+"company": "Prosus",
+"title": "Senior Product Designer (UI)",
+"location": "Amsterdam",
+"remote": null,
+"posted": "2026-12-29",
+"url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-product-designer-ui-amsterdam-168300",
+"source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-29"
 },
@@ -148,18 +172,6 @@
 "firstSeen": "2026-12-29"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-product-designer-ui-amsterdam-168300",
-"company": "Prosus",
-"title": "Senior Product Designer (UI)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-29",
-"url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-product-designer-ui-amsterdam-168300",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-29"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-design-engineer-design-system-amsterdam-281121",
 "company": "Vinteden",
 "title": "Senior Design Engineer, Design System",
@@ -167,6 +179,18 @@
 "remote": null,
 "posted": "2026-12-29",
 "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-design-engineer-design-system-amsterdam-281121",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-29"
+},
+{
+"id": "arbeitnow:Arbeitnow:staff-product-designer-washington-459896",
+"company": "Samsara",
+"title": "Staff Product Designer",
+"location": "Washington, England, United Kingdom",
+"remote": null,
+"posted": "2026-12-29",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-product-designer-washington-459896",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-29"
@@ -191,42 +215,6 @@
 "remote": null,
 "posted": "2026-12-28",
 "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-28"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-analog-design-engineer-newbury-england-234948",
-"company": "Cirrus",
-"title": "Senior Analog Design Engineer",
-"location": "Newbury, England",
-"remote": null,
-"posted": "2026-12-28",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/senior-analog-design-engineer-newbury-england-234948",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-28"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-staff-analog-design-engineer-pc-edinburgh-scotland-229152",
-"company": "Cirrus",
-"title": "Senior / Staff Analog Design Engineer (PC)",
-"location": "Edinburgh, Scotland",
-"remote": null,
-"posted": "2026-12-28",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/senior-staff-analog-design-engineer-pc-edinburgh-scotland-229152",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-28"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-london-378919",
-"company": "sumup",
-"title": "Senior Product Designer",
-"location": "London",
-"remote": null,
-"posted": "2026-12-27",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/sumup/senior-product-designer-london-378919",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-28"
@@ -623,18 +611,6 @@
 "remote": null,
 "posted": "2026-12-21",
 "url": "https://stripe.com/jobs/search?gh_jid=7202630",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "greenhouse:ebury:5006120101",
-"company": "Ebury",
-"title": "Senior Product Designer - Onboarding & Activation",
-"location": "Valencia",
-"remote": null,
-"posted": "2026-12-18",
-"url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5006120101",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"

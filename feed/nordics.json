@@ -1,8 +1,32 @@
 {
-"generated": "2026-12-30T09:23:41Z",
+"generated": "2026-12-30T20:47:34Z",
 "region": "Nordics",
-"count": 40,
+"count": 42,
 "jobs": [
+{
+"id": "platsbanken:Platsbanken:31911650",
+"company": "Hykmann Global Business Solutions AB",
+"title": "Electronics Design Engineer (6 Positions) Industrial Control Systems",
+"location": "Stockholm",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31911650",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "platsbanken:Platsbanken:31911118",
+"company": "IKEA Supply Services (Sweden) AB",
+"title": "Requirement & Design Engineer",
+"location": "Älmhult",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31911118",
+"source": "Platsbanken",
+"region": "Nordics",
+"firstSeen": "2026-12-30"
+},
 {
 "id": "platsbanken:Platsbanken:31903474",
 "company": "Friday Väst AB",

@@ -1,8 +1,47 @@
 {
-"generated": "2026-12-29T21:14:28Z",
+"generated": "2026-12-30T09:23:41Z",
 "region": "APAC",
-"count": 65,
+"count": 67,
 "jobs": [
+{
+"id": "mcf:MyCareersFuture:fb02cb242d1b6bec48a3a6149851f3ea",
+"company": "HERDHR PRIVATE LIMITED",
+"title": "UX Designer (Experience Team)",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.mycareersfuture.gov.sg/job/design/ux-designer-herdhr-fb02cb242d1b6bec48a3a6149851f3ea",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 3000-4200 /Monthly",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "mcf:MyCareersFuture:7c2800f5061217d64d41d01fd478ac06",
+"company": "DCONSTRUCT PLUS PTE. LTD.",
+"title": "UI/UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.mycareersfuture.gov.sg/job/design/uiux-designer-dconstruct-plus-7c2800f5061217d64d41d01fd478ac06",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 5000-7000 /Monthly",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "mcf:MyCareersFuture:5d607581663f101625f332f8d73da1f8",
+"company": "SCIENTEC CONSULTING PTE. LTD.",
+"title": "UI/UX Designer",
+"location": "Singapore",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.mycareersfuture.gov.sg/job/information-technology/uiux-designer-scientec-consulting-5d607581663f101625f332f8d73da1f8",
+"source": "MyCareersFuture",
+"region": "APAC",
+"salary": "SGD 6000-9000 /Monthly",
+"firstSeen": "2026-12-30"
+},
 {
 "id": "mcf:MyCareersFuture:29f91d9b1b4a6756c6c26369a6001951",
 "company": "VIZZIO TECHNOLOGIES PTE. LTD.",
@@ -687,19 +726,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 7000-9000 /Monthly",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:80272f84a327fc7247247e439b977cac",
-"company": "CORNERSTONE GLOBAL PARTNERS PTE. LTD.",
-"title": "Product Manager - Digital Design System",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-manager-digital-design-system-cornerstone-global-partners-80272f84a327fc7247247e439b977cac",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 5500-6500 /Monthly",
 "firstSeen": "2026-12-01"
 },
 {

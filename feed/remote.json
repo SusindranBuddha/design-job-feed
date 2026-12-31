@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-30T20:47:34Z",
+"generated": "2026-12-31T09:29:02Z",
 "region": "Remote",
-"count": 187,
+"count": 190,
 "jobs": [
+{
+"id": "jobicy:Jobicy:173714",
+"company": "Ashby",
+"title": "Staff Design Engineer - UK",
+"location": "UK",
+"remote": "remote",
+"posted": "2026-12-31",
+"url": "https://jobicy.com/jobs/173714-staff-design-engineer-uk-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "jobicy:Jobicy:173711",
+"company": "Ashby",
+"title": "Staff Design Engineer - EU",
+"location": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland",
+"remote": "remote",
+"posted": "2026-12-31",
+"url": "https://jobicy.com/jobs/173711-staff-design-engineer-eu-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/federato/jobs/principal-product-designer-8500379454",
+"company": "Federato",
+"title": "Principal Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/federato/jobs/principal-product-designer-8500379454?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
 {
 "id": "jobicy:Jobicy:173495",
 "company": "CookUnity",
@@ -940,18 +976,6 @@
 "firstSeen": "2026-12-02"
 },
 {
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
-"company": "MetaMask",
-"title": "Product Designer, Money",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-12-02"
-},
-{
 "id": "greenhouse:consensys:8397772",
 "company": "Consensys",
 "title": "Product Designer, Money",
@@ -1024,6 +1048,18 @@
 "firstSeen": "2026-11-27"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/savi-security-inc/jobs/product-designer",
+"company": "Savi Security, Inc.",
+"title": "Product Designer",
+"location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, D",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/savi-security-inc/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-27"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/givelify/jobs/lead-product-designer",
 "company": "Givelify",
 "title": "Lead Product Designer",
@@ -1055,18 +1091,6 @@
 "remote": "remote",
 "posted": "2026-12-12",
 "url": "https://himalayas.app/companies/techopx/jobs/product-designer-mobile-commerce?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-25"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences",
-"company": "Instacart",
-"title": "Product Designer II (L4) - Ads Experiences",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-25",
-"url": "https://himalayas.app/companies/instacart/jobs/product-designer-ii-l4-ads-experiences?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-25"
@@ -1163,6 +1187,18 @@
 "remote": "remote",
 "posted": "2026-12-07",
 "url": "https://himalayas.app/companies/reflex-media-inc/jobs/ui-ux-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-21"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/flex/jobs/staff-product-designer-contract",
+"company": "Flex",
+"title": "Staff Product Designer (Contract)",
+"location": "Argentina, Australia, Bolivia, Brazil, Canada, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Paraguay, Peru, Suriname, United St",
+"remote": "remote",
+"posted": "2026-11-28",
+"url": "https://himalayas.app/companies/flex/jobs/staff-product-designer-contract?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-21"

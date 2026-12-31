@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-30T20:47:34Z",
+"generated": "2026-12-31T09:29:02Z",
 "region": "Europe",
 "count": 61,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-staff-product-designer-363176",
+"company": "tide",
+"title": "Senior Staff Product Designer",
+"location": "",
+"remote": null,
+"posted": "2026-12-31",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-staff-product-designer-363176",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "arbeitnow:Arbeitnow:design-system-manager-consultante-paris-276761",
+"company": "Thiga",
+"title": "Design System Manager - Consultant.e",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.fr/jobs/companies/thiga/design-system-manager-consultante-paris-276761",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "arbeitnow:Arbeitnow:junior-quantum-design-engineer-delft-101588",
+"company": "Quantware",
+"title": "Junior Quantum Design Engineer",
+"location": "Delft",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.nl/jobs/companies/quantware/junior-quantum-design-engineer-delft-101588",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-31"
+},
 {
 "id": "greenhouse:ebury:5090651101",
 "company": "Ebury",
@@ -23,30 +59,6 @@
 "remote": null,
 "posted": "2026-12-30",
 "url": "https://www.arbeitnow.ch/jobs/companies/bjak/ui-designer-ai-neobank-app-zurich-102529",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:mobile-ui-designer-netherlands-450740",
-"company": "Bjak",
-"title": "Mobile UI Designer",
-"location": "Netherlands",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.nl/jobs/companies/bjak/mobile-ui-designer-netherlands-450740",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-netherlands-206955",
-"company": "Bjak",
-"title": "Product Designer (UI/UX)",
-"location": "Netherlands",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-30"
@@ -83,6 +95,30 @@
 "remote": null,
 "posted": "2026-12-30",
 "url": "https://www.arbeitnow.com/jobs/companies/bjak/ui-designer-ai-neobank-app-germany-102375",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:mobile-ui-designer-netherlands-450740",
+"company": "Bjak",
+"title": "Mobile UI Designer",
+"location": "Netherlands",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.nl/jobs/companies/bjak/mobile-ui-designer-netherlands-450740",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-30"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-netherlands-206955",
+"company": "Bjak",
+"title": "Product Designer (UI/UX)",
+"location": "Netherlands",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-30"
@@ -184,30 +220,6 @@
 "firstSeen": "2026-12-29"
 },
 {
-"id": "arbeitnow:Arbeitnow:staff-product-designer-washington-459896",
-"company": "Samsara",
-"title": "Staff Product Designer",
-"location": "Washington, England, United Kingdom",
-"remote": null,
-"posted": "2026-12-29",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-product-designer-washington-459896",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:founding-ui-ux-artist-unannounced-game-london-121345",
-"company": "Supercell",
-"title": "Founding UI/UX Artist, Unannounced Game",
-"location": "London",
-"remote": null,
-"posted": "2026-12-29",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/founding-ui-ux-artist-unannounced-game-london-121345",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-29"
-},
-{
 "id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
 "company": "Finom",
 "title": "Senior Product Designer (Remote in Europe)",
@@ -263,18 +275,6 @@
 "remote": null,
 "posted": "2026-12-25",
 "url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:aerospace-technical-designer-auch-418560",
-"company": "OnTarget Communications",
-"title": "Aerospace Technical Designer",
-"location": "Auch, Occitanie, France",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-25"

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-31T09:29:02Z",
+"generated": "2026-12-31T20:56:20Z",
 "region": "APAC",
-"count": 72,
+"count": 70,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a27dab51c1cc55f8c825a10dd50c4fce",
@@ -261,19 +261,6 @@
 "source": "MyCareersFuture",
 "region": "APAC",
 "salary": "SGD 6000-8000 /Monthly",
-"firstSeen": "2026-12-17"
-},
-{
-"id": "mcf:MyCareersFuture:4eb50efff0d506b65fdfb8ea22494551",
-"company": "HP R&D SINGAPORE PTE. LTD.",
-"title": "User Experience Designer, Intelligent Experiences",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-17",
-"url": "https://www.mycareersfuture.gov.sg/job/design/user-experience-designer-intelligent-experiences-hp-rd-singapore-4eb50efff0d506b65fdfb8ea22494551",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4000-8000 /Monthly",
 "firstSeen": "2026-12-17"
 },
 {
@@ -765,19 +752,6 @@
 "url": "https://jobs.ashbyhq.com/airwallex/876be0a8-7dfc-4498-a0a2-514e367ca574",
 "source": "ashby",
 "region": "APAC",
-"firstSeen": "2026-12-01"
-},
-{
-"id": "mcf:MyCareersFuture:69d4fbdb22a3e39825d12a0cbc406c3b",
-"company": "OPTIMUM SOLUTIONS (SINGAPORE) PTE LTD",
-"title": "Product Designer (UX/UI)",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-01",
-"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-optimum-solutions-69d4fbdb22a3e39825d12a0cbc406c3b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 7000-9000 /Monthly",
 "firstSeen": "2026-12-01"
 },
 {

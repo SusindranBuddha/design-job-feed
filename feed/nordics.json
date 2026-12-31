@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-31T09:29:02Z",
+"generated": "2026-12-31T20:56:20Z",
 "region": "Nordics",
-"count": 43,
+"count": 42,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31911650",
@@ -386,19 +386,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-11-04"
-},
-{
-"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"company": "Unity",
-"title": "Product Designer, 2D",
-"location": "Singapore",
-"remote": null,
-"posted": null,
-"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
-"source": "workday",
-"region": "Nordics",
-"postedText": "Posted 30+ Days Ago",
-"firstSeen": "2026-11-02"
 },
 {
 "id": "platsbanken:Platsbanken:31665534",

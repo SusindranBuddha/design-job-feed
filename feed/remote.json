@@ -1,8 +1,20 @@
 {
-"generated": "2026-12-31T09:29:02Z",
+"generated": "2026-12-31T20:56:20Z",
 "region": "Remote",
 "count": 190,
 "jobs": [
+{
+"id": "jobicy:Jobicy:173787",
+"company": "Enode",
+"title": "Senior Design Engineer",
+"location": "Europe",
+"remote": "remote",
+"posted": "2026-12-31",
+"url": "https://jobicy.com/jobs/173787-senior-design-engineer-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
 {
 "id": "jobicy:Jobicy:173714",
 "company": "Ashby",
@@ -24,6 +36,30 @@
 "posted": "2026-12-31",
 "url": "https://jobicy.com/jobs/173711-staff-design-engineer-eu-2",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "remoteok:Remote OK:1139595",
+"company": "Mind Computing",
+"title": "UI/UX Designer (Remote Opportunity)",
+"location": "US Only",
+"remote": "remote",
+"posted": "2026-12-30",
+"url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
+"source": "Remote OK",
+"region": "Remote",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/medvidi/jobs/staff-product-designer-ai-track",
+"company": "MEDvidi",
+"title": "Staff Product Designer (AI Track)",
+"location": "Poland",
+"remote": "remote",
+"posted": "2026-12-12",
+"url": "https://himalayas.app/companies/medvidi/jobs/staff-product-designer-ai-track?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-31"
 },
@@ -196,18 +232,6 @@
 "firstSeen": "2026-12-29"
 },
 {
-"id": "jobicy:Jobicy:172467",
-"company": "The New York Times",
-"title": "Designer (Temporary)",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-28",
-"url": "https://jobicy.com/jobs/172467-designer-temporary",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-28"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/asite/jobs/senior-product-designer-ux-ui",
 "company": "Asite",
 "title": "Senior Product Designer (UX & UI)",
@@ -230,18 +254,6 @@
 "source": "We Work Remotely",
 "region": "Remote",
 "firstSeen": "2026-12-25"
-},
-{
-"id": "ashby:clera:646d278f-1a5a-4e16-8d0a-81caff4585a8",
-"company": "Clera",
-"title": "Member of Technical Staff, Design Engineer",
-"location": "New York",
-"remote": "Remote",
-"posted": "2026-12-24",
-"url": "https://jobs.ashbyhq.com/Clera/646d278f-1a5a-4e16-8d0a-81caff4585a8",
-"source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-24"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/prelim/jobs/product-designer-6721536875",
@@ -1475,18 +1487,6 @@
 "remote": "remote",
 "posted": "2026-11-20",
 "url": "https://himalayas.app/companies/boardroom-appointments/jobs/senior-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/highlevel/jobs/lead-product-designer",
-"company": "HighLevel",
-"title": "Lead Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/highlevel/jobs/lead-product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-01"

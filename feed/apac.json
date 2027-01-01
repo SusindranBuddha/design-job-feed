@@ -1,7 +1,7 @@
 {
-"generated": "2027-01-01T09:49:29Z",
+"generated": "2027-01-01T21:21:14Z",
 "region": "APAC",
-"count": 70,
+"count": 68,
 "jobs": [
 {
 "id": "mcf:MyCareersFuture:a27dab51c1cc55f8c825a10dd50c4fce",
@@ -703,32 +703,6 @@
 "region": "APAC",
 "salary": "SGD 6500-9000 /Monthly",
 "firstSeen": "2026-12-03"
-},
-{
-"id": "mcf:MyCareersFuture:296194ae694f75b5e78c03a5c23a3b8b",
-"company": "TALENOX PTE. LTD.",
-"title": "Product Designer (UI/UX) - Full Time",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://www.mycareersfuture.gov.sg/job/design/product-designer-full-time-talenox-296194ae694f75b5e78c03a5c23a3b8b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4000-7000 /Monthly",
-"firstSeen": "2026-12-02"
-},
-{
-"id": "mcf:MyCareersFuture:49459a6e4fabfe79241b7ce4a854956b",
-"company": "TALENTSIS PTE. LTD.",
-"title": "UI/UX Engineer",
-"location": "Singapore",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://www.mycareersfuture.gov.sg/job/engineering/uiux-engineer-talentsis-49459a6e4fabfe79241b7ce4a854956b",
-"source": "MyCareersFuture",
-"region": "APAC",
-"salary": "SGD 4500-6500 /Monthly",
-"firstSeen": "2026-12-02"
 },
 {
 "id": "ashby:airwallex:9e3fe3e8-0300-4b82-b351-a2620f294b74",

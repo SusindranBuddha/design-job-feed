@@ -1,8 +1,56 @@
 {
-"generated": "2027-01-01T09:49:29Z",
+"generated": "2027-01-01T21:21:14Z",
 "region": "Europe",
-"count": 61,
+"count": 59,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-251806",
+"company": "NDI - Neue Deutsche Infrastruktur GmbH",
+"title": "Senior Product Designer (m/w/d)",
+"location": "Berlin",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-251806",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
+"company": "AIOS (YC W20/S21)",
+"title": "Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)",
+"location": "Remote (EU)",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.com/jobs/companies/aios-yc-w20s21/web-designer-at-aios-remote-100k-200k-yr-including-equity-berlin-169068",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:principal-designer-london-273425",
+"company": "Faculty",
+"title": "Principal Designer",
+"location": "London",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/principal-designer-london-273425",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-parisfrance-321472",
+"company": "Didomi",
+"title": "Senior Product Designer",
+"location": "Paris,France",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-product-designer-london-174579",
 "company": "Duffel",
@@ -23,18 +71,6 @@
 "remote": null,
 "posted": "2027-01-01",
 "url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-designer-london-46780",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2027-01-01"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-parisfrance-321472",
-"company": "Didomi",
-"title": "Senior Product Designer",
-"location": "Paris,France",
-"remote": null,
-"posted": "2027-01-01",
-"url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2027-01-01"
@@ -208,42 +244,6 @@
 "firstSeen": "2026-12-29"
 },
 {
-"id": "arbeitnow:Arbeitnow:ux-ui-designer-gilching-95141",
-"company": "Quantum-Systems GmbH",
-"title": "UX/UI Designer (m/f/d)",
-"location": "Gilching, Bayern, Germany",
-"remote": null,
-"posted": "2026-12-29",
-"url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/ux-ui-designer-gilching-95141",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
-"company": "metaVentis GmbH",
-"title": "Senior UX-Expert:in mit Perspektive auf Mitunternehmertum und KI-Transformation",
-"location": "Berlin",
-"remote": "remote",
-"posted": "2026-12-29",
-"url": "https://www.arbeitnow.com/jobs/companies/metaventis-gmbh/senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-product-designer-remote-in-europe-amsterdam-462554",
-"company": "Finom",
-"title": "Senior Product Designer (Remote in Europe)",
-"location": "Amsterdam",
-"remote": null,
-"posted": "2026-12-28",
-"url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-462554",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-28"
-},
-{
 "id": "arbeitnow:Arbeitnow:pcb-design-engineer-80-100-ruthi-249400",
 "company": "Veratron AG",
 "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
@@ -254,30 +254,6 @@
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-26"
-},
-{
-"id": "arbeitnow:Arbeitnow:grafik-editorial-designer-in-80-100-st-gallen-161653",
-"company": "Complemedia AG",
-"title": "Grafik- & Editorial Designer/in (80–100 %)",
-"location": "St. Gallen",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/grafik-editorial-designer-in-80-100-st-gallen-161653",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
-},
-{
-"id": "arbeitnow:Arbeitnow:senior-ux-designer-amsterdam-25339",
-"company": "Studytube",
-"title": "Senior UX Designer",
-"location": "Amsterdam, Noord-Holland, Nederland",
-"remote": null,
-"posted": "2026-12-25",
-"url": "https://www.arbeitnow.nl/jobs/companies/studytube/senior-ux-designer-amsterdam-25339",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-25"
 },
 {
 "id": "greenhouse:intercom:8509526",
@@ -465,7 +441,7 @@
 "title": "Senior Product Designer",
 "location": "Bengaluru",
 "remote": null,
-"posted": "2026-12-21",
+"posted": "2027-01-01",
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
 "source": "greenhouse",
 "region": "Europe",

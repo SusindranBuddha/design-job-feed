@@ -1,8 +1,44 @@
 {
-"generated": "2027-01-01T09:49:29Z",
+"generated": "2027-01-01T21:21:14Z",
 "region": "Remote",
-"count": 191,
+"count": 190,
 "jobs": [
+{
+"id": "ashby:clera:4f6bd795-38df-489c-8a10-2fd683a256b3",
+"company": "Clera",
+"title": "Member of Technical Staff, Design Engineer",
+"location": "New York",
+"remote": "Remote",
+"posted": "2027-01-01",
+"url": "https://jobs.ashbyhq.com/Clera/4f6bd795-38df-489c-8a10-2fd683a256b3",
+"source": "ashby",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "jobicy:Jobicy:174352",
+"company": "Ashby",
+"title": "Staff Design Engineer - Americas",
+"location": "USA",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://jobicy.com/jobs/174352-staff-design-engineer-americas-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "jobicy:Jobicy:174157",
+"company": "Consensys",
+"title": "Product Designer, Money",
+"location": "EMEA, LATAM, Canada, USA",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://jobicy.com/jobs/174157-product-designer-money-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
 {
 "id": "jobicy:Jobicy:174078",
 "company": "Fresh Prints",
@@ -16,18 +52,6 @@
 "firstSeen": "2027-01-01"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/mjv-innovation/jobs/product-designer",
-"company": "MJV INNOVATION",
-"title": "Product Designer",
-"location": "Brazil",
-"remote": "remote",
-"posted": "2027-01-01",
-"url": "https://himalayas.app/companies/mjv-innovation/jobs/product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2027-01-01"
-},
-{
 "id": "jobicy:Jobicy:174042",
 "company": "Findem",
 "title": "Senior UX Designer (Contractor)",
@@ -36,6 +60,42 @@
 "posted": "2026-12-31",
 "url": "https://jobicy.com/jobs/174042-senior-ux-designer-contractor-2",
 "source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "remoteok:Remote OK:1139618",
+"company": "Super Dispatch",
+"title": "Senior Product Designer",
+"location": "Europe",
+"remote": "remote",
+"posted": "2026-12-31",
+"url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+"source": "Remote OK",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/skio/jobs/product-designer",
+"company": "Skio",
+"title": "Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2026-12-16",
+"url": "https://himalayas.app/companies/skio/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/hire-overseas/jobs/senior-product-designer-pcs947",
+"company": "Hire Overseas",
+"title": "Senior Product Designer (PCS947)",
+"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
+"remote": "remote",
+"posted": "2026-11-19",
+"url": "https://himalayas.app/companies/hire-overseas/jobs/senior-product-designer-pcs947?utm_source=api",
+"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2027-01-01"
 },
@@ -180,30 +240,6 @@
 "posted": "2026-12-29",
 "url": "https://jobs.ashbyhq.com/Clera/d01eaa8c-b85c-4685-bdf8-8322f410fab8",
 "source": "ashby",
-"region": "Remote",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "jobicy:Jobicy:173139",
-"company": "Docplanner",
-"title": "Senior Product Designer (100% Remote within Spain)",
-"location": "Spain",
-"remote": "remote",
-"posted": "2026-12-29",
-"url": "https://jobicy.com/jobs/173139-senior-product-designer-100-remote-within-spain",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "jobicy:Jobicy:172960",
-"company": "Nivoda",
-"title": "Staff product designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-29",
-"url": "https://jobicy.com/jobs/172960-staff-product-designer",
-"source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-29"
 },
@@ -974,30 +1010,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-12-04"
-},
-{
-"id": "wwr:We Work Remotely:https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai",
-"company": "Pinterest",
-"title": "Sr. Product Designer - Measurement, Data, & AI",
-"location": "Anywhere in the World",
-"remote": "remote",
-"posted": "2026-12-02",
-"url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-designer-measurement-data-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-"source": "We Work Remotely",
-"region": "Remote",
-"firstSeen": "2026-12-03"
-},
-{
-"id": "remoteok:Remote OK:1138411",
-"company": "Luxury Presence",
-"title": "Staff Product Designer, Design Systems",
-"location": "US Only",
-"remote": "remote",
-"posted": "2026-12-01",
-"url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
-"source": "Remote OK",
-"region": "Remote",
-"firstSeen": "2026-12-03"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/c9-staff/jobs/ui-ux-web-designer",
@@ -1816,18 +1828,6 @@
 "firstSeen": "2026-10-18"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/virtualitics/jobs/sr-product-designer",
-"company": "Virtualitics",
-"title": "Sr Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/virtualitics/jobs/sr-product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-18"
-},
-{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/questronix-corporation/jobs/ui-ux-designer",
 "company": "Questronix Corporation",
 "title": "UI/UX Designer",
@@ -2087,18 +2087,6 @@
 "remote": "remote",
 "posted": "2026-11-21",
 "url": "https://himalayas.app/companies/pavago/jobs/product-designer-ux-ui-design-systems-4068753111?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-10-17"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/stripe/jobs/senior-staff-product-designer-risk",
-"company": "Stripe",
-"title": "Senior Staff Product Designer, Risk",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/stripe/jobs/senior-staff-product-designer-risk?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-10-17"

@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-31T20:56:20Z",
+"generated": "2027-01-01T09:49:29Z",
 "region": "Nordics",
-"count": 42,
+"count": 41,
 "jobs": [
 {
 "id": "platsbanken:Platsbanken:31911650",
@@ -386,18 +386,6 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-11-04"
-},
-{
-"id": "platsbanken:Platsbanken:31665534",
-"company": "Q Innovations Sweden AB",
-"title": "FOUNDING PRODUCT DESIGNER",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-10-30",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31665534",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-10-30"
 },
 {
 "id": "greenhouse:oura:4472112009",

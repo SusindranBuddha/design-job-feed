@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-31T20:56:20Z",
+"generated": "2027-01-01T09:49:29Z",
 "region": "Remote",
-"count": 190,
+"count": 191,
 "jobs": [
+{
+"id": "jobicy:Jobicy:174078",
+"company": "Fresh Prints",
+"title": "Apparel Designer (Tech Packs)",
+"location": "Philippines",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/mjv-innovation/jobs/product-designer",
+"company": "MJV INNOVATION",
+"title": "Product Designer",
+"location": "Brazil",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://himalayas.app/companies/mjv-innovation/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "jobicy:Jobicy:174042",
+"company": "Findem",
+"title": "Senior UX Designer (Contractor)",
+"location": "USA",
+"remote": "remote",
+"posted": "2026-12-31",
+"url": "https://jobicy.com/jobs/174042-senior-ux-designer-contractor-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-01"
+},
 {
 "id": "jobicy:Jobicy:173787",
 "company": "Enode",
@@ -167,18 +203,6 @@
 "remote": "remote",
 "posted": "2026-12-29",
 "url": "https://jobicy.com/jobs/172960-staff-product-designer",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-29"
-},
-{
-"id": "jobicy:Jobicy:172817",
-"company": "Binance",
-"title": "Product Designer",
-"location": "Singapore",
-"remote": "remote",
-"posted": "2026-12-28",
-"url": "https://jobicy.com/jobs/172817-product-designer",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-29"
@@ -1418,18 +1442,6 @@
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-04"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or",
-"company": "SUNOTEC EOOD",
-"title": "Senior Electrical Design Engineer - Renewable Energy Systems (Remote, Hybrid or",
-"location": "Bulgaria",
-"remote": "remote",
-"posted": "2026-11-29",
-"url": "https://himalayas.app/companies/sunotec-eood/jobs/senior-electrical-design-engineer-renewable-energy-systems-remote-hybrid-or?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-02"
 },
 {
 "id": "himalayas:Himalayas:https://himalayas.app/companies/selection-book/jobs/ux-ui-designer-semi-senior",

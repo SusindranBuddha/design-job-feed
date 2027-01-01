@@ -1,42 +1,78 @@
 {
-"generated": "2026-12-31T20:56:20Z",
-"count": 3,
+"generated": "2027-01-01T09:49:29Z",
+"count": 6,
 "jobs": [
 {
-"id": "jobicy:Jobicy:173787",
-"company": "Enode",
-"title": "Senior Design Engineer",
-"location": "Europe",
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-174579",
+"company": "Duffel",
+"title": "Senior Product Designer",
+"location": "London, United Kingdom",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/duffel/senior-product-designer-london-174579",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-46780",
+"company": "9Fin",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-designer-london-46780",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-parisfrance-321472",
+"company": "Didomi",
+"title": "Senior Product Designer",
+"location": "Paris,France",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "jobicy:Jobicy:174078",
+"company": "Fresh Prints",
+"title": "Apparel Designer (Tech Packs)",
+"location": "Philippines",
 "remote": "remote",
-"posted": "2026-12-31",
-"url": "https://jobicy.com/jobs/173787-senior-design-engineer-2",
+"posted": "2027-01-01",
+"url": "https://jobicy.com/jobs/174078-apparel-designer-tech-packs",
 "source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-12-31"
+"firstSeen": "2027-01-01"
 },
 {
-"id": "remoteok:Remote OK:1139595",
-"company": "Mind Computing",
-"title": "UI/UX Designer (Remote Opportunity)",
-"location": "US Only",
+"id": "jobicy:Jobicy:174042",
+"company": "Findem",
+"title": "Senior UX Designer (Contractor)",
+"location": "USA",
 "remote": "remote",
-"posted": "2026-12-30",
-"url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595",
-"source": "Remote OK",
+"posted": "2026-12-31",
+"url": "https://jobicy.com/jobs/174042-senior-ux-designer-contractor-2",
+"source": "Jobicy",
 "region": "Remote",
-"firstSeen": "2026-12-31"
+"firstSeen": "2027-01-01"
 },
 {
-"id": "himalayas:Himalayas:https://himalayas.app/companies/medvidi/jobs/staff-product-designer-ai-track",
-"company": "MEDvidi",
-"title": "Staff Product Designer (AI Track)",
-"location": "Poland",
+"id": "himalayas:Himalayas:https://himalayas.app/companies/mjv-innovation/jobs/product-designer",
+"company": "MJV INNOVATION",
+"title": "Product Designer",
+"location": "Brazil",
 "remote": "remote",
-"posted": "2026-12-12",
-"url": "https://himalayas.app/companies/medvidi/jobs/staff-product-designer-ai-track?utm_source=api",
+"posted": "2027-01-01",
+"url": "https://himalayas.app/companies/mjv-innovation/jobs/product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
-"firstSeen": "2026-12-31"
+"firstSeen": "2027-01-01"
 }
 ]
 }

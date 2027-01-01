@@ -1,8 +1,44 @@
 {
-"generated": "2026-12-31T20:56:20Z",
+"generated": "2027-01-01T09:49:29Z",
 "region": "Europe",
-"count": 58,
+"count": 61,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-174579",
+"company": "Duffel",
+"title": "Senior Product Designer",
+"location": "London, United Kingdom",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/duffel/senior-product-designer-london-174579",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-london-46780",
+"company": "9Fin",
+"title": "Senior Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/9fin/senior-product-designer-london-46780",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-parisfrance-321472",
+"company": "Didomi",
+"title": "Senior Product Designer",
+"location": "Paris,France",
+"remote": null,
+"posted": "2027-01-01",
+"url": "https://www.arbeitnow.fr/jobs/companies/didomi/senior-product-designer-parisfrance-321472",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-01"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-staff-product-designer-363176",
 "company": "tide",
@@ -16,18 +52,6 @@
 "firstSeen": "2026-12-31"
 },
 {
-"id": "arbeitnow:Arbeitnow:design-system-manager-consultante-paris-276761",
-"company": "Thiga",
-"title": "Design System Manager - Consultant.e",
-"location": "Paris",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.fr/jobs/companies/thiga/design-system-manager-consultante-paris-276761",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-31"
-},
-{
 "id": "arbeitnow:Arbeitnow:junior-quantum-design-engineer-delft-101588",
 "company": "Quantware",
 "title": "Junior Quantum Design Engineer",
@@ -35,6 +59,18 @@
 "remote": null,
 "posted": "2026-12-30",
 "url": "https://www.arbeitnow.nl/jobs/companies/quantware/junior-quantum-design-engineer-delft-101588",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2026-12-31"
+},
+{
+"id": "arbeitnow:Arbeitnow:design-system-manager-consultante-paris-276761",
+"company": "Thiga",
+"title": "Design System Manager - Consultant.e",
+"location": "Paris",
+"remote": null,
+"posted": "2026-12-30",
+"url": "https://www.arbeitnow.fr/jobs/companies/thiga/design-system-manager-consultante-paris-276761",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-31"

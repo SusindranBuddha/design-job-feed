@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-31T20:56:20Z",
+"generated": "2027-01-01T09:49:29Z",
 "region": "Netherlands",
-"count": 10,
+"count": 9,
 "jobs": [
 {
 "id": "greenhouse:bolcomen:8996868002",
@@ -98,18 +98,6 @@
 "source": "teamtailor",
 "region": "Netherlands",
 "firstSeen": "2026-11-13"
-},
-{
-"id": "greenhouse:elastic:8301334",
-"company": "Elastic",
-"title": "Software Engineering Manager - Global UX - Applications - Platform",
-"location": "Greece; Portugal; Spain",
-"remote": null,
-"posted": "2026-12-22",
-"url": "https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334",
-"source": "greenhouse",
-"region": "Netherlands",
-"firstSeen": "2026-10-24"
 },
 {
 "id": "ashby:lightspeedhq:5b8ef427-872c-4012-a68f-7eb8a7907c43",

@@ -1,8 +1,56 @@
 {
-"generated": "2027-01-01T21:21:14Z",
+"generated": "2027-01-02T09:12:27Z",
 "region": "Remote",
-"count": 190,
+"count": 191,
 "jobs": [
+{
+"id": "jobicy:Jobicy:174448",
+"company": "Carrot",
+"title": "Product Design Lead",
+"location": "Anywhere",
+"remote": "remote",
+"posted": "2027-01-02",
+"url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "jobicy:Jobicy:174434",
+"company": "Apptronik",
+"title": "Senior PCBA Design Engineer",
+"location": "USA",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://jobicy.com/jobs/174434-senior-pcba-design-engineer",
+"source": "Jobicy",
+"region": "Remote",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/stripe/jobs/senior-staff-product-designer-risk",
+"company": "Stripe",
+"title": "Senior Staff Product Designer, Risk",
+"location": "United States",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://himalayas.app/companies/stripe/jobs/senior-staff-product-designer-risk?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "himalayas:Himalayas:https://himalayas.app/companies/virtualitics/jobs/sr-product-designer",
+"company": "Virtualitics",
+"title": "Sr Product Designer",
+"location": "United States",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://himalayas.app/companies/virtualitics/jobs/sr-product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2027-01-02"
+},
 {
 "id": "ashby:clera:4f6bd795-38df-489c-8a10-2fd683a256b3",
 "company": "Clera",
@@ -72,30 +120,6 @@
 "posted": "2026-12-31",
 "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
 "source": "Remote OK",
-"region": "Remote",
-"firstSeen": "2027-01-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/skio/jobs/product-designer",
-"company": "Skio",
-"title": "Product Designer",
-"location": "United States",
-"remote": "remote",
-"posted": "2026-12-16",
-"url": "https://himalayas.app/companies/skio/jobs/product-designer?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2027-01-01"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/hire-overseas/jobs/senior-product-designer-pcs947",
-"company": "Hire Overseas",
-"title": "Senior Product Designer (PCS947)",
-"location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, C",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/hire-overseas/jobs/senior-product-designer-pcs947?utm_source=api",
-"source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2027-01-01"
 },
@@ -179,18 +203,6 @@
 "remote": "remote",
 "posted": "2026-12-30",
 "url": "https://jobicy.com/jobs/173495-senior-designer-horizons-creators",
-"source": "Jobicy",
-"region": "Remote",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "jobicy:Jobicy:173235",
-"company": "Novel",
-"title": "Product Designer",
-"location": "USA",
-"remote": "remote",
-"posted": "2026-12-29",
-"url": "https://jobicy.com/jobs/173235-product-designer-2",
 "source": "Jobicy",
 "region": "Remote",
 "firstSeen": "2026-12-30"
@@ -1084,6 +1096,18 @@
 "firstSeen": "2026-11-30"
 },
 {
+"id": "himalayas:Himalayas:https://himalayas.app/companies/savi-security-inc/jobs/product-designer",
+"company": "Savi Security, Inc.",
+"title": "Product Designer",
+"location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, D",
+"remote": "remote",
+"posted": "2027-01-01",
+"url": "https://himalayas.app/companies/savi-security-inc/jobs/product-designer?utm_source=api",
+"source": "Himalayas",
+"region": "Remote",
+"firstSeen": "2026-11-27"
+},
+{
 "id": "himalayas:Himalayas:https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine",
 "company": "Ehvert Engineering Inc.",
 "title": "ICT Designer (Ukraine)",
@@ -1091,18 +1115,6 @@
 "remote": "remote",
 "posted": "2026-11-26",
 "url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/ict-designer-ukraine?utm_source=api",
-"source": "Himalayas",
-"region": "Remote",
-"firstSeen": "2026-11-27"
-},
-{
-"id": "himalayas:Himalayas:https://himalayas.app/companies/savi-security-inc/jobs/product-designer",
-"company": "Savi Security, Inc.",
-"title": "Product Designer",
-"location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, D",
-"remote": "remote",
-"posted": "2026-11-19",
-"url": "https://himalayas.app/companies/savi-security-inc/jobs/product-designer?utm_source=api",
 "source": "Himalayas",
 "region": "Remote",
 "firstSeen": "2026-11-27"

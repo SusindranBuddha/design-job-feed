@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T21:21:14Z",
+"generated": "2027-01-02T09:12:27Z",
 "region": "Nordics",
 "count": 41,
 "jobs": [
@@ -304,18 +304,6 @@
 "firstSeen": "2026-12-07"
 },
 {
-"id": "platsbanken:Platsbanken:31808037",
-"company": "NXT Interim AB",
-"title": "UX Designer | Solna",
-"location": "Stockholm",
-"remote": null,
-"posted": "2026-12-02",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31808037",
-"source": "Platsbanken",
-"region": "Nordics",
-"firstSeen": "2026-12-03"
-},
-{
 "id": "ashby:legora:74caf8aa-f849-4edf-b5b0-fce1bc82a2ba",
 "company": "Legora",
 "title": "Staff Product Designer",
@@ -386,6 +374,19 @@
 "source": "greenhouse",
 "region": "Nordics",
 "firstSeen": "2026-11-04"
+},
+{
+"id": "workday:unitytech:/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"company": "Unity",
+"title": "Product Designer, 2D",
+"location": "Singapore",
+"remote": null,
+"posted": null,
+"url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Singapore/XMLNAME--Req----Product-Designer--2D_JOBREQ-2616662",
+"source": "workday",
+"region": "Nordics",
+"postedText": "Posted 30+ Days Ago",
+"firstSeen": "2026-11-02"
 },
 {
 "id": "greenhouse:oura:4472112009",

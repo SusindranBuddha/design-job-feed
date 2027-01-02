@@ -1,8 +1,56 @@
 {
-"generated": "2027-01-01T21:21:14Z",
+"generated": "2027-01-02T09:12:27Z",
 "region": "Europe",
 "count": 59,
 "jobs": [
+{
+"id": "arbeitnow:Arbeitnow:senior-product-designer-ai-healthtech-berlin-364022",
+"company": "Voize",
+"title": "Senior Product Designer (m/f/d) - AI healthtech",
+"location": "Berlin",
+"remote": null,
+"posted": "2027-01-02",
+"url": "https://www.arbeitnow.com/jobs/companies/voize/senior-product-designer-ai-healthtech-berlin-364022",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "arbeitnow:Arbeitnow:product-designer-london-50548",
+"company": "Letly",
+"title": "Product Designer",
+"location": "London",
+"remote": null,
+"posted": "2027-01-02",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/letly/product-designer-london-50548",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "arbeitnow:Arbeitnow:design-system-lead-bristol-292045",
+"company": "Kaluza",
+"title": "Design System Lead",
+"location": "Bristol, UK",
+"remote": null,
+"posted": "2027-01-02",
+"url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/design-system-lead-bristol-292045",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-02"
+},
+{
+"id": "arbeitnow:Arbeitnow:lead-designer-paris-232285",
+"company": "Kaluza",
+"title": "Lead Designer",
+"location": "Paris, France",
+"remote": null,
+"posted": "2027-01-02",
+"url": "https://www.arbeitnow.fr/jobs/companies/kaluza/lead-designer-paris-232285",
+"source": "Arbeitnow",
+"region": "Europe",
+"firstSeen": "2027-01-02"
+},
 {
 "id": "arbeitnow:Arbeitnow:senior-product-designer-berlin-251806",
 "company": "NDI - Neue Deutsche Infrastruktur GmbH",
@@ -76,18 +124,6 @@
 "firstSeen": "2027-01-01"
 },
 {
-"id": "arbeitnow:Arbeitnow:senior-staff-product-designer-363176",
-"company": "tide",
-"title": "Senior Staff Product Designer",
-"location": "",
-"remote": null,
-"posted": "2026-12-31",
-"url": "https://www.arbeitnow.co.uk/jobs/companies/tide/senior-staff-product-designer-363176",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-31"
-},
-{
 "id": "arbeitnow:Arbeitnow:junior-quantum-design-engineer-delft-101588",
 "company": "Quantware",
 "title": "Junior Quantum Design Engineer",
@@ -155,42 +191,6 @@
 "remote": null,
 "posted": "2026-12-30",
 "url": "https://www.arbeitnow.nl/jobs/companies/bjak/product-designer-ui-ux-netherlands-206955",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:mobile-ui-designer-germany-303949",
-"company": "Bjak",
-"title": "Mobile UI Designer",
-"location": "Germany",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.com/jobs/companies/bjak/mobile-ui-designer-germany-303949",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:product-designer-ui-ux-germany-261855",
-"company": "Bjak",
-"title": "Product Designer (UI/UX)",
-"location": "Germany",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.com/jobs/companies/bjak/product-designer-ui-ux-germany-261855",
-"source": "Arbeitnow",
-"region": "Europe",
-"firstSeen": "2026-12-30"
-},
-{
-"id": "arbeitnow:Arbeitnow:ui-designer-ai-neobank-app-germany-102375",
-"company": "Bjak",
-"title": "UI Designer - AI Neobank App",
-"location": "Germany",
-"remote": null,
-"posted": "2026-12-30",
-"url": "https://www.arbeitnow.com/jobs/companies/bjak/ui-designer-ai-neobank-app-germany-102375",
 "source": "Arbeitnow",
 "region": "Europe",
 "firstSeen": "2026-12-30"
@@ -688,18 +688,6 @@
 "firstSeen": "2026-10-17"
 },
 {
-"id": "greenhouse:intercom:7862038",
-"company": "Intercom",
-"title": "Staff/Principal Product Designer",
-"location": "Dublin, Ireland",
-"remote": null,
-"posted": "2026-11-20",
-"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
-"source": "greenhouse",
-"region": "Europe",
-"firstSeen": "2026-10-17"
-},
-{
 "id": "greenhouse:intercom:7862042",
 "company": "Intercom",
 "title": "Staff/Principal Product Designer",
@@ -707,6 +695,18 @@
 "remote": null,
 "posted": "2026-11-20",
 "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+"source": "greenhouse",
+"region": "Europe",
+"firstSeen": "2026-10-17"
+},
+{
+"id": "greenhouse:intercom:7862038",
+"company": "Intercom",
+"title": "Staff/Principal Product Designer",
+"location": "Dublin, Ireland",
+"remote": null,
+"posted": "2026-11-20",
+"url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
 "source": "greenhouse",
 "region": "Europe",
 "firstSeen": "2026-10-17"
